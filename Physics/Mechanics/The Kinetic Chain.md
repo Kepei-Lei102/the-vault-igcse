@@ -4,6 +4,7 @@ aliases:
   - Kinetic Chain
   - Kinetic Linking
   - Proximal-to-Distal Sequencing
+  - 动力链
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[Torque]]"

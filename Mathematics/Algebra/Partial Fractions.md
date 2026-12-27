@@ -1,5 +1,7 @@
 ---
 chinese: 部分分式 (bùfèn fēnshì)
+aliases:
+  - 部分分式
 prerequisites:
   - "[[Polynomial Division]]"
   - "[[Algebraic Fractions (Vocab)]]"
@@ -10,6 +12,7 @@ leads_to:
   - "[[Binomial Series]]"
   - "[[Differential Equations]]"
   - "[[Summation of Series]]"
+  - "[[Generating Functions]]"
 tags:
   - subject/mathematics
   - domain/algebra

@@ -1,5 +1,7 @@
 ---
 chinese: 用整个身体学习 (yòng zhěnggè shēntǐ xuéxí)
+aliases:
+  - 用整个身体学习
 prerequisites:
   - "[[The Feynman Technique]]"
   - "[[Humans Are Story Animals]]"
@@ -105,7 +107,7 @@ So the work is done before the exam, and it is cheap.
 
 - **Produce, do not re-read.** Working a solution by hand on blank paper is an action. Reading a worked solution is watching someone else hold the wheels. [[The Feynman Technique]] makes the same point from the side of explanation.
 - **Draw the diagram yourself**, every time, even when one is printed. Drawing a force diagram forces a decision about where each arrow starts and which way it points, and the hand remembers the decision.
-- **Be the machine.** Trace an algorithm on paper with a finger on the current line and a table of variables filled in by hand. In **Recursion** *(not yet released)*, physically stack a card for each call and remove it on each return. You are enacting the computer, and enacted steps are the ones that stay.
+- **Be the machine.** Trace an algorithm on paper with a finger on the current line and a table of variables filled in by hand. In [[Recursion]], physically stack a card for each call and remove it on each return. You are enacting the computer, and enacted steps are the ones that stay.
 - **Use your hands in the exam room.** Nobody will stop you holding out three fingers for the force on a current in [[Lorentz Force]], tilting your hand to see which way a plane's normal points in [[Planes in 3D]], or turning your pen like a screw. This is the intended use of those rules.
 - **When a quantity feels like nothing, go and find where it pushes on you.** If "moment of inertia" is only a formula, spin on a chair. A brief turn with the apparatus was all the bicycle-wheel students had.
 - **Keep the experience plain and aimed.** One quantity, felt clearly, then written down with its equation straight away. An elaborate activity with the idea buried somewhere inside it is the toy banknotes again.

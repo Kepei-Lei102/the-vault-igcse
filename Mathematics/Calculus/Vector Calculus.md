@@ -1,5 +1,7 @@
 ---
 chinese: 向量微积分 (xiàngliàng wēijīfēn)
+aliases:
+  - 向量微积分
 prerequisites:
   - "[[Partial Derivatives and the Gradient]]"
   - "[[Multiple Integrals]]"

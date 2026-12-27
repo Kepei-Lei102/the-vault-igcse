@@ -1,5 +1,7 @@
 ---
 chinese: 极限 (jíxiàn)
+aliases:
+  - 极限
 prerequisites:
   - "[[Arithmetic and Geometric Progressions]]"
 leads_to:
@@ -16,6 +18,7 @@ tags:
   - curriculum/Cambridge-9709
   - curriculum/Edexcel-IAL
   - curriculum/OxAQA-9660
+  - curriculum/AP-Calculus-AB
   - curriculum/AP-Calculus-BC
   - curriculum/IB-AA
   - syllabus/IAL-P1-4-1
@@ -54,6 +57,8 @@ Think of walking toward a cliff edge. The limit describes where you're *heading*
 
 > [!tip] 为什么叫"极限"？
 > "极"是极端、极致的意思——取到极端的边界值。英文 limit 也是"边界"的意思。名字本身就在说：我们在看一个过程走到极端时会趋近什么值。
+
+**离线试玩 · Play offline**　[光路维修夜班 · Night Shift Optics](../../Explorables%20离线互动馆/光学与精度/光路维修夜班.html)。接收器允许的偏差变小了。输入端还能留多少调节余量？
 
 ## Notation
 
@@ -115,7 +120,7 @@ If $\lim_{x \to a} f(x) = L$ and $\lim_{x \to a} g(x) = M$, then:
 | Product | $\lim_{x \to a} [f(x) \cdot g(x)] = L \cdot M$ |
 | Quotient | $\lim_{x \to a} \dfrac{f(x)}{g(x)} = \dfrac{L}{M}$, provided $M \neq 0$ |
 | Scalar | $\lim_{x \to a} [k \cdot f(x)] = k \cdot L$ |
-| Power | $\lim_{x \to a} [f(x)]^n = L^n$ |
+| Power | $\lim_{x \to a} [f(x)]^n = L^n$, for positive integer $n$ |
 
 These laws are why we can "plug in" for most well-behaved functions: if $f$ is a polynomial, then $\lim_{x \to a} f(x) = f(a)$.
 
@@ -195,7 +200,7 @@ The only board here that examines limits **as a topic**: Unit 1 (10–12 % of AB
 
 ### IB Analysis and Approaches HL
 
-Limits as the informal idea behind the derivative at SL; HL adds evaluating limits including the squeeze theorem and l'Hôpital's rule, with the ε–δ definition not required.
+Limits as the informal idea behind the derivative at SL; HL (AHL 5.12–5.13) adds evaluating limits using algebraic methods, l'Hôpital's rule and Maclaurin series (the squeeze theorem is not a named statement in the AA guide, and the ε–δ definition is not required).
 
 ### Not examined on…
 

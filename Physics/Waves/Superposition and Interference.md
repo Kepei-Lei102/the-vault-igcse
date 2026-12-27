@@ -1,11 +1,12 @@
 ---
 chinese: 叠加与干涉 (diéjiā yǔ gānshè)
+aliases:
+  - 叠加与干涉
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Stationary Waves]]"
 leads_to:
   - "[[Diffraction]]"
-  - "[[Sound Waves]]"
   - "[[Electromagnetic Spectrum]]"
   - "[[Wave-Particle Duality]]"
 tags:
@@ -90,7 +91,7 @@ Everything follows from reading this off:
 - $\Delta = 0, \lambda, 2\lambda, \dots$ — a whole number of cycles behind is no lag at all: **in phase, constructive, a maximum**.
 - $\Delta = \tfrac12\lambda, \tfrac32\lambda, \dots$ — half a cycle behind: **antiphase, destructive, a minimum**.
 
-The set of points with $r_2 - r_1 = $ constant is a **hyperbola** with the sources as foci, so the maxima lie on a fan of hyperbolae spreading out from between the sources, with the minima on the hyperbolae between them. Far from the sources the hyperbolae straighten into lines, which is why a ripple tank shows a fan of still lines radiating from the two dippers. The central line, $\Delta = 0$, is the perpendicular bisector of $S_1S_2$: equidistant from both, always a maximum.
+The set of points with $\lvert r_2 - r_1\rvert =$ constant is a **hyperbola** with the sources as foci, so the maxima lie on a fan of hyperbolae spreading out from between the sources, with the minima on the hyperbolae between them. Far from the sources the hyperbolae straighten into lines, which is why a ripple tank shows a fan of still lines radiating from the two dippers. The central line, $\Delta = 0$, is the perpendicular bisector of $S_1S_2$: equidistant from both, always a maximum.
 
 ![[superposition-interference-ripple.svg|700]]
 
@@ -307,7 +308,7 @@ C.3.3: superposition of waves and pulses; the conditions for two-source interfer
 ### Where it is *not* examined
 
 - **Cambridge 0625** has no interference: §3.1 stops at reflection, refraction and diffraction at openings, all of them qualitative. A double slit is the first thing the A-Level adds.
-- **AP Physics 1** has no waves beyond sound and standing waves; **AP Physics C** has no waves at all.
+- **AP Physics 1** and **AP Physics C** have no waves at all (waves, sound and physical optics live in AP Physics 2 Unit 14).
 - **9709 and 9231** do not touch it.
 
 ---
@@ -315,7 +316,7 @@ C.3.3: superposition of waves and pulses; the conditions for two-source interfer
 ## Connections
 
 - **Builds on:** [[Progressive Waves]] — phase difference $2\pi\Delta x/\lambda$, now applied to two waves from two places; [[Stationary Waves]] — the superposition principle and its reason, the $\pi$ phase change at a fixed end that Part VII reuses.
-- **Extends into:** [[Diffraction]] — the single slit's own pattern, the envelope on Young's fringes, and the grating that sharpens them; [[Sound Waves]] — beats and loudspeaker interference with air as the medium; [[Electromagnetic Spectrum]] — the coatings and interferometers that measure light with itself.
+- **Extends into:** [[Diffraction]] — the single slit's own pattern, the envelope on Young's fringes, and the grating that sharpens them; [[Sound|Sound Waves]] — beats and loudspeaker interference with air as the medium; [[Electromagnetic Spectrum]] — the coatings and interferometers that measure light with itself.
 - **Bridges:** [[Trigonometric Identities]] — the sum-to-product formula that turns two tones into a carrier and an envelope in Part VI; the hyperbola of Part II is the locus of points with a constant difference of distances to two foci, the same curve as in [[Hyperbolic Functions]]' name.
 - **Extends into:** [[Wave-Particle Duality]] — the two-slit pattern as a probability density: photons drawn from it one at a time still draw the fringes.
 

@@ -1,5 +1,7 @@
 ---
 chinese: 二次不等式 (èrcì bùděngshì)
+aliases:
+  - 二次不等式
 prerequisites:
   - "[[Quadratic Equations]]"
   - "[[Discriminant]]"

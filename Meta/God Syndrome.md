@@ -1,5 +1,7 @@
 ---
 chinese: 神明综合症 (shénmíng zōnghézhèng) — 不会受伤的人，也很难找到快乐
+aliases:
+  - 神明综合症 (shénmíng zōnghézhèng) — 不会受伤的人，也很难找到快乐
 prerequisites:
   - "[[The Gift of the Gradient]]"
   - "[[You Are a Reinforcement Learner]]"

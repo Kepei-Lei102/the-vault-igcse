@@ -1,10 +1,11 @@
 ---
 chinese: 全集 (quánjí)
+aliases:
+  - 全集
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
   - "[[Subset]]"
-  - "[[Russell's Paradox in the Post]]"
 leads_to:
   - "[[Complement]]"
   - "[[Set Operations]]"

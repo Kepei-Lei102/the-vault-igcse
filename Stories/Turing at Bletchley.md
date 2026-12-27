@@ -1,7 +1,9 @@
 ---
 chinese: 图灵在布莱切利 (Túlíng zài Bùláiqièlì)
+aliases:
+  - 图灵在布莱切利
 prerequisites:
-  - "[[Stories/The Boolean-to-Silicon Bridge]]"
+  - "[[The Boolean-to-Silicon Bridge]]"
   - "[[Information Theory]]"
 leads_to:
   - "[[Turing Machine]]"
@@ -35,24 +37,24 @@ tags:
 - **Joan Clarke** (1917–1996) — brilliant cryptanalyst in Hut 8, one of the few women promoted to the technical core; briefly engaged to Turing. A reminder that Bletchley was ~10,000 people, roughly three-quarters of them women.
 - **Tommy Flowers** (1905–1998) & **Max Newman** (1897–1984) — built **Colossus**, the first programmable electronic digital computer — for a *different* cipher (Lorenz), **not** Enigma, and **not** by Turing. The films get this wrong.
 - **I. J. (Jack) Good** (1916–2009) — Turing's statistical assistant; later spelled out that Banburismus was **Bayesian inference**, decades before it was respectable.
-- **Claude Shannon** (1916–2001) — met Turing over tea at Bell Labs in 1943; the two swapped ideas about thinking machines while building wartime secure-speech systems. (The maths is in **Information Theory** *(not yet released)*.)
+- **Claude Shannon** (1916–2001) — met Turing over tea at Bell Labs in 1943; the two swapped ideas about thinking machines while building wartime secure-speech systems. (The maths is in [[Information Theory]].)
 
 ## 中文锚点
 
-**图灵在布莱切利**：二战期间，纳粹德国用 **Enigma（恩尼格玛）** 密码机加密军事通讯，每天换一次密钥，可能的设置多达 $1.59\times10^{20}$ 种。图灵在英国 **Bletchley Park（布莱切利园）** 领导破译，设计了机电机器 **Bombe（炸弹机）**，靠「**字母永远不会被加密成自己**」这个弱点和「猜词」(crib) 大规模排除错误设置。破译情报（代号 Ultra）很可能让二战提前结束了好几年——但这一切被保密到 1970 年代。
+二战期间，纳粹德军的 **Enigma**（恩尼格玛）密码机每天午夜更换一次接线与转子设置，可能的设置组合多达 $1.59 \times 10^{20}$ 种，德军统帅部深信世上无人能破。在英国布莱切利园 8 号木屋里，艾伦·图灵（Alan Turing）没有去硬啃那个天文数字般的搜索空间，而是死死咬住这台密码机的一个看似不起眼的设计怪癖——**没有任何一个字母会被加密成它自己**——再结合德军气象电报里那些每天重复的固定套话，设计出机电式 **Bombe**（炸弹机），沿着逻辑矛盾的链条，在几十分钟内批量排除错误的转子位置。这项代号 Ultra 的绝密破译工作缩短了战争，保住了无数盟军船队，也挽救了大量平民的生命；战后相关档案又按保密法被封存了近三十年。而现实给这位功臣的回报令人窒息：1952 年，英国法庭以同性恋罪名判处图灵接受雌激素注射（即「化学阉割」），并吊销了他的安全许可；两年后，他在四十一岁时死于家中，离四十二岁生日只剩两周，床头留着半只苹果——直到半个多世纪后的 2009 年和 2013 年，他曾默默守护的国家才终于给出迟来的正式道歉与赦免。
 
-故事的另一半是悲剧：1952 年，图灵因同性恋（当时英国属违法）被定罪，被迫接受「化学阉割」(雌激素注射)，失去安全许可。1954 年去世，身旁有一个咬了一口的苹果，验尸结论为自杀（但至今有争议）。直到 **2009 年**英国首相正式道歉、**2013 年**女王赦免、**2021 年**他的头像登上 50 英镑纸币——迟到了半个多世纪。
-
-一个救了无数人的人，被他拯救的国家摧毁。这张卡片，讲方程式不会告诉你的部分。
+---
 
 ![[turing-bletchley-timeline.svg|697]]
 *The whole arc at a glance: world-changing work done entirely in secret, a life destroyed by the laws of the country he served, and recognition that arrived only decades after his death.*
+
+---
 
 ## The Story
 
 ### Act I — The machine that was only on paper (1936)
 
-In 1936 a 23-year-old Cambridge fellow wrote *"On Computable Numbers,"* and in it built an imaginary device — a head reading and writing symbols on an endless tape — that could, in principle, compute anything computable. One **universal** machine to run them all. It was pure mathematics, built to settle a logic problem (the *Entscheidungsproblem*); Turing had no intention of building it. That theory, and how it became silicon, lives in [[Stories/The Boolean-to-Silicon Bridge]] and **Recursion** *(not yet released)*. Here the story turns from the abstract machine to a very real one — and to a war.
+In 1936 a 23-year-old Cambridge fellow wrote *"On Computable Numbers,"* and in it built an imaginary device — a head reading and writing symbols on an endless tape — that could, in principle, compute anything computable. One **universal** machine to run them all. It was pure mathematics, built to settle a logic problem (the *Entscheidungsproblem*); Turing had no intention of building it. That theory, and how it became silicon, lives in [[Stories/The Boolean-to-Silicon Bridge]] and [[Recursion]]. Here the story turns from the abstract machine to a very real one — and to a war.
 
 ### Act II — The Poles got there first (1932–1939)
 
@@ -60,7 +62,7 @@ Before Bletchley, before Turing touched a cipher, **the Poles had already broken
 
 By 1938 Rejewski and his colleagues had built the *bomba kryptologiczna* — six Enigmas ganged together to grind out the daily key in about two hours. Then the Germans added rotors, the problem grew, and Poland was about to be invaded. At a secret meeting south of Warsaw in **late July 1939**, the Polish Cipher Bureau gave Britain and France everything: the broken wiring, the methods, a reconstructed Enigma. Weeks later the war began.
 
-![[turing-at-bletchley-warsaw-gift-comic.png|560]]
+![[turing-at-bletchley-warsaw-gift-comic.webp|560]]
 
 Bletchley built on Polish foundations. Any honest telling starts here.
 
@@ -70,7 +72,7 @@ Enigma's power was its daily-changing key: choose 3 rotors from a set, set their
 
 The wedge was a flaw the Germans never fixed: **Enigma can never encipher a letter as itself.** An `A` is never sent as `A`. Combine that with a **crib** — a stretch of plaintext you can guess, like a daily weather report beginning *WETTERVORHERSAGE* — and you can line the guess against the ciphertext and instantly throw out any alignment where a letter sits above itself. From the surviving alignments you build a *chain of logical implications* among the plugboard and rotor settings; the moment a chain contradicts itself, a whole batch of settings dies at once.
 
-![[turing-at-bletchley-never-itself-comic.png|560]]
+![[turing-at-bletchley-never-itself-comic.webp|560]]
 
 Turing's **Bombe** (an electromechanical machine, descended in name from the Polish *bomba*) automated exactly this: it spun through rotor positions, propagating each crib's deductions and rejecting the contradictory ones en masse. **Gordon Welchman's diagonal board** then multiplied its power by feeding the plugboard's own symmetry back into the logic. A Bombe could collapse $10^{20}$ possibilities to a handful in hours.
 
@@ -81,7 +83,7 @@ Turing's **Bombe** (an electromechanical machine, descended in name from the Pol
 
 Turing wasn't content to let the Bombe grind blindly; he wanted to point it at the *most likely* settings first. So he invented **Banburismus** (named for Banbury, the town that printed the long paper sheets the method used). For each guess about the German settings he kept a running tally of the **weight of evidence** — how much each new intercept made a hypothesis more or less likely — and only committed Bombe time once the evidence crossed a threshold.
 
-The unit he used for that weight of evidence he called the **ban** (and its tenth, the **deciban** — about the smallest change in belief a person can notice). A ban is one *base-10* unit of information — the same quantity Shannon would soon measure in **bits**, just in a different base (**Information Theory** *(not yet released)* has the maths). Turing's assistant **I. J. Good** later made the secret explicit: Banburismus was **Bayesian inference** — systematically updating a probability as evidence arrives — run as an industrial process years before mainstream statisticians would touch Bayes' methods. The war birthed practical Bayesian statistics, and then classified it for thirty years.
+The unit he used for that weight of evidence he called the **ban** (and its tenth, the **deciban** — about the smallest change in belief a person can notice). A ban is one *base-10* unit of information — the same quantity Shannon would soon measure in **bits**, just in a different base ([[Information Theory]] has the maths). Turing's assistant **I. J. Good** later made the secret explicit: Banburismus was **Bayesian inference** — systematically updating a probability as evidence arrives — run as an industrial process years before mainstream statisticians would touch Bayes' methods. The war birthed practical Bayesian statistics, and then classified it for thirty years.
 
 ### Act V — The other machine (and who really built it)
 
@@ -91,7 +93,7 @@ Here is the honest edge the movies smear: **Colossus was not Turing's machine, a
 
 ### Act VI — Tea with Shannon (1943)
 
-Sent to America to liaise on cryptography, Turing spent the winter of 1942–43 at **Bell Labs**, working on enciphered speech. There he took tea with a young researcher named **Claude Shannon**. Neither could discuss his classified work, so they talked about something else: whether a machine could *think*. Shannon, by his own later account, was struck by Turing's certainty that it could. Five years later Shannon would publish information theory; the deeper biographical arc of that meeting lives in [[Stories/The Boolean-to-Silicon Bridge]] and **Information Theory** *(not yet released)*. Two of the century's defining minds, in one room, talking about the future they were both about to build.
+Sent to America to liaise on cryptography, Turing spent the winter of 1942–43 at **Bell Labs**, working on enciphered speech. There he took tea with a young researcher named **Claude Shannon**. Neither could discuss his classified work, so they talked about something else: whether a machine could *think*. Shannon, by his own later account, was struck by Turing's certainty that it could. Five years later Shannon would publish information theory; the deeper biographical arc of that meeting lives in [[Stories/The Boolean-to-Silicon Bridge]] and [[Information Theory]]. Two of the century's defining minds, in one room, talking about the future they were both about to build.
 
 ### Act VII — The imitation game (1950)
 
@@ -114,7 +116,7 @@ Turing died unknown. The Bletchley secret held until **1974**, so for two decade
 
 ## Cultural ripples — and honest edges
 
-- **The lone-genius myth.** Hollywood loves a solitary hero, but Bletchley was an industrial operation — ~10,000 people, around three-quarters of them women like [[#Cast of Characters|Joan Clarke]], plus the Poles who started it. Turing was pivotal, not singular.
+- **The lone-genius myth.** Hollywood loves a solitary hero, but Bletchley was an industrial operation — ~10,000 people, around three-quarters of them women like **Joan Clarke** (see *Cast of Characters* above), plus the Poles who started it. Turing was pivotal, not singular.
 - **"Shortened the war by two years."** This famous figure comes from the historian **Sir Harry Hinsley**; it's a serious estimate, not a measurement. The honest claim is that Ultra intelligence shortened the war and saved an enormous number of lives — the exact figure is unknowable.
 - **The film problem.** *The Imitation Game* (2014) is moving and largely got Turing's humanity right, but it invents a lone-wolf Turing building one named machine ("Christopher"), folds Colossus's achievements into him, fabricates a spy subplot, and sidelines the Poles. Enjoy the film; trust this card.
 - **The deepest irony.** A man who broke the enemy's codes to protect his country's people was then broken by his country's laws for who he loved — and the same secrecy that hid his heroism meant he died with the public none the wiser. The £50 note is an apology in currency. It is also a warning about what societies lose when they punish people for being themselves.
@@ -129,9 +131,9 @@ He might have found the present fitting. A microprocessor architecture now carri
 
 ## Where this surfaces in the vault
 
-- ****Information Theory** *(not yet released)*** — the *ban* and *deciban* (Turing's base-10 information unit) and the SIGSALY / Turing–Shannon Bell Labs meetings are referenced there; this card is their narrative home.
+- **[[Information Theory]]** — the *ban* and *deciban* (Turing's base-10 information unit) and the SIGSALY / Turing–Shannon Bell Labs meetings are referenced there; this card is their narrative home.
 - **[[Stories/The Boolean-to-Silicon Bridge]]** — Turing's 1936 universal machine as the *machine* counterpart to Sheffer's *operator* universality; the computing lineage that runs from there to Anthropic's **Claude**.
-- ****Recursion** *(not yet released)*** — the Church–Turing thesis and computability; the universal machine sits behind every recursive program. The **halting problem** (the full diagonal proof is in **Turing Machine** *(not yet released)*) is the dark twin of universality.
+- **[[Recursion]]** — the Church–Turing thesis and computability; the universal machine sits behind every recursive program. The **halting problem** (the full diagonal proof is in **Turing Machine** *(not yet released)*) is the dark twin of universality.
 - **[[Conditional Probability]]** — Banburismus was Bayesian updating in disguise; the war secretly industrialised Bayes' theorem decades before statisticians embraced it.
 - **[[Stories/Stigler's Law of Eponymy]]** — two entries hide here: **Rejewski**, who broke Enigma first and is rarely named, and **Colossus**, routinely miscredited to Turing instead of Flowers.
 

@@ -1,11 +1,13 @@
 ---
 chinese: 数列 (shùliè)
+aliases:
+  - 数列
 prerequisites:
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Simultaneous Equations (Vocab)]]"
 leads_to:
   - "[[Arithmetic and Geometric Progressions]]"
-  - "[[Iteration]]"
+  - "[[Programming Fundamentals]]"
   - "[[Recursion]]"
   - "[[Big-O Notation]]"
   - "[[Proof by Induction]]"
@@ -15,6 +17,7 @@ leads_to:
   - "[[Searching]]"
   - "[[Sorting]]"
   - "[[Summation of Series]]"
+  - "[[Generating Functions]]"
 tags:
   - subject/mathematics
   - domain/algebra
@@ -72,11 +75,11 @@ The two ways of writing a sequence are the two fundamental ways a computer execu
 
 | Mathematical form | How a computer runs it | Example in Python |
 |---|---|---|
-| **Term-to-term** $u_{n+1} = u_n + 3$ | **[[Iteration]]** — a `for` loop carries the running value | `u = 5`<br>`for _ in range(n-1): u += 3` |
-| **Term-to-term** $u_{n+1} = u_n + 3$ | ****Recursion** *(not yet released)*** — the function calls itself | `def u(n):`<br>`    if n == 1: return 5`<br>`    return u(n-1) + 3` |
+| **Term-to-term** $u_{n+1} = u_n + 3$ | **[[Programming Fundamentals\|Iteration]]** — a `for` loop carries the running value | `u = 5`<br>`for _ in range(n-1): u += 3` |
+| **Term-to-term** $u_{n+1} = u_n + 3$ | **[[Recursion]]** — the function calls itself | `def u(n):`<br>`    if n == 1: return 5`<br>`    return u(n-1) + 3` |
 | **Position-to-term** $u_n = 3n + 2$ | **Closed form** — compute directly, no loop, no stack | `def u(n): return 3*n + 2` |
 
-[[Iteration]] and **Recursion** *(not yet released)* compute exactly the same recurrence — one keeps the running total in a variable, the other keeps it on the call stack. A position-to-term formula, when one exists, is what CS calls a **closed form**: it eliminates the loop entirely and runs in $O(1)$ (see **Big-O Notation** *(not yet released)*) regardless of $n$.
+[[Programming Fundamentals|Iteration]] and [[Recursion]] compute exactly the same recurrence — one keeps the running total in a variable, the other keeps it on the call stack. A position-to-term formula, when one exists, is what CS calls a **closed form**: it eliminates the loop entirely and runs in $O(1)$ (see [[Big-O Notation]]) regardless of $n$.
 
 **The Fibonacci punchline.** Naive recursion on Fibonacci ($F_{n+2} = F_{n+1} + F_n$) is a disaster — every call spawns two more, so computing $F_{40}$ takes over a billion function calls. Iterative Fibonacci runs in $O(n)$. Binet's closed form
 
@@ -87,7 +90,7 @@ computes any $F_n$ in $O(1)$. *Finding a closed form for a recurrence* — which
 > [!tip] Why this matters even for IGCSE students
 > You already use closed forms every time you write $u_n = an + b$ instead of "add $d$ repeatedly starting from $a$." The difference between $O(n)$ and $O(1)$ is the difference between a calculator taking 0.001 seconds and a supercomputer taking 30 years on the same problem. The maths you're learning is *exactly* the optimisation computer scientists spend careers chasing.
 
-*Full treatment of the iteration/recursion duality is reserved for the CS folder's **Recursion** *(not yet released)* card.*
+*Full treatment of the iteration/recursion duality is reserved for the CS folder's [[Recursion]] card.*
 
 ---
 
@@ -384,8 +387,8 @@ IB Mathematics AA and university courses add the machinery this card only gestur
 - **Leads to:** [[Arithmetic and Geometric Progressions]] — the AP / GP instances of linear and exponential sequences, plus their sums and sum to infinity
 - **Leads to:** [[Limit]] — what happens to $u_n$ as $n \to \infty$ (convergent / divergent sequences)
 - **Application:** [[Binomial Theorem]] — the coefficients $\binom{n}{k}$ themselves form sequences with beautiful difference patterns
-- **CS bridge — reserved:** [[Iteration]], **Recursion** *(not yet released)* — the two ways a computer executes a term-to-term rule
-- **CS bridge — reserved:** **Big-O Notation** *(not yet released)* — why closed forms matter: $O(1)$ vs $O(n)$ vs $O(2^n)$
+- **CS bridge:** [[Programming Fundamentals|Iteration]], [[Recursion]] — the two ways a computer executes a term-to-term rule
+- **CS bridge:** [[Big-O Notation]] — why closed forms matter: $O(1)$ vs $O(n)$ vs $O(2^n)$
 
 ---
 

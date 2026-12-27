@@ -1,5 +1,7 @@
 ---
 chinese: 疼的地方，未必是坏的地方 (téng de dìfang, wèibì shì huài de dìfang)
+aliases:
+  - 疼的地方，未必是坏的地方
 prerequisites:
   - "[[God Syndrome]]"
   - "[[The Kinetic Chain]]"
@@ -92,7 +94,7 @@ ValueError: Eve: mark '8O' is neither a number nor 'absent'
 
 A letter O typed for a zero now fails inside `parse`, naming the record, instead of three functions later. This is the design lesson Shore called **fail fast**: a program should complain as close as possible to the original problem. You cannot always stop things breaking. You can arrange for them to hurt where they broke.
 
-When the chain is long (a thousand commits, not three functions), you do not walk it one link at a time. You check the middle, keep whichever half still contains the break, and repeat. That is binary search aimed at history, and **Searching** *(not yet released)* shows `git bisect` doing it: about twenty checks find the guilty change among a million.
+When the chain is long (a thousand commits, not three functions), you do not walk it one link at a time. You check the middle, keep whichever half still contains the break, and repeat. That is binary search aimed at history, and [[Searching]] shows `git bisect` doing it: about twenty checks find the guilty change among a million.
 
 ## 4. Maths: the answer hurts at step 5, the sign broke at step 2
 
@@ -209,7 +211,7 @@ It is often necessary; it is just not the repair. A bucket under the drip is sen
 ## Connections
 
 - **Builds on:** [[God Syndrome]] — hurt is a signal worth keeping; this card reads it. [[The Kinetic Chain]] — the weak-link experiment in §5 is where this card's body half was measured. [[Forward Reading and Problem Discovery]] — a hunter traces causality; this card is tracing it backwards from a symptom.
-- **Sibling:** [[When a Model Breaks]] — when a prediction fails, find which ingredient is missing with a test that tells the candidates apart; §7's "which came first?" is one such test. **Searching** *(not yet released)* — binary search, and `git bisect` for long chains of history. [[Learning as Verification]] — checking each handover is cheaper than redoing the work. [[Physical Quantities and Units]] — the Mars Climate Orbiter, a unit check that would have hurt on the ground instead of at Mars.
+- **Sibling:** [[When a Model Breaks]] — when a prediction fails, find which ingredient is missing with a test that tells the candidates apart; §7's "which came first?" is one such test. [[Searching]] — binary search, and `git bisect` for long chains of history. [[Learning as Verification]] — checking each handover is cheaper than redoing the work. [[Physical Quantities and Units]] — the Mars Climate Orbiter, a unit check that would have hurt on the ground instead of at Mars.
 
 ## Sources
 

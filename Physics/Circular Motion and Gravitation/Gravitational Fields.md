@@ -1,5 +1,7 @@
 ---
 chinese: 引力场 (yǐnlì chǎng)
+aliases:
+  - 引力场
 prerequisites:
   - "[[Linear Motion under a Variable Force]]"
   - "[[Circular Motion]]"
@@ -14,6 +16,8 @@ leads_to:
   - "[[Laplace and Napoleon]]"
   - "[[Stellar Evolution]]"
   - "[[The Solar System]]"
+  - "[[Cosmology]]"
+  - "[[Exoplanets]]"
 teach_together:
   - "[[Electric Potential]]"
   - "[[Electric Field]]"
@@ -117,7 +121,7 @@ Too slow and the ball lands; at exactly $\sqrt{GM/r}$ it falls all the way round
 
 $$g = \frac{F}{m} = \frac{GM}{r^2}.$$
 
-The test mass cancels — the field is a property of $M$ and the point, not of what you put there. (Units check: N m² kg⁻² × kg / m² = N kg⁻¹.) For Earth, $GM_E/R_E^2 = 6.67\times10^{-11}\times 5.97\times10^{24}/(6.37\times10^6)^2 = 9.82$ N kg⁻¹ — the familiar $g$, now *derived*.
+The test mass cancels — the field is a property of $M$ and the point, not of what you put there. (Units check: N m² kg⁻² × kg / m² = N kg⁻¹.) For Earth, $GM_E/R_E^2 = 6.67\times10^{-11}\times 5.97\times10^{24}/(6.37\times10^6)^2 = 9.81$ N kg⁻¹ — the familiar $g$, now *derived*.
 
 ![[gravitational-fields-lines.svg|760]]
 
@@ -164,6 +168,8 @@ Real data, eight planets, one constant to three figures — the law Kepler found
 $$dA = \tfrac12\,\lvert \vec r \times \vec v\,dt \rvert \qquad\Longrightarrow\qquad \frac{dA}{dt} = \frac{\lvert \vec r \times m\vec v \rvert}{2m} = \frac{L}{2m}.$$
 
 The sweep rate *is* the angular momentum, divided by $2m$. Now the physics: gravity points along $-\vec r$, straight at the Sun, so its torque about the Sun is $\vec r \times \vec F = \vec 0$ — and with no torque, $L$ never changes ([[Angular Momentum]] works this orbit as its own example). Constant $L$ means constant $dA/dt$: **equal areas in equal times**. Where the orbit dives close, $r$ shrinks, so $v$ must grow to keep $\tfrac12 r v\sin\theta$ fixed — the comet's plunge past the Sun and its crawl through aphelion are one conservation law seen twice. (In polar language the same statement reads $\dfrac{dA}{dt} = \tfrac12 r^2\,\dfrac{d\theta}{dt}$ — the sector-area integrand of [[Polar Coordinates]] running with time as the parameter.)
+
+**离线试玩 · Play offline**　[归航驾驶舱 · Homeward Cockpit](../../Explorables%20离线互动馆/轨道救援/归航驾驶舱.html)。选一个点火位置，先预测轨道另一端的高度，再点火核对。
 
 ### Geostationary satellites — the orbit you are pointed at
 

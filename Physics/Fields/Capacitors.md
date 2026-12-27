@@ -1,5 +1,7 @@
 ---
 chinese: 电容器 (diànróngqì)
+aliases:
+  - 电容器
 prerequisites:
   - "[[Electric Potential]]"
   - "[[Electric Field]]"
@@ -66,6 +68,12 @@ Hold onto this row — the energy formula and the whole $LC$-oscillation story b
 
 ### 中文锚点
 
+想象两只水箱中间连着一根粗管，管子正中间却被一层弹性橡胶膜彻底封死：用水泵往左边这一侧打水，一滴水都没穿过橡胶膜，两边加起来的总水量丝毫没变，但膜的一侧憋出了高压，另一侧被抽成低压、水量亏空，能量实实在在地存进了绷紧的橡胶膜里。**电容器**两极板之间的绝缘介质，就是电路里的这层膜——两块金属极板隔着绝缘间隙相对而立，正负电荷 $+Q$ 与 $-Q$ 隔岸相望，净电荷始终为零，存下的能量来自正负电荷被拉开，也藏在极板间绷紧的电场里。
+
+---
+
+### Key Vocabulary · 术语对照
+
 | English | 中文 | 一句话 |
 |---|---|---|
 | capacitor / capacitance | 电容器 / 电容 (diànróng) | 储存**分离电荷**和电场能量的元件；$C=Q/V$ |
@@ -73,21 +81,19 @@ Hold onto this row — the energy formula and the whole $LC$-oscillation story b
 | permittivity / dielectric | 介电常数 / 电介质 | 极板间填充物，$\varepsilon_r$ 倍地增大电容 |
 | time constant | 时间常数 (shíjiān chángshù) | $\tau = RC$，充放电快慢的尺度 |
 
-核心一句话：电容器不存**净**电荷（两极板 $+Q$、$-Q$ 相加为零），它存的是**电荷的分离**与极板间**电场的能量**；$C=Q/V$ 只由几何与介质决定，与 $Q$、$V$ 无关——就像弹簧的劲度只由弹簧本身决定。
-
 ---
 
 ## What sets the capacitance — the parallel-plate capacitor
 
-For two flat plates of area $A$ a distance $d$ apart, the capacitance follows from the field. A charge $Q$ spread over area $A$ gives surface density **$\sigma = Q/A$**, and the uniform field between the plates ([[Electric Field]]) is
+For two flat plates of area $A$ a distance $d$ apart, the capacitance follows from the field. A charge $Q$ spread over area $A$ gives surface density **$\sigma = Q/A$**, and in vacuum the uniform field between the plates ([[Electric Field]]) is
 
 $$E = \frac{\sigma}{\varepsilon_0} = \frac{Q}{\varepsilon_0 A}.$$
 
-The voltage is that field times the gap, $V = Ed = \dfrac{Qd}{\varepsilon_0 A}$, so
+In vacuum the voltage is that field times the gap, $V = Ed = \dfrac{Qd}{\varepsilon_0 A}$; filling the gap with a dielectric reduces the field (and voltage) by its relative permittivity, so
 
 $$\boxed{\;C = \frac{Q}{V} = \frac{\varepsilon_0 \varepsilon_r A}{d}\;}$$
 
-Two permittivities appear, and they play different roles. **$\varepsilon_0$** is the **permittivity of free space** — a fundamental constant of nature, $\varepsilon_0 \approx 8.85\times10^{-12}\ \text{F m}^{-1}$, that fixes *how strong an electric field a given charge produces in vacuum*. It is the same $\varepsilon_0$ that sits under [[Coulomb's Law|Coulomb's law]] and [[Gauss's Law|Gauss's law]] — the universe's baseline "stiffness" of empty space against being filled with field. **$\varepsilon_r$** (the **relative permittivity**, or *dielectric constant*) is a **dimensionless** multiplier for whatever fills the gap: $\varepsilon_r = 1$ for vacuum, ${\approx}\,2$–$7$ for plastics and glass, into the thousands for special ceramics. So $\varepsilon_0$ is the absolute floor and $\varepsilon_r$ says how many times better than vacuum your filler is. Read the formula off the geometry:
+Two permittivities appear, and they play different roles. **$\varepsilon_0$** is the **permittivity of free space** — a fundamental constant of nature, $\varepsilon_0 \approx 8.85\times10^{-12}\ \text{F m}^{-1}$, that fixes *how strong an electric field a given charge produces in vacuum*. It is the same $\varepsilon_0$ that sits under [[Electric Field|Coulomb's law]] and [[Maxwell's Equations|Gauss's law]] — the universe's baseline "stiffness" of empty space against being filled with field. **$\varepsilon_r$** (the **relative permittivity**, or *dielectric constant*) is a **dimensionless** multiplier for whatever fills the gap: $\varepsilon_r = 1$ for vacuum, ${\approx}\,2$–$7$ for plastics and glass, into the thousands for special ceramics. So $\varepsilon_0$ is the absolute floor and $\varepsilon_r$ says how many times better than vacuum your filler is. Read the formula off the geometry:
 
 - **Bigger plates ($A\uparrow$)** — more room to park charge at a given voltage → more capacitance.
 - **Smaller gap ($d\downarrow$)** — the plates pull on each other's charge more strongly, so more charge sits there for the same $V$ → more capacitance.
@@ -95,7 +101,7 @@ Two permittivities appear, and they play different roles. **$\varepsilon_0$** is
 
 ![[capacitor-parallel-plate.svg|620]]
 
-This is *the* lesson to carry into computing: capacitance is bought with **area** and lost to **distance**. A DRAM chip must cram a capacitor behind every bit, so its designers fight for capacitance in almost no area — deep **trench** or stacked cells that fold a large plate area into a tiny footprint (**RAM and the Memory Hierarchy** *(not yet released)*).
+This is *the* lesson to carry into computing: capacitance is bought with **area** and lost to **distance**. A DRAM chip must cram a capacitor behind every bit, so its designers fight for capacitance in almost no area — deep **trench** or stacked cells that fold a large plate area into a tiny footprint ([[RAM and the Memory Hierarchy]]).
 
 ### What a real capacitor actually looks like
 
@@ -120,7 +126,7 @@ The **one-half** is the area of a triangle under the straight $Q$–$V$ line —
 ![[capacitor-energy-triangle.svg|697]]
 
 > [!info] Where does the energy actually live? — in the field
-> The stored energy is not "on the plates"; it sits in the **electric field** in the gap, with an energy **density** $u = \tfrac12 \varepsilon_0 E^2$ (joules per cubic metre). Multiply by the gap volume $Ad$ and you recover $\tfrac12 CV^2$ exactly. This is a genuinely deep idea: *the field itself carries energy.* Once a field can hold energy in empty space, it is a short step to a field that carries energy *away* as it changes — a light wave. That thread is picked up by [[Maxwell's Equations]].
+> The stored energy is not "on the plates"; in vacuum it sits in the **electric field** in the gap, with an energy **density** $u = \tfrac12 \varepsilon_0 E^2$ (joules per cubic metre). Multiply by the gap volume $Ad$ and you recover $\tfrac12 CV^2$ exactly. This is a genuinely deep idea: *the field itself carries energy.* Once a field can hold energy in empty space, it is a short step to a field that carries energy *away* as it changes — a light wave. That thread is picked up by [[Maxwell's Equations]].
 
 ---
 
@@ -140,7 +146,7 @@ $$\boxed{\;Q(t) = Q_0\,e^{-t/RC}\;}\qquad V \text{ and } I \text{ fall the same 
 > The exponential is not a quirk of circuits; it is what **"the rate of loss is proportional to how much is left"** *always* produces. Divide the equation through by $Q$:
 > $$\frac{1}{Q}\frac{\mathrm{d}Q}{\mathrm{d}t} = -\frac{1}{RC}.$$
 > The **fractional** rate of loss is *constant*. Every second the capacitor sheds the same *percentage* of whatever charge is still there — not the same amount. A high capacitor drives a big current and loses charge fast; a nearly-empty one drives a feeble current and crawls. A quantity that loses a fixed fraction per unit time can only be an exponential.
-> This is *exactly* the logic of **radioactive decay** ([[Radioactive Decay]]). A carbon-14 nucleus keeps no clock and has no memory — in any given second it carries a fixed **probability** of decaying, regardless of how long it has already survived. So a huge population sheds a constant fraction per second and the count falls as $N_0 e^{-\lambda t}$: the identical curve, with $1/\lambda$ playing the part of $RC$. Charge on a plate and a bucket of C-14 atoms are utterly different things obeying one equation, because both are **memoryless** — the rate depends only on *how much is there now*, never on the past. (Half-life and time constant are one idea in two costumes: $t_{1/2} = RC\ln 2$.)
+> This is *exactly* the logic of **radioactive decay** ([[Nuclear Physics|Radioactive Decay]]). A carbon-14 nucleus keeps no clock and has no memory — in any given second it carries a fixed **probability** of decaying, regardless of how long it has already survived. So a huge population sheds a constant fraction per second and the count falls as $N_0 e^{-\lambda t}$: the identical curve, with $1/\lambda$ playing the part of $RC$. Charge on a plate and a bucket of C-14 atoms are utterly different things obeying one equation, because both are **memoryless** — the rate depends only on *how much is there now*, never on the past. (Half-life and time constant are one idea in two costumes: $t_{1/2} = RC\ln 2$.)
 
 **Charging** from a supply $\mathcal{E}$ through $R$ is the mirror image, an approach to the final charge $Q_\infty = C\mathcal{E}$:
 
@@ -151,7 +157,7 @@ $$Q(t) = Q_\infty\left(1 - e^{-t/RC}\right).$$
 The product $\boxed{\tau = RC}$ is the **time constant** — the natural clock of the circuit. In one $\tau$ the charge falls to $1/e \approx 37\%$ of its start (or rises to $63\%$); after about $5\tau$ the process is all but complete. Big $R$ or big $C$ → slow; small → fast.
 
 > [!info] The debt this pays — why DRAM must refresh
-> This exact leak is the beating heart of computer memory. A **DRAM** cell stores one bit as charge on a capacitor of a few tens of femtofarads; no insulator is perfect, so that charge bleeds away through an effective resistance with its own $\tau = RC$. Left alone, a stored $1$ decays toward $0$ and the bit is lost. That is *why* DRAM must be **read and rewritten every few milliseconds** — the "refresh" whose sawtooth you met in **RAM and the Memory Hierarchy** *(not yet released)* is this discharge curve, caught and reset before it crosses the threshold. The same $RC$ also sets the tick of a **555 timer** and the ring-oscillator clocks of **Clock Domains and Metastability** *(not yet released)*: charge a capacitor through a resistor, trip a switch at a set voltage, dump, repeat.
+> This exact leak is the beating heart of computer memory. A **DRAM** cell stores one bit as charge on a capacitor of a few tens of femtofarads; no insulator is perfect, so that charge bleeds away through an effective resistance with its own $\tau = RC$. Left alone, a stored $1$ decays toward $0$ and the bit is lost. That is *why* DRAM must be **read and rewritten every few milliseconds** — the "refresh" whose sawtooth you met in [[RAM and the Memory Hierarchy]] is this discharge curve, caught and reset before it crosses the threshold. The same $RC$ also sets the tick of a **555 timer** and the ring-oscillator clocks of **Clock Domains and Metastability** *(not yet released)*: charge a capacitor through a resistor, trip a switch at a set voltage, dump, repeat.
 
 ---
 
@@ -207,8 +213,8 @@ Capacitance is not a topic in the current **IB Physics guide (first assessment 2
 
 - **Parents:** [[Electric Field]] — the uniform field $E=\sigma/\varepsilon_0$ between the plates that *is* the capacitor; [[Electric Potential]] — the $V$ in $C=Q/V$; [[Exponential Growth and Decay]] — the maths of the $RC$ charge/discharge.
 - **The spring analogy:** [[Simple Harmonic Motion]] — a capacitor + [[Electromagnetic Induction|inductor]] ($LC$) sloshes energy back and forth exactly as a mass–spring does, with $\tfrac12 Q^2/C$ playing the role of $\tfrac12 kx^2$; the electrical twin of the oscillator.
-- **The same decay law:** [[Radioactive Decay]] — a memoryless, constant-probability-per-second process gives the identical $e^{-t/\tau}$ fall, with half-life $t_{1/2}=RC\ln 2$ the twin of the time constant; [[Coulomb's Law]] — where the same $\varepsilon_0$ first appears, as the strength of the field a charge makes.
-- **The application (cross-domain):** **RAM and the Memory Hierarchy** *(not yet released)* — one capacitor holds one **DRAM** bit, and its $RC$ leak is *why* DRAM refreshes; **Clock Domains and Metastability** *(not yet released)* — $RC$ timing behind ring-oscillator clocks; **How a Chip Is Made** *(not yet released)* — the trench/stacked capacitor etched into silicon.
+- **The same decay law:** [[Nuclear Physics|Radioactive Decay]] — a memoryless, constant-probability-per-second process gives the identical $e^{-t/\tau}$ fall, with half-life $t_{1/2}=RC\ln 2$ the twin of the time constant; [[Electric Field|Coulomb's Law]] — where the same $\varepsilon_0$ first appears, as the strength of the field a charge makes.
+- **The application (cross-domain):** [[RAM and the Memory Hierarchy]] — one capacitor holds one **DRAM** bit, and its $RC$ leak is *why* DRAM refreshes; **Clock Domains and Metastability** *(not yet released)* — $RC$ timing behind ring-oscillator clocks; **How a Chip Is Made** *(not yet released)* — the trench/stacked capacitor etched into silicon.
 - **Where it leads:** [[Maxwell's Equations]] — the energy density $\tfrac12\varepsilon_0 E^2$ says the field holds energy, the seed of light carrying energy through empty space.
 - **History:** [[Stories/Franklin's Coin Flip]] — the Leyden jar, this card's ancestor, read correctly for the first time by Franklin as equal and opposite charges held apart by glass (and the origin of "+/−" themselves); [[Stories/The War of the Currents]] — the human prologue to the whole electromagnetism story (induction, AC, the grid).
 

@@ -1,10 +1,10 @@
 ---
 chinese: 费曼学习法 (Fèimàn xuéxí fǎ)
+aliases:
+  - 费曼学习法
 prerequisites:
   - "[[Von Neumann machine]]"
   - "[[Chain of Thought]]"
-  - "[[The True IO Bound]]"
-  - "[[Compression Is Intelligence]]"
 leads_to:
   - "[[Learning with the Whole Body]]"
   - "[[The Love of Wisdom]]"
@@ -34,7 +34,7 @@ tags:
 
 There are two completely different things a mind can do with a piece of knowledge, and almost every bad study session confuses them. You can **copy** it — hold the words and play them back — or you can **interpret** it — read it as instructions and *build* the thing it describes. They feel similar from the inside (both produce the right answer on an easy quiz) and they are nothing alike when the question is new.
 
-This card is the test that tells them apart. It is the same interpret-vs-copy distinction that sits at the heart of **self-reproduction** *(not yet released)* and **the universal machine** *(not yet released)* — turned into a learning method. The vault is built on it, which is why it lives in `Meta/`: the principle first, the famous trick second.
+This card is the test that tells them apart. It is the same interpret-vs-copy distinction that sits at the heart of [[Von Neumann machine|self-reproduction]] and **the universal machine** *(not yet released)* — turned into a learning method. The vault is built on it, which is why it lives in `Meta/`: the principle first, the famous trick second.
 
 **The bilingual hook.** Chinese already names both halves: **死记硬背** (sǐ jì yìng bèi — "dead-memorise, hard-recite") is the *copy* pass; **融会贯通** (róng huì guàn tōng — "melt-together, thread-through") is the *interpret* pass. Every culture that teaches knows the gap; the Feynman Technique is just a reliable way to find which side of it you are standing on.
 
@@ -44,7 +44,7 @@ This card is the test that tells them apart. It is the same interpret-vs-copy di
 
 ## The principle — understanding is the *interpret* pass
 
-A **self-reproducing machine** *(not yet released)* uses its blueprint φ two ways: it **interprets** φ to build a body, and it **copies** φ unread to pass on. A learner faces the same fork with every idea:
+A [[Von Neumann machine|self-reproducing machine]] uses its blueprint φ two ways: it **interprets** φ to build a body, and it **copies** φ unread to pass on. A learner faces the same fork with every idea:
 
 - **Copy** — you can reproduce the statement. The definition, the formula, the proof, word for word. The data is in there. Whether you *understand* it is completely undetermined.
 - **Interpret** — you can run the idea as a program: derive the formula when you forget it, apply it to a case you've never seen, explain *why* it's true, notice when it *doesn't* apply. You can build from it.
@@ -82,7 +82,7 @@ That third state is the target, and it is not a metaphor. A **quine** *(not yet 
 
 ## The teacher as universal constructor
 
-Here is the deepest reading, and it is the point of this whole vault. A **universal constructor** *(not yet released)* takes a blueprint and builds the thing — *and* equips the offspring to build in turn. A **great teacher is a universal constructor for ideas**: they take a description, build understanding in a student, and the student leaves holding a blueprint they can both *use* and *pass on*. The lesson succeeded not when the student can repeat it, but when the student could now teach it.
+Here is the deepest reading, and it is the point of this whole vault. A [[Von Neumann machine|universal constructor]] takes a blueprint and builds the thing — *and* equips the offspring to build in turn. A **great teacher is a universal constructor for ideas**: they take a description, build understanding in a student, and the student leaves holding a blueprint they can both *use* and *pass on*. The lesson succeeded not when the student can repeat it, but when the student could now teach it.
 
 That is why a vault of *proofs and derivations* — knowledge in interpretable, rebuildable form — is worth more than a vault of *facts*. Facts are copy; derivations are interpret. A card that shows *why* a rule works hands the reader a constructor, not just a result. The vault is, structurally, an attempt to store knowledge in **self-replicating** form: cards a student — or an LLM tutor reading them — can interpret *and* re-transmit. Every "always explain WHY" in its design is a vote for the interpret pass.
 
@@ -113,7 +113,7 @@ Same gap, four rooms. In each, the test is identical: take away the page and ask
 
 ## Connections
 
-- **Parent idea:** **Von Neumann machine** *(not yet released)* — interpret-vs-copy is the logic of self-reproduction; this card is that logic applied to learning. [[Stories/von Neumann the Martian]] tells the human version (self-replication on every scale).
+- **Parent idea:** [[Von Neumann machine]] — interpret-vs-copy is the logic of self-reproduction; this card is that logic applied to learning. [[Stories/von Neumann the Martian]] tells the human version (self-replication on every scale).
 - **Formal ideal:** **Turing Machine** *(not yet released)* — the quine and the universal machine are descriptions that can both run and reproduce; "self-replicating knowledge" made exact.
 - **The same question, about machines:** **The Turing Test** *(not yet released)* — Searle's Chinese Room *is* the interpret-vs-copy distinction asked of a computer (perfect symbol-copying with no understanding); whether interpretation emerges from scaled-up prediction is the open version of this card's thesis.
 - **Sibling methods:** [[Chain of Thought]] — structure the reasoning; [[Forward Reading and Problem Discovery]] — trace causality to *discover*; this card — test whether you can *rebuild*. [[Laws and Theorems]] — knowing whether a step rests on an axiom or a law is the bedrock the why-chain bottoms out on.

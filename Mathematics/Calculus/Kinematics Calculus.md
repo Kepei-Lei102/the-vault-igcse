@@ -1,5 +1,7 @@
 ---
 chinese: 运动学（微积分）(yùndòngxué)
+aliases:
+  - 运动学（微积分）
 prerequisites:
   - "[[Differentiation]]"
   - "[[Integration]]"

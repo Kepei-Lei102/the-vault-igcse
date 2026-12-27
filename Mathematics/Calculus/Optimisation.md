@@ -1,13 +1,15 @@
 ---
 chinese: 最优化 (zuìyōuhuà) / 最值问题
+aliases:
+  - 最优化 (zuìyōuhuà)
+  - 最值问题
 prerequisites:
   - "[[Differentiation]]"
   - "[[Stationary Points]]"
   - "[[Chain Rule]]"
   - "[[Quadratic Equations]]"
   - "[[Tangents and Normals]]"
-leads_to:
-  - "[[Extreme Value Theorem]]"
+leads_to: []
 teach_together:
   - "[[Connected Rates of Change]]"
 tags:
@@ -98,13 +100,13 @@ At a critical point, $f'(a) = 0$, so the first-order term vanishes:
 
 $$f(x) - f(a) \approx \tfrac{1}{2} f''(a)(x-a)^2.$$
 
-The right side is a (small) parabola in $(x-a)$, opening *up* if $f''(a) > 0$ and *down* if $f''(a) < 0$. That's the entire test in one line: locally, $f$ looks like a parabola, and $f''(a)$ decides the parabola's direction. Maximum when the parabola opens down; minimum when it opens up. The bigger machinery — what Taylor expansion *is*, why polynomial approximations exist for any smooth function, and how higher-order terms repair the test when $f''(a) = 0$ — is the subject of [[Taylor Series]] (AP Calculus BC, A-Level Further, IB AA HL).
+The right side is a (small) parabola in $(x-a)$, opening *up* if $f''(a) > 0$ and *down* if $f''(a) < 0$. That's the entire test in one line: locally, $f$ looks like a parabola, and $f''(a)$ decides the parabola's direction. Maximum when the parabola opens down; minimum when it opens up. The bigger machinery — what Taylor expansion *is*, why polynomial approximations exist for any smooth function, and how higher-order terms repair the test when $f''(a) = 0$ — is the subject of [[Maclaurin Series|Taylor Series]] (AP Calculus BC, A-Level Further, IB AA HL).
 
 ### When $f''(a) = 0$ — the test fails
 
 Consider $f(x) = x^4$. Then $f'(x) = 4x^3$, so $f'(0) = 0$ — a critical point. But $f''(x) = 12x^2$, so $f''(0) = 0$ too. Test inconclusive.
 
-But $x^4$ has an obvious minimum at $0$ (the function is non-negative everywhere). The test failed not because the function lacks an extremum but because the parabolic approximation is *too crude* — $x^4$ is "flatter than a parabola" near zero. You need to look at higher derivatives (the *fourth* derivative settles it for $x^4$ — see [[Taylor Series]]), or use the first-derivative-sign test instead.
+But $x^4$ has an obvious minimum at $0$ (the function is non-negative everywhere). The test failed not because the function lacks an extremum but because the parabolic approximation is *too crude* — $x^4$ is "flatter than a parabola" near zero. You need to look at higher derivatives (the *fourth* derivative settles it for $x^4$ — see [[Maclaurin Series|Taylor Series]]), or use the first-derivative-sign test instead.
 
 > [!info] First Derivative Test — the fallback
 > When the second derivative test is inconclusive (or you'd rather not compute $f''$), use the **sign chart of $f'$**:
@@ -117,9 +119,9 @@ But $x^4$ has an obvious minimum at $0$ (the function is non-negative everywhere
 
 ---
 
-## The Closed-Interval Method (cashes [[Extreme Value Theorem]])
+## The Closed-Interval Method (cashes Extreme Value Theorem)
 
-When the domain is a closed interval $[a, b]$ and the function is continuous, the absolute max and absolute min are *guaranteed* to exist (this is the Extreme Value Theorem, see [[Extreme Value Theorem]]). They can occur in only two places:
+When the domain is a closed interval $[a, b]$ and the function is continuous, the absolute max and absolute min are *guaranteed* to exist (this is the Extreme Value Theorem, see Extreme Value Theorem). They can occur in only two places:
 
 - at a **critical point** inside $(a, b)$, or
 - at an **endpoint**, $x = a$ or $x = b$.
@@ -280,7 +282,7 @@ The LO wording is *locate stationary points and determine their nature* (second 
 
 ### AP Calculus AB/BC — Units 5.10–5.11
 
-*Optimization problems* is a named unit; the framework is identical to 0606, plus the board's insistence on the **closed-interval method** for absolute extrema (candidates + endpoints, then compare — Unit 5.2's [[Extreme Value Theorem]] cashed). Free-response optimisation questions ask for the *justification* explicitly ("justify that this gives the maximum") and award it separately.
+*Optimization problems* is a named unit; the framework is identical to 0606, plus the board's insistence on the **closed-interval method** for absolute extrema (candidates + endpoints, then compare — Unit 5.2's Extreme Value Theorem cashed). Free-response optimisation questions ask for the *justification* explicitly ("justify that this gives the maximum") and award it separately.
 
 ### IB Analysis and Approaches
 
@@ -352,7 +354,7 @@ The everyday optimisation on this card is the tip of an iceberg that goes all th
 - **Prerequisite:** [[Stationary Points]] — the *what* of "$f' = 0$"; this card is the *what next*
 - **Prerequisite:** [[Chain Rule]] — most word problems require the chain rule when expressing the objective in one variable
 - **Sibling:** [[Connected Rates of Change]] — same chain-rule machinery applied to *time* derivatives instead of optimisation
-- **Uses:** [[Extreme Value Theorem]] — the closed-interval method *cashes* EVT's guarantee that max/min exist on a continuous-on-closed-interval function
+- **Uses:** Extreme Value Theorem — the closed-interval method *cashes* EVT's guarantee that max/min exist on a continuous-on-closed-interval function
 - **Application:** *physics — principle of least action* — the trajectory a particle takes is the one that extremises a quantity called *action*; calculus of variations
 - **Application:** *economics* — marginal analysis (set marginal cost = marginal revenue), utility maximisation under budget constraint
 - **Application:** *machine learning* — every neural network is trained by minimising a loss function via gradient descent; convexity, local minima, saddle points all matter

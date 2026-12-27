@@ -1,5 +1,7 @@
 ---
 chinese: Edexcel IAL 公式表对照 (gōngshì biǎo duìzhào)
+aliases:
+  - Edexcel IAL 公式表对照
 prerequisites: []
 leads_to: []
 tags:
@@ -281,8 +283,8 @@ For a **Further Mathematics** candidate (FP1–FP3 added): inverse-trig and inve
   - [[MF19 Reference (9709)]] — Cambridge 9709. *More generous than IAL on P3 integration* (gives $\arctan$ integral directly).
   - [[AP Calculus Reference]] — AP AB / BC. *No formula sheet at all*; everything is yours.
   - *Forthcoming:* [[OxAQA 9660 Reference]] for International A-Level via OxfordAQA.
-- **Per-card cross-references:** All the calculus cards now have or will have IAL callouts: [[Standard Integrals]], [[Differentiation Rules]], [[Implicit Differentiation]], [[Parametric Differentiation]], [[Integration]], [[Integration by Parts]], [[Integration by Substitution]].
-- **Topic map:** [[Edexcel-IAL-Topic-Map]] — paper-by-paper coverage tracker.
+- **Per-card cross-references:** Calculus cards with dedicated Edexcel IAL Exam Notes include: [[Standard Integrals]], [[Differentiation Rules]], [[Implicit Differentiation]], [[Parametric Differentiation]], [[Integration]], [[Integration by Parts]], [[Integration by Substitution]].
+- **Syllabus index:** `Syllabus Coverage.md` at the vault root maps covered IAL sections to their cards.
 
 ---
 
@@ -290,4 +292,3 @@ For a **Further Mathematics** candidate (FP1–FP3 added): inverse-trig and inve
 
 - **Source:** *Mathematical Formulae and Statistical Tables for Pearson Edexcel International AS/AL in Mathematics, Further Mathematics and Pure Mathematics* (Issue 2, January 2021). 34 pages. First examination from January 2019.
 - **Specification:** Pearson Edexcel International A-Level Mathematics (YMA01) — for topic-coverage / syllabus-side claims. (Different document; the spec says *what* is examined, the formula book says *what's given on the day*.)
-

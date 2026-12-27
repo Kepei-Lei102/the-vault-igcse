@@ -1,10 +1,15 @@
 ---
 chinese: 三维向量与数量积 (sānwéi xiàngliàng yǔ shùliàng jī)
+aliases:
+  - 3D Vectors
+  - 三维向量与数量积
 prerequisites:
   - "[[Vectors]]"
   - "[[Trigonometric Ratios]]"
   - "[[Pythagoras Theorem]]"
   - "[[Magnitude of a Vector (Vocab)]]"
+  - "[[Tangents and Normals]]"
+  - "[[Vector Geometry]]"
 leads_to:
   - "[[Lagrange's Identity]]"
   - "[[Fourier Series]]"

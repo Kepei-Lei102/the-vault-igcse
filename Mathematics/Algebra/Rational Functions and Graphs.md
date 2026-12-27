@@ -1,5 +1,7 @@
 ---
 chinese: 有理函数及其图像 (yǒulǐ hánshù jí qí túxiàng)
+aliases:
+  - 有理函数及其图像
 prerequisites:
   - "[[Quadratic Equations]]"
   - "[[Polynomial Division]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 韦恩图 (wéi'ēn tú)
+aliases:
+  - 韦恩图
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
@@ -96,7 +98,7 @@ For sets $A$, $B$, and $C$ inside $\xi$, there are exactly **8 regions** (Extend
 | ⑧ | $(A \cup B \cup C)'$ — none |
 
 > [!tip] Why 8?
-> Each element has 3 yes/no choices: in $A$? in $B$? in $C$? That gives $2^3 = 8$ combinations. See [[Indices]].
+> Each element has 3 yes/no choices: in $A$? in $B$? in $C$? That gives $2^3 = 8$ combinations. See [[Laws of Indices|Indices]].
 
 ## How to Solve Venn Diagram Problems
 
@@ -192,7 +194,7 @@ Draw both side by side. Union = "colour everything that's in at least one." Inte
 
 - **Parent concepts:** [[Set]], [[Set Operations]], [[Universal Set]], [[Cardinality]]
 - **Key formula:** Inclusion-exclusion — see [[Cardinality]]
-- **Logic:** **Boolean Algebra** *(not yet released)* — De Morgan's Laws become visible in Venn diagrams
+- **Logic:** [[Boolean Algebra]] — De Morgan's Laws become visible in Venn diagrams
 - **Probability:** [[Probability Basics]], [[Combined Probability]] — Venn diagrams for $P(A \cup B)$, $P(A \mid B)$
 - **CS bridge:** SQL: INNER JOIN ↔ $\cap$, UNION ↔ $\cup$, NOT IN ↔ complement
 

@@ -1,9 +1,9 @@
 ---
 chinese: 肌腱是弹簧 (jījiàn shì tánhuáng)
 aliases:
-  - Tendons as Springs
   - Elastic Energy in Tendons
   - Spring-Mass Model of Running
+  - 肌腱是弹簧
 prerequisites:
   - "[[Stress, Strain and Young Modulus]]"
   - "[[Hooke's Law for Springs]]"

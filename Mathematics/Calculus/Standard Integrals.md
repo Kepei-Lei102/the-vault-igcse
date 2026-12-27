@@ -1,5 +1,7 @@
 ---
 chinese: 标准积分 (biāozhǔn jīfēn)
+aliases:
+  - 标准积分
 prerequisites:
   - "[[Hyperbolic Functions]]"
   - "[[Integration]]"
@@ -7,7 +9,6 @@ prerequisites:
   - "[[Logarithms]]"
   - "[[Trigonometric Identities]]"
   - "[[Chain Rule]]"
-  - "[[Maclaurin Series]]"
 leads_to:
   - "[[Integration by Substitution]]"
   - "[[Integration by Parts]]"
@@ -104,8 +105,8 @@ The new entries this card introduces. **All require absolute-value-of-$a$ care i
 | $\dfrac{1}{x^2 - a^2}$         | $\dfrac{1}{2a}\ln\!\left\lvert\dfrac{x - a}{x + a}\right\rvert$ ($x > a$)                  |       ✅        | ⚪ FP3 |   ✅   | 🛠 partial fractions |
 | $\dfrac{1}{a^2 - x^2}$         | $\dfrac{1}{2a}\ln\!\left\lvert\dfrac{a + x}{a - x}\right\rvert$ ($\lvert x\rvert < a$)     |       ✅        | ⚪ FP3 |   ✅   | 🛠 partial fractions |
 | $\dfrac{1}{\sqrt{a^2 - x^2}}$  | $\arcsin\!\left(\dfrac{x}{a}\right)$                                                       | ⚪ off-syllabus | ⚪ FP3 |   ✅   |          📝          |
-| $\dfrac{1}{\sqrt{a^2 + x^2}}$  | $\sinh^{-1}\!\left(\dfrac{x}{a}\right) = \ln\!\lvert x + \sqrt{a^2 + x^2}\rvert$           |  ⚪ 9231 only   | ⚪ FP3 |   ✅   |    ⚪ off-syllabus    |
-| $\dfrac{1}{\sqrt{x^2 - a^2}}$  | $\cosh^{-1}\!\left(\dfrac{x}{a}\right) = \ln\!\lvert x + \sqrt{x^2 - a^2}\rvert$ ($x > a$) |  ⚪ 9231 only   | ⚪ FP3 |   ✅   |    ⚪ off-syllabus    |
+| $\dfrac{1}{\sqrt{a^2 + x^2}}$  | $\sinh^{-1}\!\left(\dfrac{x}{a}\right)$ or $\ln\!\lvert x + \sqrt{a^2 + x^2}\rvert$        |  ⚪ 9231 only   | ⚪ FP3 |   ✅   |    ⚪ off-syllabus    |
+| $\dfrac{1}{\sqrt{x^2 - a^2}}$  | $\cosh^{-1}\!\left(\dfrac{x}{a}\right)$ or $\ln\!\lvert x + \sqrt{x^2 - a^2}\rvert$ ($x > a$) |  ⚪ 9231 only   | ⚪ FP3 |   ✅   |    ⚪ off-syllabus    |
 | $\dfrac{1}{x\sqrt{x^2 - a^2}}$ | $\dfrac{1}{a}\,\mathrm{arcsec}\!\left(\dfrac{\lvert x\rvert}{a}\right)$                    |     ⚪ uni      | ⚪ uni | ⚪ uni |   📝 (rare AB/BC)    |
 
 > [!warning] The biggest cross-board asymmetry on this card
@@ -223,9 +224,9 @@ $$\int \dfrac{6x^2 - 2}{x^3 - x}\,dx = 2\ln \lvert x^3 - x \rvert + C.$$
 
 ### $\int \dfrac{1}{x^2 + a^2}\,dx = \dfrac{1}{a}\arctan\!\left(\dfrac{x}{a}\right) + C$ — derivation
 
-From [[Differentiation Rules]]: $\dfrac{d}{dx}\arctan x = \dfrac{1}{1 + x^2}$. Generalise via the substitution $u = x/a$:
+From [[Differentiation Rules]]: $\dfrac{d}{dx}\arctan x = \dfrac{1}{1 + x^2}$. Scaling the argument to $x/a$ and multiplying by $\dfrac{1}{a}$ checks directly by the chain rule:
 
-$$\dfrac{d}{dx}\arctan\!\left(\dfrac{x}{a}\right) = \dfrac{1}{1 + (x/a)^2}\cdot\dfrac{1}{a} = \dfrac{1}{a^2 + x^2}\cdot\dfrac{a^2}{a^2}\cdot\dfrac{1}{a} = \dfrac{a}{a^2 + x^2}\cdot\dfrac{1}{a} = \dfrac{1}{a(1 + (x/a)^2)}.$$
+$$\dfrac{d}{dx}\!\left[\dfrac{1}{a}\arctan\!\left(\dfrac{x}{a}\right)\right] = \dfrac{1}{a}\cdot\dfrac{1}{1 + (x/a)^2}\cdot\dfrac{1}{a} = \dfrac{1}{a^2\bigl(1 + x^2/a^2\bigr)} = \dfrac{1}{x^2 + a^2}.$$
 
 A cleaner re-derivation: let $u = x/a$ so $du = dx/a$, and $x^2 + a^2 = a^2(1 + u^2)$:
 
@@ -405,14 +406,14 @@ For modern computer algebra: Robert Risch (1968) proved a complete decision proc
 
 ### Cambridge 9231 Further Mathematics — **Further Pure 2, Paper 2**
 
-The card carries a `syllabus/9231-2-4` tag and the tables mark rows "9231 only", but the section itself was missing until 2026-08-12. **§2.4 Integration** asks for:
+**§2.4 Integration** asks for:
 
 - the three integrals $\displaystyle\int\frac{dx}{\sqrt{a^2-x^2}}$, $\displaystyle\int\frac{dx}{\sqrt{x^2+a^2}}$, $\displaystyle\int\frac{dx}{\sqrt{x^2-a^2}}$ **by trigonometric or hyperbolic substitution** — the substitutions themselves ($x = a\sin\theta$, $x = a\sinh u$, $x = a\cosh u$) come from [[Hyperbolic Functions]], and all three results are **printed on MF19**, so marks ride on the working and the limits rather than the answer;
 - **reduction formulae** — derive $I_n$ in terms of $I_{n-1}$ (usually by parts) and run the recursion down to a base case;
 - **rectangle bounds for sums** — sandwiching $\sum f(r)$ between integrals;
 - **arc length and surface of revolution**, in Cartesian, parametric *and* polar form.
 
-Only the first bullet lives on this page; the rest belong to [[Integration by Parts]], [[Areas and Volumes by Integration]] and their neighbours. A 9231 candidate reading this card for §2.4 should treat it as one quarter of the row.
+Only the first bullet lives on this page; the rest belong to [[Integration by Parts]], [[Integration|Areas and Volumes by Integration]] and their neighbours. A 9231 candidate reading this card for §2.4 should treat it as one quarter of the row.
 
 ### IB AA HL
 

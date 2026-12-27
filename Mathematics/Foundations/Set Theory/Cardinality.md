@@ -1,5 +1,8 @@
 ---
 chinese: 基数/元素个数 (jīshù / yuánsù gèshù)
+aliases:
+  - 基数
+  - 元素个数
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
@@ -140,7 +143,7 @@ In $n(A \cup B) = n(A) + n(B) - n(A \cap B)$, students frequently forget the $- 
 - **Visual:** [[Venn Diagram]] — filling in regions uses cardinality
 - **Special case:** [[Empty Set]] — $n(\emptyset) = 0$
 - **Complement:** [[Complement]], [[Universal Set]] — $n(A') = n(\xi) - n(A)$
-- **Counting:** [[Subset]] — a set with $n$ elements has $2^n$ subsets; [[Indices]]
+- **Counting:** [[Subset]] — a set with $n$ elements has $2^n$ subsets; [[Laws of Indices|Indices]]
 - **Probability:** [[Probability Basics]] — $P(A) = \dfrac{n(A)}{n(\xi)}$ for equally likely outcomes
 - **CS bridge:** `len(my_set)` in Python
 

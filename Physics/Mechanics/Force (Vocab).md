@@ -97,7 +97,7 @@ The first four — weight, normal, friction, tension — show up on almost every
 
 - **Prerequisite:** [[Vectors]] — force is the canonical vector quantity in physics; resolution into components uses the maths-side techniques.
 - **Component:** [[Tension (Vocab)]], [[Normal Force (Vocab)]], [[Friction (Vocab)]] — the three contact-related forces, each with its own card.
-- **Component:** [[Weight (Vocab)]] — $W = mg$ is the gravitational force; covered in detail inside [[Newton's Laws of Motion]].
+- **Component:** [[Newton's Laws of Motion|Weight (Vocab)]] — $W = mg$ is the gravitational force; covered in detail inside [[Newton's Laws of Motion]].
 - **Application:** [[Newton's Laws of Motion]] — N1 says "no resultant force → no acceleration"; N2 *defines* force operationally as $\mathbf{F} = m\mathbf{a}$; N3 says forces come in pairs.
 - **Application:** [[Forces and Equilibrium]] — the technique of summing forces on a body; force diagrams; resolution.
 - **Application:** [[Linear Momentum]] — force as the rate of change of momentum, $\mathbf{F} = d\mathbf{p}/dt$.

@@ -1,5 +1,7 @@
 ---
 chinese: "冯诺依曼：火星人 (Féng·Nuòyīmàn: Huǒxīngrén)"
+aliases:
+  - 冯诺依曼：火星人
 prerequisites:
   - "[[Von Neumann machine]]"
 leads_to:
@@ -37,7 +39,7 @@ tags:
 
 ## 中文锚点
 
-**约翰·冯·诺依曼**（John von Neumann, 1903–1957）：20 世纪最全才的头脑之一。匈牙利布达佩斯神童——六岁能心算八位数除法、能背诵整本书；22 岁拿到数学博士。集合论公理、**量子力学的数学基础**（1932，冯·诺依曼熵）、**博弈论**（1928/1944）、曼哈顿计划的**内爆透镜**、**蒙特卡洛方法**、第一个**归并排序**（1945）、现代计算机的**存储程序架构**（**冯·诺依曼机** *(not yet released)*）——几乎每个领域都有他的奠基性工作。
+**约翰·冯·诺依曼**（John von Neumann, 1903–1957）：20 世纪最全才的头脑之一。匈牙利布达佩斯神童——六岁能心算八位数除法、能背诵整本书；22 岁拿到数学博士。集合论公理、**量子力学的数学基础**（1932，冯·诺依曼熵）、**博弈论**（1928/1944）、曼哈顿计划的**内爆透镜**、**蒙特卡洛方法**、第一个**归并排序**（1945）、现代计算机的**存储程序架构**（[[Von Neumann machine|冯·诺依曼机]]）——几乎每个领域都有他的奠基性工作。
 
 但有**一条主线**贯穿他的一生，且出现在每一个尺度上：**自我复制**——一个模式如何**忠实地**把自己拷贝下去。他**发现**了它的逻辑（自复制机：一份「描述」要被用两次——*读作指令*去建造、*原样复制*去遗传，正是 DNA 的逻辑，比 1953 年双螺旋早了五年）；他**奠基**了它的数学（博弈论 → 复制者动力学：哪种策略能复制存活）；他**逃离并对抗**了它最狰狞的形态（纳粹主义——一种把非人思想系统性复制传播的「模因」）；最后，他**死于**它——癌症，就是「校对功能失灵」的失控自我复制。最理性的头脑，能解一切，却没能解开自己体内那个复制错误。
 
@@ -51,7 +53,7 @@ His mathematics teachers in Budapest recognised early that they had nothing to t
 
 He was one of the **"Martians"** — the cluster of Hungarian Jewish scientists who fled fascism and remade American science. The joke wrote itself: their minds were inhuman and their language sounded like nothing on Earth, so they must be aliens doing a very good human impression. With von Neumann the joke had teeth. Colleagues described a mind that ran at a different clock speed — he would hear a problem someone had struggled with for weeks and give the answer before they finished the sentence, a little puzzled it had taken them so long.
 
-![[vonneumann-martian-among-us-comic.png|560]]
+![[vonneumann-martian-among-us-comic.webp|560]]
 
 ### Act II — Everything, at once (1928–1945)
 
@@ -60,7 +62,7 @@ Most great scientists own one revolution. Von Neumann collected them like stamps
 - **Quantum mechanics.** In 1932 he wrote *Mathematical Foundations of Quantum Mechanics*, the book that put the new physics on rigorous footing — Hilbert spaces, the density matrix, and **von Neumann entropy**, the quantum generalisation of Shannon's measure (the thread back to the blank cell in **Turing Machine** *(not yet released)*). *(Honest edge: the same book contained a famous "proof" that hidden-variable theories were impossible. It was wrong — it smuggled in an unjustified assumption, as John Bell showed decades later — and it may have discouraged a generation from asking the right questions. Even this mind was not infallible.)*
 - **Game theory.** His 1928 **minimax theorem** proved every two-player zero-sum game has an optimal strategy; in 1944, with the economist Oskar Morgenstern, he wrote *Theory of Games and Economic Behavior* and founded a field. *(It would later become, through evolutionary biology, the mathematics of which **strategies replicate** — the replicator equation. Keep that in mind; it matters.)*
 - **The bomb.** At Los Alamos he solved the problem that made the plutonium weapon work: the **implosion lens**, shaped explosive charges that crush a sphere of plutonium inward symmetrically enough to reach critical mass. To compute the shock-wave hydrodynamics he became one of the first people on Earth to *need* an electronic computer. *(Honest edge: he was a hawk, and stayed one. On preventive nuclear war against the Soviets he said, chillingly, "If you say why not bomb them tomorrow, I say why not today? If you say at five o'clock, I say why not one o'clock?" The mind that gave us the computer also helped give us the doctrine of mutually assured destruction. Keep the difficult parts difficult.)*
-- **Computing.** With Ulam (and Klára at the keyboard) he invented the **Monte Carlo method**. In 1945 he wrote the first description of **merge sort** (still the divide-and-conquer workhorse of **Sorting** *(not yet released)*). And he wrote the *First Draft of a Report on the EDVAC*, the document that defined the **stored-program computer** — the architecture in **Von Neumann machine** *(not yet released)*.
+- **Computing.** With Ulam (and Klára at the keyboard) he invented the **Monte Carlo method**. In 1945 he wrote the first description of **merge sort** (still the divide-and-conquer workhorse of [[Sorting]]). And he wrote the *First Draft of a Report on the EDVAC*, the document that defined the **stored-program computer** — the architecture in [[Von Neumann machine]].
 
 That last one carries the vault's one honest credit beat, with a special twist. The report went out under von Neumann's name alone, over hardware **Eckert and Mauchly** had built — and circulating it as published prior art helped sink their patents. But the accident had a consequence the lawsuit never intended: the fundamental architecture of the computer fell into the **public domain**. No one could own it. The "theft" of the credit quietly gave the computer to everyone. *(The full credit machinery is [[Stigler's Law of Eponymy]]; this story refuses to make it the spine — because there is a deeper spine.)*
 
@@ -90,7 +92,7 @@ Run it and the output is the program, character for character. The string `s` *i
 
 Then biology caught up. In **1953**, Watson and Crick found the structure of **DNA**, and the next decade showed the cell does *exactly what von Neumann said it must*: DNA is **translated** into proteins (read as instructions — the body) and separately **replicated** (copied as data — the inheritance). The distinction he had deduced from computation theory was sitting inside every living cell, and had been for four billion years. He reasoned out the logic of life **five years before anyone saw the molecule that implements it** — the vault's purest case of a theorem waiting for the evidence.
 
-![[vonneumann-dna-prophecy-comic.png|560]]
+![[vonneumann-dna-prophecy-comic.webp|560]]
 
 ### Act IV — The same idea, on every scale
 
@@ -99,7 +101,7 @@ Once you see it, you cannot stop seeing it. The thread of Act III is not an epis
 - **He discovered its logic** — the universal constructor, the description used twice (Act III).
 - **He founded its mathematics.** Game theory, through evolutionary biology, became the **replicator equation**: the calculus of which *strategies* copy themselves and survive in a population. The field he built to model conflict turned into the field that models *what propagates*.
 - **He fled its darkest form.** **Nazism** is self-replication of another kind — memetic, not molecular: an inhuman idea copied mind to mind and act to act, systematically, until it consumed the world he was born into. *(This scale is metaphor, not mechanism — but he of all people knew that what propagates need not be alive, and out-building that propagating evil is literally why he worked on the bomb.)*
-- **He spent his last strength on how patterns persist.** Dying, he wrote *The Computer and the Brain* (the unfinished Silliman Lectures) — the man who gave the computer its architecture asking how the *brain* computes and endures. The same brain-inspired thread that runs through his five "organs" in **Von Neumann machine** *(not yet released)*, closing on itself.
+- **He spent his last strength on how patterns persist.** Dying, he wrote *The Computer and the Brain* (the unfinished Silliman Lectures) — the man who gave the computer its architecture asking how the *brain* computes and endures. The same brain-inspired thread that runs through his five "organs" in [[Von Neumann machine]], closing on itself.
 
 Discovery, mathematics, history, mind. He understood copying-with-fidelity more deeply than anyone alive. And then it came for him on the one scale he could not out-think.
 
@@ -115,18 +117,18 @@ The accounts of the end are hard to read. The most rational man of his century �
 
 ## Cultural ripples
 
-- **The architecture of everything.** The phone in your pocket is a von Neumann machine; so is the data centre answering this sentence. (→ **Von Neumann machine** *(not yet released)*, **CPU Architecture and the Fetch-Execute Cycle** *(not yet released)*.)
+- **The architecture of everything.** The phone in your pocket is a von Neumann machine; so is the data centre answering this sentence. (→ [[Von Neumann machine]], [[CPU Architecture and the Fetch-Execute Cycle]].)
 - **Artificial life.** His self-reproducing **cellular automata** are the direct ancestor of Conway's *Game of Life*, of the whole field of artificial life, and of the **von Neumann probe** — the self-replicating spacecraft that haunts every serious discussion of how a civilisation could fill a galaxy (and so, of Fermi's question that opened this card).
 - **Game theory escaped mathematics.** It now underwrites economics, auction design, evolutionary biology (the replicator equation), and the grim arithmetic of nuclear deterrence.
 - **The public-domain computer.** Because no one could patent the architecture, everyone could build one. The accident of credit became a gift to the species.
 
 ## Where this surfaces in the vault
 
-- **Von Neumann machine** *(not yet released)* — the architecture; this Story is its human companion (the self-replication insight is the same code-as-data idea).
+- [[Von Neumann machine]] — the architecture; this Story is its human companion (the self-replication insight is the same code-as-data idea).
 - **Turing Machine** *(not yet released)* — the universal machine von Neumann made buildable; his self-replicator is a universal *constructor*, and the quine above is a cousin of the universal machine.
 - [[The Feynman Technique]] — the same interpret-vs-copy logic turned into a learning method: you understand an idea only when you can *rebuild* and *re-teach* it (knowledge that self-replicates). The methodology card this thread spun off.
-- **Sorting** *(not yet released)* — merge sort, which he wrote down first, in 1945.
-- **Information Theory** *(not yet released)* — **von Neumann entropy**, and the famous quip where he told Shannon to *"call it entropy"* (the receipt is on that card; the Boltzmann side is in [[Stories/Boltzmann's Tombstone]]).
+- [[Sorting]] — merge sort, which he wrote down first, in 1945.
+- [[Information Theory]] — **von Neumann entropy**, and the famous quip where he told Shannon to *"call it entropy"* (the receipt is on that card; the Boltzmann side is in [[Stories/Boltzmann's Tombstone]]).
 - [[Stories/The Boolean-to-Silicon Bridge]] — the 1945 EDVAC report in the long arc from logic to silicon.
 - [[Stories/Turing at Bletchley]] — the other founding mind of computing, and the other tragedy.
 - [[Stigler's Law of Eponymy]] — where the credit machinery lives, kept off this card's spine on purpose.

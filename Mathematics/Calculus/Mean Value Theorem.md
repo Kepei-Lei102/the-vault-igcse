@@ -1,10 +1,11 @@
 ---
 chinese: 中值定理 (zhōngzhí dìnglǐ)
+aliases:
+  - 中值定理
 prerequisites:
   - "[[Differentiation]]"
   - "[[Limit]]"
   - "[[Stationary Points]]"
-  - "[[Maclaurin Series]]"
 leads_to:
   - "[[Fundamental Theorem of Calculus]]"
   - "[[Properties of Definite Integrals]]"

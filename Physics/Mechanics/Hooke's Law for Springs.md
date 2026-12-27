@@ -1,18 +1,16 @@
 ---
 chinese: 胡克定律 (Húkè dìnglǜ)
+aliases:
+  - 胡克定律
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[Work, Energy and Power]]"
   - "[[Differentiation]]"
-  - "[[Maclaurin Series]]"
   - "[[Vectors]]"
-  - "[[Stories/Newton vs Hooke]]"
 leads_to:
   - "[[Simple Harmonic Motion]]"
   - "[[Stress, Strain and Young Modulus]]"
   - "[[Progressive Waves]]"
-  - "[[The Quantum Harmonic Oscillator]]"
-  - "[[Stories/The Pendulum Story]]"
   - "[[The Pendulum Story]]"
   - "[[Circular Motion]]"
   - "[[Elastic Strings and Springs]]"
@@ -79,7 +77,11 @@ The quantities:
 
 ### 中文锚点
 
-**胡克定律 (Húkè dìnglǜ)** = 弹簧 (或任何线性弹性系统) 被拉伸或压缩时，**恢复力与位移成正比、方向相反**。
+把吉他弦往旁边轻轻拨一点，或者用手往下按床垫里的弹簧：不管你把它往哪边拨偏、按偏，它都会朝**相反方向**使劲把你往平衡位置拽回来；拽得越远，回拉得越狠（$F = -kx$）。式子里那个负号才是灵魂——永远跟偏离对着干、永远指向老家。**胡克定律**之所以在物理里地位极高，是因为它绝不只是钢丝弹簧的脾气：小到两个成键原子稍微一错位，大到风里轻晃的步行桥，宇宙中几乎所有稳定系统只要在平衡点附近轻轻偏离一点，拉它回家的力就都长得跟弹簧一模一样。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | 数学 |
 |---|---|---|
@@ -89,8 +91,6 @@ The quantities:
 | Elastic potential energy | 弹性势能 (tánxìng shìnéng) | $\tfrac{1}{2} k x^2$ |
 | Elastic limit | 弹性极限 (tánxìng jíxiàn) | 弹簧超过此点后不再服从 $F = -kx$ |
 | Equilibrium (natural length) | 自然长度 / 平衡位置 (zìrán chángdù / pínghéng wèizhi) | $x = 0$ |
-
-中文物理早就介绍过 $F = kx$，但**英语物理体系把这条定律的地位看得比中国课本高得多** —— 它不只是"弹簧的性质"，而是**所有"靠近平衡位置的小振动"的统一形式**。本卡的核心任务，就是把"为什么宇宙中所有的振动看起来都像弹簧"讲清楚。
 
 ---
 
@@ -289,12 +289,12 @@ A spring of constant $k = 40~\text{N m}^{-1}$ hangs vertically. A mass $m = 0.20
 (a) At the new equilibrium, the spring's upward pull balances gravity:
 $$k\,x_0 = m g \quad \Rightarrow \quad x_0 = \frac{mg}{k} = \frac{(0.200)(9.81)}{40} = 0.049~\text{m}.$$
 
-(b) Let $\xi$ be the displacement *from the new equilibrium position* (not from the natural length). The forces on the mass are:
-- Spring pulls up: $-k(x_0 + \xi)$ (with up positive, so the spring force is $+k(x_0 + \xi)$ when measured as a magnitude pointing up, but we'll keep sign convention $\xi > 0 \Rightarrow$ mass is below equilibrium, spring is more stretched, restoring force is up = negative)
-- Gravity: $-mg$ (always down = negative).
+(b) Let $\xi$ be the downward displacement *from the new equilibrium position* (not from the natural length). Taking **downward as positive**:
+- Spring pulls up: $-k(x_0 + \xi)$ (for $\xi > 0$, the mass is below equilibrium, total extension is $x_0 + \xi$, and the upward spring pull is negative).
+- Gravity pulls down: $+mg$.
 
-Net force (taking up positive):
-$$F = +k(x_0 + \xi) - mg = kx_0 + k\xi - mg.$$
+Net force (taking downward positive):
+$$F = mg - k(x_0 + \xi) = mg - kx_0 - k\xi.$$
 
 But we *chose* $x_0$ so that $kx_0 = mg$. So those terms cancel and we are left with
 
@@ -302,7 +302,7 @@ $$F = -k\xi$$
 
 — *exactly* Hooke's Law about the new equilibrium. Newton's Second Law gives
 
-$$m\,\ddot{\xi} = -k\,\xi$$
+$$m\,\dfrac{d^2\xi}{dt^2} = -k\,\xi$$
 
 which is the **simple harmonic motion equation** (the topic of [[Simple Harmonic Motion]]). Gravity has dropped out entirely; it only *shifted* the equilibrium position. The oscillation about the shifted equilibrium is governed by the spring alone.
 
@@ -316,7 +316,7 @@ which is the **simple harmonic motion equation** (the topic of [[Simple Harmonic
 A mass $m = 0.500~\text{kg}$ on a horizontal frictionless surface is attached to a spring of constant $k = 200~\text{N m}^{-1}$. Find the period of oscillation.
 
 **Solution by Newton's Second Law.** With $\xi$ the displacement from equilibrium,
-$$m \ddot{\xi} = -k\xi \quad \Leftrightarrow \quad \ddot{\xi} = -\frac{k}{m}\xi.$$
+$$m \dfrac{d^2\xi}{dt^2} = -k\xi \quad \Leftrightarrow \quad \dfrac{d^2\xi}{dt^2} = -\frac{k}{m}\xi.$$
 
 This is the SHM equation with angular frequency $\omega = \sqrt{k/m}$. The period is
 
@@ -330,7 +330,7 @@ $$\tfrac{1}{2}kA^2 = \tfrac{1}{2}m v_{\max}^2 \quad \Rightarrow \quad v_{\max} =
 
 This recovers $\omega = \sqrt{k/m}$ — the same answer by an entirely different route. *Both routes agree because they describe the same physics.*
 
-The period formula $T = 2\pi\sqrt{m/k}$ is sitting on the IB Physics data sheet (Theme C.1.1) and the 9702 P4 formula sheet. It is also the *first* of many "$T = 2\pi\sqrt{\text{(stuff)}/\text{(more stuff)}}$" formulas you will meet — pendulum, LC circuit, physical pendulum, torsional oscillator. **All of them are Hooke's Law in disguise**, with $k$ replaced by whatever the local Hooke-constant happens to be.
+The period formula $T = 2\pi\sqrt{m/k}$ is sitting on the IB Physics data booklet (Theme C.1) and the AP Physics 1 equation sheet (Cambridge 9702 Paper 4 prints only $a = -\omega^2 x$). It is also the *first* of many "$T = 2\pi\sqrt{\text{(stuff)}/\text{(more stuff)}}$" formulas you will meet — pendulum, LC circuit, physical pendulum, torsional oscillator. **All of them are Hooke's Law in disguise**, with $k$ replaced by whatever the local Hooke-constant happens to be.
 
 ---
 
@@ -426,9 +426,9 @@ That is what this card teaches the hunter to trace.
 
 - Load–extension graphs, the spring constant $k = F/x$, and the limit of proportionality — graph reading and sketching; the energy formula is not required.
 
-### IB Physics (A.2.2 + C.1)
+### IB Physics (A.2, A.3 + C.1)
 
-- Enters as one of the listed contact forces in A.2.2 ($F_H = -kx$ and $E_H = \tfrac12 k(\Delta x)^2$ are both on the data booklet), then returns as the engine of SHM in C.1 ([[Simple Harmonic Motion]]).
+- Enters as one of the listed contact forces in A.2 ($F_{\text{H}} = -kx$ is on the data booklet), pairs with elastic potential energy in A.3 ($E_{\text{H}} = \tfrac12 k\Delta x^2$, also on the data booklet), and returns as the engine of SHM in C.1 ([[Simple Harmonic Motion]]).
 
 ### AP Physics (1 §2.8 · C Mechanics)
 
@@ -440,15 +440,15 @@ That is what this card teaches the hunter to trace.
 
 | Board | Hooke's Law $F=kx$ | Elastic PE $\tfrac{1}{2}kx^2$ | Mass-spring period $T = 2\pi\sqrt{m/k}$ |
 |---|---|---|---|
-| Cambridge IGCSE 0625 | Not on data sheet — must memorise | Not on data sheet — must memorise | Not in syllabus |
-| Cambridge A-Level 9702 | Not on data sheet — must memorise | Not on data sheet — must memorise | Not on data sheet (A-Level oscillations §17) — must memorise |
-| IB Physics | Not on data booklet — must memorise | Not on data booklet — must memorise | **On data booklet** (Theme C.1.1) |
-| AP Physics 1 | **On formula sheet** ($F_s = -k \lvert x \rvert$ form) | **On formula sheet** ($U_s = \tfrac{1}{2}k x^2$) | **On formula sheet** ($T_s = 2\pi\sqrt{m/k}$) |
+| Cambridge IGCSE 0625 | No formula sheet — must memorise ($k = F/x$) | Not in syllabus | Not in syllabus |
+| Cambridge A-Level 9702 | Not on data sheet — must memorise | Not on data sheet — must memorise | Not on data sheet (P4 prints $a = -\omega^2 x$ only) — derive or memorise |
+| IB Physics | **On data booklet** ($F_{\text{H}} = -kx$, A.2) | **On data booklet** ($E_{\text{H}} = \tfrac{1}{2}k\Delta x^2$, A.3) | **On data booklet** (Theme C.1) |
+| AP Physics 1 | **On formula sheet** ($\vec{F}_s = -k\Delta\vec{x}$) | **On formula sheet** ($U_s = \tfrac{1}{2}k(\Delta x)^2$) | **On formula sheet** ($T_s = 2\pi\sqrt{m/k}$) |
 
 Two takeaways for exam strategy:
 
-- **Hooke's Law itself ($F = kx$) is universally expected to be *memorised*** — no major board prints it on the data sheet. The reason is that the law is considered *definitional* of a spring, and so naming a quantity "$k$" without writing $F = kx$ would be circular.
-- **AP Physics 1 is the most generous board** — formula, energy, and period are all printed. **IB Physics provides the period only**. The Cambridge boards print *neither* — students are expected to derive the period from $\ddot{x} = -(k/m)x$.
+- **Cambridge prints none of the three; IB and AP print all three.** On 0625 (no formula sheet; energy and period off-syllabus) and 9702, $F = kx$ and $\tfrac{1}{2}kx^2$ must live in your head.
+- **For A-Level 9702 Paper 4 oscillations (§17)**, the data sheet gives $a = -\omega^2 x$ rather than $T = 2\pi\sqrt{m/k}$ — students bridge from $m\frac{d^2x}{dt^2} = -kx$ to $\omega = \sqrt{k/m}$ and $T = 2\pi/\omega$ themselves.
 
 ---
 
@@ -464,13 +464,13 @@ Two takeaways for exam strategy:
 - **Companion historical card:** [[Stories/Newton vs Hooke]] — the 1672–1703 priority war that gave Hooke this law (and Newton most of the rest of physics). The wave-particle irony at the end of that card connects directly to the QHO callout above: photons are quanta of Hooke-springs.
 
 - **Children:**
-   - [[Simple Harmonic Motion]] — solves $\ddot{x} = -(k/m)x$ explicitly, builds the full sin/cos solution, derives period and frequency rigorously.
+   - [[Simple Harmonic Motion]] — solves $\frac{d^2x}{dt^2} = -(k/m)x$ explicitly, builds the full sin/cos solution, derives period and frequency rigorously.
    - [[Stress, Strain and Young Modulus]] — explains *why* a spring has the spring constant it does, in terms of the material's microscopic structure.
    - [[Progressive Waves]] — the spatial generalisation of mass-spring → coupled mass-springs → wave equation.
-   - [[The Quantum Harmonic Oscillator]] — the deepest payoff of the Taylor-expansion argument.
+   - The Quantum Harmonic Oscillator — the deepest payoff of the Taylor-expansion argument.
 
 - **Cross-domain math bridges:**
-   - [[Differential Equations]] — $m\ddot{x} = -kx$ is the prototypical second-order linear ODE; everything you ever learn about linear ODEs is calibrated against this equation.
+   - [[Differential Equations]] — $m\frac{d^2x}{dt^2} = -kx$ is the prototypical second-order linear ODE; everything you ever learn about linear ODEs is calibrated against this equation.
    - [[Trigonometric Functions]] — sinusoidal motion is the solution; without trig there is no SHM.
 
 - **Misconception traps cleared:** $F = -kx$ is **not** a property of springs; the minus sign **is** the point; the elastic limit is **not** the breaking point; $W = \tfrac{1}{2}kx^2$ **not** $W = kx^2$; gravity **shifts equilibrium** but does not change the oscillation period.

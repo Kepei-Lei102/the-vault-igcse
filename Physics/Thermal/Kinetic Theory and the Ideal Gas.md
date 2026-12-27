@@ -1,5 +1,8 @@
 ---
 chinese: 气体动理论与理想气体 (qìtǐ dònglǐlùn yǔ lǐxiǎng qìtǐ)
+aliases:
+  - Kinetic Theory of Gases
+  - 气体动理论与理想气体
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[Linear Momentum]]"
@@ -109,6 +112,8 @@ Stitch the three together and you get the **combined gas law** $\dfrac{pV}{T} = 
 
 The triumph of kinetic theory is that it **derives this same equation from the picture of molecules as bouncing balls** — and tells you what the thermometer was secretly measuring all along.
 
+**离线试玩 · Play offline**　[末班车的门 · Last Train, Last Take](../../Explorables%20离线互动馆/气体工坊/末班车的门.html)。把活塞推到一半，按住不动。体积保持不变时，观察压力表的指针往哪边走。
+
 ## What "ideal" means — the assumptions
 
 The model is a deliberate idealisation. A gas is **ideal** when:
@@ -194,7 +199,7 @@ $$nRT = NkT \;\Longrightarrow\; nRT = nN_A kT \;\Longrightarrow\; \boxed{k = \fr
 
 So the **Boltzmann constant is just the gas constant *per molecule*** — you take the per-mole bookkeeping constant $R$ and divide out Avogadro's number to get the per-molecule version. Numerically $k = 8.31 / (6.02\times10^{23}) = 1.38\times10^{-23}\,\text{J K}^{-1}$.
 
-This is the same $k$ that appears in **[[Stories/Boltzmann's Tombstone|Boltzmann's entropy formula]]** $S = k\ln W$ and in the thermal-energy scale $k_B T$ underlying noise in electrical systems (see **Information Theory** *(not yet released)*). It is the universal conversion factor between **temperature and energy** — "how many joules is one kelvin worth, per molecule." Encountering the same $k$ in the pressure of a gas, the entropy of a black hole, and the thermal noise in a wire is not a coincidence: all three are statements about molecules (or microstates) carrying energy $\sim kT$ apiece.
+This is the same $k$ that appears in **[[Stories/Boltzmann's Tombstone|Boltzmann's entropy formula]]** $S = k\ln W$ and in the thermal-energy scale $k_B T$ underlying noise in electrical systems (see [[Information Theory]]). It is the universal conversion factor between **temperature and energy** — "how many joules is one kelvin worth, per molecule." Encountering the same $k$ in the pressure of a gas, the entropy of a black hole, and the thermal noise in a wire is not a coincidence: all three are statements about molecules (or microstates) carrying energy $\sim kT$ apiece.
 
 ## r.m.s. speed and the spread of speeds
 
@@ -324,7 +329,7 @@ Both SL and HL study the particle model, temperature and internal energy in B.1.
 - **The same gas, a million kilometres across:** [[Stellar Evolution]] — $p = nkT$ is what holds a star up against its own gravity, and balancing the two gives the Sun's core temperature from its mass and radius.
 - **Cross-domain — mathematics:** [[Normal Distribution]] (each velocity component is Gaussian; the speed is the length of a 3-D normal vector → Maxwell–Boltzmann), [[Why Probability and Statistics]] (the whole model is "average over a population," and Maxwell–Boltzmann/Bose–Einstein/Fermi–Dirac statistics are combinatorial counting).
 - **Story partner:** [[Stories/Boltzmann's Tombstone]] — the same constant $k$, statistical mechanics, and the man who argued atoms were real while this very model still needed defending.
-- **The same $k$ elsewhere:** **Information Theory** *(not yet released)* — Boltzmann's $S = k\ln W$ is Shannon's entropy in physics units, and $k_BT$ sets the thermal-energy scale behind electrical noise.
+- **The same $k$ elsewhere:** [[Information Theory]] — Boltzmann's $S = k\ln W$ is Shannon's entropy in physics units, and $k_BT$ sets the thermal-energy scale behind electrical noise.
 - **For 9702 students:** see the verified given-versus-recall distinction in Exam Notes; the kinetic-pressure formula is supplied on Paper 4, but its derivation remains required.
 
 ## Sources and further reading

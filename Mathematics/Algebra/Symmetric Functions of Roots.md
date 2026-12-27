@@ -1,5 +1,7 @@
 ---
 chinese: 根的对称函数 (gēn de duìchèn hánshù)
+aliases:
+  - 根的对称函数
 prerequisites:
   - "[[Quadratic Equations]]"
   - "[[Polynomial Division]]"
@@ -156,7 +158,7 @@ A control system — a drone holding altitude, a car's cruise control, an amplif
 
 ### Why a scratched CD still plays
 
-The best one — and small enough to run by hand. Data on a CD, a QR code, or a signal from a spacecraft carries extra symbols so that damage can be repaired: **Reed–Solomon** coding. The decoder's difficulty is that it cannot see *where* the damage is. Watch it find out. *(How anyone came to want this, from a ruined weekend in 1947 to a QR code surviving a coffee stain, is [[Stories/A Fight With the Inevitable Errors]]; the school-syllabus layer beneath it — parity, checksums, check digits — is **Error Detection and Correction** *(not yet released)*.)*
+The best one — and small enough to run by hand. Data on a CD, a QR code, or a signal from a spacecraft carries extra symbols so that damage can be repaired: **Reed–Solomon** coding. The decoder's difficulty is that it cannot see *where* the damage is. Watch it find out. *(How anyone came to want this, from a ruined weekend in 1947 to a QR code surviving a coffee stain, is [[Stories/A Fight With the Inevitable Errors]]; the school-syllabus layer beneath it — parity, checksums, check digits — is [[Error Detection and Correction]].)*
 
 **Work with the numbers $0$ to $10$**, adding and multiplying as usual and then taking the remainder on division by $11$ — every "$\equiv$" below means *after that remainder*.
 
@@ -220,7 +222,7 @@ A real decoder carries one more unknown per error, because it must also work out
 >
 > Zero still earns its keep, though. If only *one* symbol is damaged then $e_2 = 0$, so the quadratic factors as $x(x - X_1)$ — a root of $0$ appears, is thrown away as not-a-position, and the decoder thereby learns it was dealing with one error rather than two. If nothing is damaged at all, both roots are $0$ and the block is declared clean. The forbidden value is what reports *fewer errors than I was built for*.
 >
-> Now set that beside **Arrays** *(not yet released)*, where counting from zero is exactly **right**, and the contrast is the real lesson. There the index is an **offset added** to a base address, and adding zero is harmless — it is the identity, which is precisely why the first element sits at offset $0$. Here the index is a **multiplier**, and zero is the one number that annihilates whatever it touches. Same word, opposite verdicts, and the deciding question is only ever *is this index added, or multiplied?*
+> Now set that beside [[Arrays]], where counting from zero is exactly **right**, and the contrast is the real lesson. There the index is an **offset added** to a base address, and adding zero is harmless — it is the identity, which is precisely why the first element sits at offset $0$. Here the index is a **multiplier**, and zero is the one number that annihilates whatever it touches. Same word, opposite verdicts, and the deciding question is only ever *is this index added, or multiplied?*
 
 ### And the habit underneath
 
@@ -460,7 +462,7 @@ Edexcel places roots of polynomials in **Further Pure 1**, AQA and OCR in their 
 - **Proof ingredient:** [[Polynomial Division]] and the factor theorem in [[Remainder and Factor Theorems]] — why a root forces a linear factor, which is what licenses writing $a(x-\alpha)(x-\beta)\cdots$ in the first place; [[Binomial Theorem]] — the expansion that does the work in every shift substitution.
 - **Neighbour:** [[Substitution Equations]] — substitution used to *solve* an equation by reducing it to a familiar one; here the same tool is used to *transform the roots* of an equation nobody intends to solve.
 - **Extends to:** [[Summation of Series]] — the next Further Pure 1 section, and the natural sequel: power sums are series, and the method-of-differences machinery there answers the same "sum something without evaluating its terms" instinct.
-- **Where it is actually used:** **Error Detection and Correction** *(not yet released)* — the syllabus layer this sits on top of, from a single parity bit to the parity block that locates its own damage; and [[Stories/A Fight With the Inevitable Errors]] — the people who wanted it, and the fifty years between the question and the QR code.
+- **Where it is actually used:** [[Error Detection and Correction]] — the syllabus layer this sits on top of, from a single parity bit to the parity block that locates its own damage; and [[Stories/A Fight With the Inevitable Errors]] — the people who wanted it, and the fifty years between the question and the QR code.
 - **Named instance:** [[Discriminant]] — $b^2-4ac$ met as a rule for counting roots, and revealed above as $a^2(\alpha-\beta)^2$: the smallest symmetric function that is not one of the elementary ones, and the reason its sign says what it says.
 - **Where the idea leads:** [[Complex Numbers]] — a real quartic's non-real roots come in conjugate pairs, which is itself a statement about symmetry; [[Matrix]] — a matrix's characteristic equation has the same relations, so its trace is $\sum\lambda$ and its determinant is $\prod\lambda$, a fact Further Pure 2 leans on heavily.
 - **For 9231 students:** [[MF19 Reference (9231)]] — and here the answer is blunt: nothing on this page is printed. Derive the relations from the expansion rather than trusting recall.

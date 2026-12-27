@@ -1,5 +1,7 @@
 ---
 chinese: 估算 (gūsuàn)
+aliases:
+  - 估算
 prerequisites:
   - "[[Rounding (Vocab)]]"
   - "[[Standard Form (Vocab)]]"

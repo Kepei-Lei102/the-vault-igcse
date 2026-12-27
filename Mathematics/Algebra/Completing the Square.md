@@ -1,5 +1,7 @@
 ---
 chinese: 配方法 (pèifāng fǎ)
+aliases:
+  - 配方法
 prerequisites:
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Expanding Brackets (Vocab)]]"

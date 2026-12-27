@@ -1,5 +1,7 @@
 ---
 chinese: 三角函数特殊值 (sānjiǎo hánshù tèshū zhí)
+aliases:
+  - 三角函数特殊值
 prerequisites:
   - "[[Trigonometric Ratios]]"
   - "[[Pythagoras Theorem]]"
@@ -20,7 +22,6 @@ tags:
   - syllabus/0580-E6-3
   - type/reference
   - misconception/decimal-vs-exact
-
 ---
 
 # Exact Trigonometric Values 三角函数特殊值

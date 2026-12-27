@@ -1,5 +1,7 @@
 ---
 chinese: 余式定理与因式定理 (yúshì dìnglǐ yǔ yīnshì dìnglǐ)
+aliases:
+  - 余式定理与因式定理
 prerequisites:
   - "[[Quadratic Equations]]"
   - "[[Factorising (Vocab)]]"
@@ -8,8 +10,6 @@ prerequisites:
   - "[[Algebraic Fractions (Vocab)]]"
 leads_to:
   - "[[Polynomial Division]]"
-  - "[[Factorising Polynomials]]"
-  - "[[Cubic Equations]]"
   - "[[Cubic Graphs]]"
   - "[[Graphs of Functions]]"
 tags:
@@ -322,8 +322,8 @@ In ring theory, the Remainder Theorem generalises to polynomial rings $F[x]$ ove
 - **Prerequisite:** [[Factorising (Vocab)]] — the general factoring vocabulary (HCF, DOTS, trinomial, cross method)
 - **Prerequisite:** [[Expanding Brackets (Vocab)]] — needed to check factorisations and do division-by-inspection
 - **Parallel:** [[Algebraic Proof]] — the Remainder and Factor Theorems are textbook examples of *identity + clever substitution* proofs
-- **Leads to:** [[Factorising Polynomials]] — the syllabus's next step: use these theorems systematically on cubics and beyond
-- **Leads to:** [[Cubic Equations]] — solving $ax^3 + bx^2 + cx + d = 0$ starts with finding one root by the Factor Theorem
+- **Leads to:** Factorising Polynomials — the syllabus's next step: use these theorems systematically on cubics and beyond
+- **Leads to:** [[Cubic Graphs|Cubic Equations]] — solving $ax^3 + bx^2 + cx + d = 0$ starts with finding one root by the Factor Theorem
 - **Leads to:** [[Cubic Graphs]] — the roots you find are the $x$-intercepts of the sketch
 - **Leads to:** [[Graphs of Functions]] — *roots ↔ $x$-intercepts ↔ factors* is the through-line for every polynomial
 - **Generalises into:** [[Polynomial Division]] — the general long-division algorithm for any divisor, not just linear; this card's $f(x) = (x-a)q(x) + R$ is the linear special case where the shortcut $R = f(a)$ exists. For 9709 P3 §3.1 partial-fractions setup, the general card is the workhorse.

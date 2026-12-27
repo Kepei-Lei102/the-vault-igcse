@@ -4,6 +4,7 @@ aliases:
   - Pauli Principle
   - Fermi Gas
   - Degeneracy Pressure
+  - 泡利不相容原理
 prerequisites:
   - "[[Wave-Particle Duality]]"
   - "[[Energy Levels and Line Spectra]]"

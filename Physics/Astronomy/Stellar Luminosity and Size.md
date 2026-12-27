@@ -1,11 +1,15 @@
 ---
 chinese: 恒星的光度与大小 (héngxīng de guāngdù yǔ dàxiǎo)
+aliases:
+  - 恒星的光度与大小
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Electromagnetic Spectrum]]"
 leads_to:
   - "[[Hubble's Law and the Expanding Universe]]"
   - "[[Stellar Evolution]]"
+  - "[[Cosmology]]"
+  - "[[Exoplanets]]"
 teach_together:
   - "[[Henrietta Leavitt and the Cosmic Yardstick]]"
   - "[[Energy Levels and Line Spectra]]"

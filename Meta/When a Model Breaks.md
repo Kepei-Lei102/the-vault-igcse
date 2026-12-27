@@ -1,5 +1,7 @@
 ---
 chinese: 当模型失灵时 (dāng móxíng shīlíng shí)
+aliases:
+  - 当模型失灵时
 prerequisites:
   - "[[Laws and Theorems]]"
   - "[[Learning as Verification]]"
@@ -7,6 +9,7 @@ leads_to: []
 teach_together:
   - "[[The Corn Wouldn’t Behave]]"
   - "[[Change the Representation]]"
+  - "[[From Instinct to Equations]]"
 tags:
   - subject/methodology
   - subject/philosophy

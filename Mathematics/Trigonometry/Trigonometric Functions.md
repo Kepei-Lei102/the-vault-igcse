@@ -1,5 +1,7 @@
 ---
 chinese: 三角函数 (sānjiǎo hánshù)
+aliases:
+  - 三角函数
 prerequisites:
   - "[[Trigonometric Ratios]]"
   - "[[Cartesian Coordinates (Vocab)]]"
@@ -9,7 +11,7 @@ leads_to:
   - "[[Trigonometric Identities]]"
   - "[[Trigonometric Equations]]"
   - "[[Radians]]"
-  - "[[Graph Transformations]]"
+  - "[[Graphs of Functions]]"
   - "[[Integration]]"
   - "[[Second-Order Differential Equations]]"
   - "[[Differentiation Rules]]"
@@ -37,7 +39,6 @@ tags:
   - curriculum/Cambridge-0580
   - curriculum/Edexcel-IAL
   - type/deep
-
 ---
 
 # Trigonometric Functions 三角函数
@@ -58,7 +59,7 @@ These are **not** three different topics. They are **three windows into the same
 
 ### 中文锚点
 
-三角函数 = 三角比升级为函数。比值只在直角三角形中有效 ($0°$–$90°$)；函数对**任意角度**都有定义。理解三角函数的关键是三种视角——三角形、单位圆、波形——它们描述的是**同一个东西**。
+盯着自行车轮边缘那个发光的气门嘴一圈圈转动：在直角三角形里，锐角一碰到 $90^\circ$ 就到头了；可车轮转过 $90^\circ$ 后还能继续转到 $180^\circ$、$360^\circ$，甚至反着转。把车轮看成一个半径为 $1$ 的单位圆；气门嘴转到任意角度 $\theta$ 时，相对圆心的竖直高度（纵坐标）就是 $\sin\theta$，水平位置（横坐标）就是 $\cos\theta$——原本只能在直角三角形里定义的比值，一下子推广成了对任意实数都有定义的光滑函数，也就是**三角函数**；再让车轮随时间匀速转动，把气门嘴的高度随时间的变化画出来，就是一条起伏的正弦曲线。
 
 ---
 
@@ -360,7 +361,7 @@ $\sin < 0$ means $y < 0$: below the $x$-axis, so quadrant III or IV. $\cos > 0$ 
 
 1. **Measuring the angle from the wrong axis.** The unit-circle angle is measured from the **positive $x$-axis**, anticlockwise. Not from the $y$-axis, not clockwise (unless negative).
 2. **Forgetting that reference angles are always acute.** The reference angle for $210°$ is $30°$, not $210°$. It's the acute angle between the radius and the nearest $x$-axis arm.
-3. **Period formula confusion.** Period $= \dfrac{360°}{b}$, not $360° \times b$. Larger $b$ makes the wave **faster** (shorter period), not slower.
+3. **Period formula confusion.** Period $= \dfrac{360°}{\lvert b \rvert}$, not $360° \times b$. Larger $\lvert b \rvert$ makes the wave **faster** (shorter period), not slower.
 4. **Reading amplitude from the graph wrong.** Amplitude is measured from the **centre line** to the peak, not from trough to peak. Trough-to-peak is $2a$, not $a$.
 5. **Not factoring before reading phase shift.** In $y = \sin(2\theta - 60°)$, the phase shift is $30°$ right, not $60°$ right. Factor out the $b$ first.
 6. **Treating $\tan$ like $\sin$ and $\cos$.** Tangent has period $180°$, no amplitude (it goes to $\pm\infty$), and vertical asymptotes. It's a fundamentally different shape.
@@ -389,9 +390,13 @@ $\sin < 0$ means $y < 0$: below the $x$-axis, so quadrant III or IV. $\cos > 0$ 
 
 "Sine, cosine and tangent functions. Their graphs, symmetries and periodicity", where "Knowledge of graphs of curves with equations such as $y = 3\sin x$, $y = \sin\!\left(x + \tfrac{\pi}{6}\right)$, $y = \sin 2x$ is expected".
 
-### Where this is *not* examined, and what is unverified
+### OxfordAQA 9660 (AS / A-Level), PP1.2 & P2.4
 
-Cambridge 0580 Core and OxfordAQA 9260 Core stop at right-angled ratios. OxfordAQA 9660 places the functions in PP1.2 alongside its equation row, but its graph wording was not quoted in this sweep. AP Precalculus and the IB Mathematics guides are not on file, so the AP and IB claims recorded in this card's tags are not verified against a PDF; AP Calculus assumes the functions and their graphs as prior knowledge.
+**PP1.2** covers "Sine, cosine and tangent functions. Their graphs, symmetries and periodicity" (explicitly noting that "the concepts of odd and even functions are not required"), together with $\tan\theta = \dfrac{\sin\theta}{\cos\theta}$, $\sin^2\theta + \cos^2\theta = 1$, and simple trigonometric equations in degrees or radians. **P2.4** adds secant, cosecant, and cotangent (domains, graphs, and $1 + \tan^2 x = \sec^2 x$, $1 + \cot^2 x = \operatorname{cosec}^2 x$) alongside $\sin^{-1}$, $\cos^{-1}$, and $\tan^{-1}$.
+
+### Where this is *not* examined
+
+Cambridge 0580 Core and OxfordAQA 9260 Core stop at right-angled ratios; AP Calculus AB and BC assume the trigonometric functions and their graphs as prerequisite knowledge rather than examining them as a standalone unit.
 
 ---
 
@@ -399,7 +404,7 @@ Cambridge 0580 Core and OxfordAQA 9260 Core stop at right-angled ratios. OxfordA
 
 ### Simple Harmonic Motion — the Sine Wave Runs Physics
 
-The sine wave is the unique function satisfying $\dfrac{d^2y}{d\theta^2} = -y$ — acceleration proportional and opposite to displacement. This is the equation of **simple harmonic motion**, the single most important differential equation in physics. Every pendulum, every vibrating string, every photon obeys it. This is a university-level topic (differential equations), but the setup — "the wave that accelerates back toward zero" — is exactly what you see in the sine graph.
+With $\theta$ in radians, sinusoidal waves $y = A\sin\theta + B\cos\theta$ are the solutions of $\dfrac{d^2y}{d\theta^2} = -y$ — acceleration proportional and opposite to displacement. This is the equation of **simple harmonic motion**, the single most important differential equation in physics. Every pendulum, every vibrating string, every photon obeys it. This is a university-level topic (differential equations), but the setup — "the wave that accelerates back toward zero" — is exactly what you see in the sine graph.
 
 ### Fourier Analysis — How Trig Takes Over the World
 
@@ -418,5 +423,5 @@ A triangle you can draw with a ruler and protractor leads to the mathematics tha
 - **Leads to:** [[Sine and Cosine Rules]] — extending trig to non-right triangles
 - **Leads to:** [[Trigonometric Identities]] — proving relationships between the functions (0606 §10.4, §10.6)
 - **Leads to:** [[Trigonometric Equations]] — solving equations like $2\sin\theta - 1 = 0$ for multiple solutions (the ruler method in action)
-- **Leads to:** [[Graph Transformations]] — the general $y = af(b(\theta - c)) + d$ form applied to any function
+- **Leads to:** [[Graphs of Functions|Graph Transformations]] — the general $y = af(b(\theta - c)) + d$ form applied to any function
 - **Parallel:** [[Completing the Square]] — discriminant's $\Delta < 0$ introduced $i = \sqrt{-1}$; Euler's formula $e^{i\theta} = \cos\theta + i\sin\theta$ unites trig functions with complex exponentials

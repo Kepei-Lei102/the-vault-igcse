@@ -1,5 +1,7 @@
 ---
 chinese: 三角恒等式 (sānjiǎo héngděngshì)
+aliases:
+  - 三角恒等式
 prerequisites:
   - "[[Trigonometric Functions]]"
   - "[[Trigonometric Ratios]]"
@@ -43,7 +45,6 @@ tags:
   - notation/cot
   - misconception/identity-vs-equation
   - misconception/sin-squared-notation
-
 ---
 
 # Trigonometric Identities 三角恒等式
@@ -64,10 +65,15 @@ This is true for **every** real number $x$. Plug in $x = 0$, $x = \pi/4$, $x = \
 
 盯着钟表的指针尖看：它一会儿向上，一会儿向左，可离表盘中心的距离始终没变。横着偏了多少、竖着偏了多少，看似各自在变，其实被指针的长度绑在一起。把指针长度算作“1”，横向、纵向的偏移量就分别是余弦和正弦；勾股定理说，它们的平方加起来永远是一。这里记录的不是指针停在某个位置的巧合，而是它怎么转都改不了的关系——这就是恒等式的意思。
 
+---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge `9709` Paper 1 (§1.5):** Focus on $\sin^2 x + \cos^2 x \equiv 1$ and $\tan x \equiv \dfrac{\sin x}{\cos x}$ in simplifying expressions, proving identities, and solving equations.
+> - **Cambridge `0606` (§10.4, §10.6):** Add the reciprocal definitions ($\sec, \csc, \cot$), the two corollary Pythagorean identities ($\tan^2 x + 1 \equiv \sec^2 x$, $1 + \cot^2 x \equiv \csc^2 x$), and **Worked Identity Proofs**; stop before Sum and Difference Formulas.
+> - **A-Level Pure (`9709` P2 §2.3 / P3 §3.3, Edexcel IAL P2/P3, OxAQA `9660`):** Read the full card including **Sum and Difference**, **Double-Angle**, and the **$R$-formula** ($a\sin\theta + b\cos\theta$). (`0580` and `9260` do not examine trigonometric identities.)
+
 > [!tip] Identity vs equation — keep them separate
 > $\sin^2 x + \cos^2 x = 1$ is an **identity** — universally true. $\sin x = \tfrac{1}{2}$ is an **equation** — true only at $x = \pi/6, 5\pi/6, \pi/6 + 2\pi, \dots$ When 0606 §10.6 says *"prove that …"*, they want an identity argument: start with one side, use known identities, transform it into the other side. Solving for $x$ would be the wrong response.
-
----
 
 ## The Pythagorean Identity — Three Derivations
 
@@ -306,6 +312,22 @@ The four standard tactics covered above: (1) convert to $\sin$ and $\cos$; (2) c
 3. **Treating an identity proof as solving an equation.** "Prove that LHS = RHS" does *not* mean "solve LHS = RHS for $x$". It means: starting from one side, transform it via known identities until you reach the other side. Never *assume* the identity at the start and manipulate both sides — that's a logical mistake (you've assumed what you wanted to prove).
 4. **Sign drift in sum/difference formulas.** $\cos(A + B) = \cos A\cos B - \sin A\sin B$ (minus). $\cos(A - B) = \cos A\cos B + \sin A\sin B$ (plus). The cos formulas *flip* the sign; the sin formulas *keep* it. The mnemonic: "**c**os contradicts, **s**in stays."
 5. **Domain blindness.** Identities like $\tan x = \sin x / \cos x$ hold *where both sides are defined* — at $x = \pi/2$, both sides are undefined and the identity is silent there. In a proof you don't normally need to flag this, but for a *rigorous* proof on a high-mark question, mention "for $\cos x \neq 0$" to be safe.
+
+## Check your understanding
+
+1. Simplify $\sin x \tan x + \cos x$ to a single trigonometric function (stating where it is defined).
+   > [!success]- Check your reasoning
+   > Convert $\tan x = \dfrac{\sin x}{\cos x}$ (for $\cos x \neq 0$) and put over the common denominator $\cos x$:
+   > $$\sin x \cdot \frac{\sin x}{\cos x} + \cos x = \frac{\sin^2 x + \cos^2 x}{\cos x} = \frac{1}{\cos x} = \mathbf{\sec x}.$$
+
+2. Without a calculator, evaluate $\cos 75°$ in exact surd form.
+   > [!success]- Check your reasoning
+   > Split $75° = 45° + 30°$ and apply $\cos(A + B) = \cos A\cos B - \sin A\sin B$ (remembering $\cos$ flips the sign):
+   > $$\cos 75° = \cos 45°\cos 30° - \sin 45°\sin 30° = \frac{\sqrt{2}}{2}\cdot\frac{\sqrt{3}}{2} - \frac{\sqrt{2}}{2}\cdot\frac{1}{2} = \mathbf{\frac{\sqrt{6} - \sqrt{2}}{4}}.$$
+
+3. A student attempts to prove $\sec^2 x - \tan^2 x = 1$ by starting from $\sec^2 x - \tan^2 x = 1$, multiplying both sides by $\cos^2 x$ to write $1 - \sin^2 x = \cos^2 x$, and concluding $\sin^2 x + \cos^2 x = 1\;\checkmark$. Why does an examiner withhold the final proof mark unless the direction is reversed?
+   > [!success]- Check your reasoning
+   > Starting from the target equality **assumes what is to be proved** ($P \Rightarrow \text{True}$ does not prove $P$ unless reversibility and $\cos x \neq 0$ are explicitly argued). Instead, start from $\text{LHS} = \sec^2 x - \tan^2 x = \dfrac{1 - \sin^2 x}{\cos^2 x} = \dfrac{\cos^2 x}{\cos^2 x} = 1 = \text{RHS}$ (for $\cos x \neq 0$).
 
 ---
 

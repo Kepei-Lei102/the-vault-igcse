@@ -1,10 +1,12 @@
 ---
 chinese: 行列式与逆矩阵 (hánglièshì yǔ nì jǔzhèn)
+aliases:
+  - Inverse Matrix
+  - 行列式与逆矩阵
 prerequisites:
   - "[[Matrix]]"
   - "[[Identity Matrix]]"
   - "[[Matrix Transformations]]"
-  - "[[Laplace and Napoleon]]"
 leads_to:
   - "[[Multiple Integrals]]"
   - "[[Invariant Points and Lines]]"

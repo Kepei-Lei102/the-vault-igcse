@@ -1,5 +1,7 @@
 ---
 chinese: 向量的模 (xiàngliàng de mó)
+aliases:
+  - 向量的模
 prerequisites:
   - "[[Vectors]]"
   - "[[Pythagoras Theorem]]"

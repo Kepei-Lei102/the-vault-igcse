@@ -1,5 +1,8 @@
 ---
 chinese: 欧拉公式与棣莫弗定理 (ōulā gōngshì yǔ dìmòfú dìnglǐ)
+aliases:
+  - Roots of Unity
+  - 欧拉公式与棣莫弗定理
 prerequisites:
   - "[[Complex Numbers]]"
   - "[[Trigonometric Identities]]"
@@ -7,6 +10,7 @@ prerequisites:
   - "[[Radians]]"
   - "[[Binomial Theorem]]"
   - "[[Maclaurin Series]]"
+  - "[[Group Theory]]"
 leads_to:
   - "[[Heptadecagon]]"
   - "[[Differential Equations]]"

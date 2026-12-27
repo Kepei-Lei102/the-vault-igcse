@@ -1,5 +1,7 @@
 ---
 chinese: 文本编码 (wénběn biānmǎ)
+aliases:
+  - 文本编码
 prerequisites:
   - "[[Number Bases]]"
   - "[[Bitwise Operations]]"
@@ -72,7 +74,7 @@ For ASCII the two layers coincide (one small number, one byte), which is exactly
 - `c − 'a'` — a letter's **alphabet index** (0–25);
 - `c ± 32` (or flip bit 5) — the **other case**.
 
-The classic payoff is the **Caesar shift**: rotate any letter by $k$ places with $(c - \texttt{'A'} + k) \bmod 26 + \texttt{'A'}$ — convert to alphabet index, walk $k$ steps around the circle ([[Modular Arithmetic]]), convert back. Every string algorithm you will ever write — searching, sorting, hashing, parsing — leans on character algebra somewhere. Text does maths **because the treaty was engineered to make it so.**
+The classic payoff is the **Caesar shift**: rotate any letter by $k$ places with $(c - \texttt{'A'} + k) \bmod 26 + \texttt{'A'}$ — convert to alphabet index, walk $k$ steps around the circle (Modular Arithmetic), convert back. Every string algorithm you will ever write — searching, sorting, hashing, parsing — leans on character algebra somewhere. Text does maths **because the treaty was engineered to make it so.**
 
 > [!tip] Why 7 bits, when a byte has 8?
 > In 1963 the 8th bit was spent on *parity* — a simple transmission-error check. When parity moved elsewhere, the spare bit meant every ASCII byte had a free slot on top: values 128–255, unassigned. That spare half-byte is where the trouble started.
@@ -141,7 +143,7 @@ byte3 = 0x80 | (cp & 0x3F)           bottom 6 bits:  0x80 | 0x20 = 0xA0
 1. **Every ASCII file is already valid UTF-8.** One-byte characters use the pattern `0xxxxxxx` — which *is* ASCII, bit for bit. Decades of existing English text needed no conversion. This single property is most of why UTF-8 won.
 2. **Self-synchronising.** A first byte and a continuation byte can never be confused (`0…`/`110…`/`1110…`/`11110…` vs `10…`). Jump into the middle of a file and you can always find the next character boundary within 3 bytes — a corrupted byte damages one character, not the rest of the file.
 3. **No fake ASCII.** A multi-byte character contains no bytes below 128, so a `/` or `"` can never appear by accident inside a 汉字's bytes — old ASCII-assuming software stays safe.
-4. **Frequency-matched cost.** The most common characters of computing (ASCII) cost 1 byte; rarer ones cost more — the same "common = short" instinct that powers **Compression** *(not yet released)*.
+4. **Frequency-matched cost.** The most common characters of computing (ASCII) cost 1 byte; rarer ones cost more — the same "common = short" instinct that powers [[Compression]].
 
 > [!info] Designed on a placemat
 > UTF-8 was sketched in September 1992 by **Ken Thompson** and **Rob Pike** — reportedly on a diner placemat in New Jersey, in one evening, after a proposal they disliked crossed their desks. Thompson had already co-created Unix; fifteen years later the same two men would be two of the three creators of the **Go programming language** — which is why Go handles text as UTF-8 to the bone, no conversion layer, by birthright. Some treaties take decades of committee; this one took dinner.
@@ -156,7 +158,7 @@ Wrong-treaty decoding produces *recognisable species* of garbage. Each one is a 
 - **锟斤拷 (kūn jīn kǎo)** — the most famous Chinese mojibake, and a *two-stage* accident. Stage 1: some text fails to decode, and the system replaces each bad character with Unicode's official replacement character � (U+FFFD, UTF-8 `EF BF BD`). Stage 2: that repaired UTF-8 is then read as GBK, which groups bytes in *pairs*: `EF BF · BD EF · BF BD` → 锟 · 斤 · 拷. Two replacement characters, misread, spell three nonsense 汉字 — corruption *of* corruption.
 - **烫烫烫 (tàng tàng tàng)** — not an encoding error at all! Microsoft's C++ compiler fills *uninitialised stack memory* with the debug byte `CC`. Print that memory as GBK text and `CC CC` = 烫. A console screaming 烫烫烫 ("scalding!") means: you printed a variable you never assigned. (Uninitialised *heap* is filled `CD` — `CD CD` = 屯, so 屯屯屯 tells you which mistake you made.)
 
-![[text-encoding-tang-comic.png|697]]
+![[text-encoding-tang-comic.webp|697]]
 
 *(The robot's reply is the byte `0x3F` — decode it yourself with the ASCII skills above.)*
 
@@ -203,8 +205,8 @@ Text encoding is **not a named statement**: A1.2's published representation word
 - **Prerequisite:** [[Number Bases]] — every encoding table is read in hex; byte ↔ two hex digits is the working skill throughout.
 - **Prerequisite:** [[Bitwise Operations]] — ASCII's engineered layout (bit-5 case flip, digit low-nibble) exists *so that* masking tricks work on text.
 - **Siblings:** [[Sound Encoding]] and [[Image Encoding]] — the continuous signals, where representation means *measurement* (sampling) rather than *convention*. Text is the odd one out: already discrete, so purely a treaty.
-- **Sequel:** **Compression** *(not yet released)* — UTF-8's "common characters cost fewer bytes" is variable-length coding by hand; Huffman coding turns the same idea into an algorithm.
-- **Cross-domain:** **Information Theory** *(not yet released)* — "how many bits does a symbol *really* need?" is entropy's founding question, and English text's answer (≈1 bit per letter, not 7) is why text compresses so well.
+- **Sequel:** [[Compression]] — UTF-8's "common characters cost fewer bytes" is variable-length coding by hand; Huffman coding turns the same idea into an algorithm.
+- **Cross-domain:** [[Information Theory]] — "how many bits does a symbol *really* need?" is entropy's founding question, and English text's answer (≈1 bit per letter, not 7) is why text compresses so well.
 
 ---
 

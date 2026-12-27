@@ -1,5 +1,7 @@
 ---
 chinese: 空集 (kōngjí)
+aliases:
+  - 空集
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
@@ -87,7 +89,7 @@ The empty set has zero elements. See [[Cardinality]].
 
 $$\text{Subsets of } \emptyset = \{ \emptyset \}$$
 
-That's $2^0 = 1$ subset: just the empty set itself. See [[Subset]] and [[Indices]].
+That's $2^0 = 1$ subset: just the empty set itself. See [[Subset]] and [[Laws of Indices|Indices]].
 
 ## Common Misconceptions (Teaching Notes)
 
@@ -148,7 +150,7 @@ Common notation error. Remind students: if the answer is "no elements," write $\
 - **Properties:** [[Cardinality]] — $n(\emptyset) = 0$
 - **Operations:** [[Set Operations]] — $A \cap A' = \emptyset$; $A \cup \emptyset = A$
 - **Visual:** [[Venn Diagram]] — empty intersections
-- **Number parallel:** [[Indices]] — $2^0 = 1$ (number of subsets of $\emptyset$)
+- **Number parallel:** [[Laws of Indices|Indices]] — $2^0 = 1$ (number of subsets of $\emptyset$)
 - **Logic:** Vacuous truth — any statement about "all elements of $\emptyset$" is true
 - **CS bridge:** `set()` in Python creates an empty set (not `{}`, which creates an empty dict!)
 

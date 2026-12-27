@@ -10,20 +10,39 @@ not a claim that the point is unimportant. Ask your tutor (or the AI reading thi
 vault) to search the cards before concluding anything is missing: the same content
 is often taught under a different heading.
 
-> **Edition** `student-2026-11-19` · built 2026-11-19 from commit `3ea237a`  
-> 413 cards · 594 diagrams · 111 explainers · 147 illustrations
+> **Edition** `student-2026-12-27` · built 2026-12-27 from commit `bc7f439` + uncommitted changes  
+> 456 cards · 696 diagrams · 139 explainers · 165 illustrations
 
 ---
 
 ## Cambridge IGCSE 0478 Computer Science
 
-*6 syllabus points · 10 card references*
+*25 syllabus points · 43 card references*
 
 | Syllabus point | Cards |
 |---|---|
-| 1.1 | [[Bitwise Operations]], [[Number Bases]], [[Two's Complement]] |
+| 1.1 | [[Bitwise Operations]], [[Number Bases]], [[Overflow and Underflow]], [[Two's Complement]] |
 | 1.2 | [[Image Encoding]], [[Sound Encoding]], [[Text Encoding]] |
-| 1.3 | [[Storage Units (Vocab)]] |
+| 1.3 | [[Compression]], [[Storage Units (Vocab)]] |
+| 2.1 | [[Networks]] |
+| 2.2 | [[Error Detection and Correction]] |
+| 2.3 | [[Encryption]] |
+| 3.1 | [[Assembly Language]], [[CPU Architecture and the Fetch-Execute Cycle]], [[Embedded Systems]], [[RAM and the Memory Hierarchy]], [[Von Neumann machine]] |
+| 3.2 | [[Input and Output Devices]], [[Sensors and Control Systems]] |
+| 3.3 | [[RAM and the Memory Hierarchy]], [[Secondary Storage]] |
+| 3.4 | [[The Internet and the Web]] |
+| 4.1 | [[Interrupt Handling]], [[Operating Systems]] |
+| 4.2.1 | [[Assembly Language]] |
+| 5.1 | [[The Internet and the Web]] |
+| 5.3 | [[Data Security]] |
+| 7.1 | [[Program Design]] |
+| 7.2 | [[Program Design]] |
+| 7.3 | [[Program Design]], [[Programming Fundamentals]] |
+| 7.4 | [[Programming Fundamentals]], [[Searching]], [[Sorting]] |
+| 7.9 | [[Cambridge Pseudocode]], [[Program Design]], [[Programming Fundamentals]] |
+| 8.1 | [[Programming Fundamentals]] |
+| 8.2 | [[Arrays]] |
+| 8.3 | [[File Handling]] |
 | 10.1 | [[Logic Gates]] |
 | 10.2 | [[Logic Gates]] |
 | 10.3 | [[Logic Gates]] |
@@ -357,15 +376,45 @@ is often taught under a different heading.
 
 ## Cambridge A-Level 9618 Computer Science
 
-*5 syllabus points · 9 card references*
+*35 syllabus points · 66 card references*
 
 | Syllabus point | Cards |
 |---|---|
-| 1.1 | [[Number Bases]], [[Storage Units (Vocab)]], [[Text Encoding]], [[Two's Complement]] |
+| 1.1 | [[Number Bases]], [[Overflow and Underflow]], [[Storage Units (Vocab)]], [[Text Encoding]], [[Two's Complement]] |
 | 1.2 | [[Image Encoding]], [[Sound Encoding]] |
+| 1.3 | [[Compression]] |
+| 2.1 | [[The Internet and the Web]] |
+| 3.1 | [[Embedded Systems]], [[Input and Output Devices]], [[RAM and the Memory Hierarchy]], [[Secondary Storage]], [[Sensors and Control Systems]] |
 | 3.2 | [[Logic Gates]] |
-| 4.3 | [[Bitwise Operations]] |
-| 15.2 | [[Logic Gates]] |
+| 4.1 | [[CPU Architecture and the Fetch-Execute Cycle]], [[Interrupt Handling]], [[RAM and the Memory Hierarchy]], [[Von Neumann machine]] |
+| 4.2 | [[Assembly Language]] |
+| 4.3 | [[Assembly Language]], [[Bitwise Operations]] |
+| 5.1 | [[Operating Systems]] |
+| 6.1 | [[Data Security]] |
+| 6.2 | [[Data Security]], [[Error Detection and Correction]] |
+| 9.1 | [[Program Design]] |
+| 9.2 | [[Program Design]] |
+| 10.1 | [[Arrays]], [[Cambridge Pseudocode]] |
+| 10.2 | [[Arrays]], [[Searching]], [[Sorting]] |
+| 10.3 | [[Cambridge Pseudocode]], [[File Handling]] |
+| 10.4 | [[Linked List]], [[Stacks and Queues]] |
+| 11.1 | [[Cambridge Pseudocode]], [[Program Design]], [[Programming Fundamentals]] |
+| 11.2 | [[Cambridge Pseudocode]], [[Programming Fundamentals]] |
+| 11.3 | [[Cambridge Pseudocode]], [[Program Design]] |
+| 12.2 | [[Program Design]] |
+| 13.1 | [[User-Defined Data Types]] |
+| 13.2 | [[Hash Tables]] |
+| 14.1 | [[Networks]] |
+| 14.2 | [[Networks]] |
+| 15.1 | [[Operating Systems]] |
+| 15.2 | [[Boolean Algebra]], [[Flip-Flops]], [[Half-Adder and Full-Adder]], [[Karnaugh Maps]], [[Logic Gates]] |
+| 16.1 | [[Interrupt Handling]], [[Operating Systems]] |
+| 17.1 | [[Encryption]] |
+| 19.1 | [[Big-O Notation]], [[Hash Tables]], [[Linked List]], [[Stacks and Queues]] |
+| 19.1a | [[Searching]] |
+| 19.1b | [[Sorting]] |
+| 19.2 | [[Recursion]] |
+| 20.1 | [[Assembly Language]] |
 
 ## Cambridge A-Level 9702 Physics
 
@@ -493,6 +542,20 @@ is often taught under a different heading.
 | 6.4 | [[Sampling and Estimation]] |
 | 6.5 | [[Hypothesis Tests]] |
 
+## AP Computer Science A
+
+*7 syllabus points · 9 card references*
+
+| Syllabus point | Cards |
+|---|---|
+| 2.12 | [[Big-O Notation]] |
+| 4.3 | [[Arrays]] |
+| 4.4 | [[Arrays]] |
+| 4.14 | [[Searching]] |
+| 4.15 | [[Sorting]] |
+| 4.16 | [[Recursion]] |
+| 4.17 | [[Recursion]], [[Searching]], [[Sorting]] |
+
 ## AP Calculus BC
 
 *14 syllabus points · 14 card references*
@@ -556,11 +619,12 @@ is often taught under a different heading.
 
 ## AP Physics 2
 
-*17 syllabus points · 19 card references*
+*18 syllabus points · 20 card references*
 
 | Syllabus point | Cards |
 |---|---|
 | 13.1 | [[Reflection and Refraction]] |
+| 13.2 | [[Curved Mirrors]] |
 | 13.3 | [[Reflection and Refraction]] |
 | 13.4 | [[Lenses and Image Formation]] |
 | 14.1 | [[Progressive Waves]] |
@@ -652,11 +716,21 @@ is often taught under a different heading.
 
 ## IB Computer Science
 
-*1 syllabus point · 2 card references*
+*11 syllabus points · 22 card references*
 
 | Syllabus point | Cards |
 |---|---|
+| A1.1 | [[CPU Architecture and the Fetch-Execute Cycle]], [[Compression]], [[Input and Output Devices]], [[RAM and the Memory Hierarchy]], [[Secondary Storage]] |
 | A1.2 | [[Logic Gates]], [[Number Bases]] |
+| A1.3 | [[Operating Systems]], [[Sensors and Control Systems]] |
+| A2.1 | [[Networks]] |
+| A2.2 | [[Networks]], [[The Internet and the Web]] |
+| A2.3 | [[Networks]] |
+| B2.1 | [[Programming Fundamentals]] |
+| B2.2 | [[Arrays]], [[Stacks and Queues]] |
+| B2.3 | [[Programming Fundamentals]] |
+| B2.4 | [[Big-O Notation]], [[Recursion]], [[Searching]], [[Sorting]] |
+| B2.5 | [[File Handling]] |
 
 ## IB Physics
 

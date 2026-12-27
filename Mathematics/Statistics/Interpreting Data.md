@@ -1,7 +1,8 @@
 ---
 chinese: 解读数据 (jiědú shùjù)
+aliases:
+  - 解读数据
 prerequisites:
-  - "[[Stats Lies Hall of Fame]]"
   - "[[Classifying Data]]"
   - "[[Averages and Spread]]"
   - "[[Statistical Charts]]"
@@ -28,7 +29,6 @@ tags:
   - type/exam-technique
   - misconception/state-vs-explain
   - misconception/compare-without-context
-
 ---
 
 # Interpreting Data 解读数据
@@ -45,7 +45,13 @@ You've already learnt how to *draw* charts, *calculate* averages, and *construct
 
 International students often lose marks not because they don't understand the maths, but because they don't use the **exact phrasing** the mark scheme rewards. This card is your phrasebook.
 
-### 中文 Anchor
+### 中文锚点
+
+出门旅行前看两座城市的气温统计：光念出「甲城中位数 $22^\circ\text{C}$、四分位距 $4^\circ\text{C}$；乙城中位数 $22^\circ\text{C}$、四分位距 $14^\circ\text{C}$」只是报数；把数字还原成现实场景——「两城典型一天里气温差不多，但乙城忽冷忽热跨度大得多，行李箱里得塞件外套」——才叫**解读数据**。任何站得住脚的数据对比都靠两条腿走路：一条比**中心位置**（平时谁高谁低），一条比**离散程度**（谁稳谁波动大），而且每句话都要落回具体情境里。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|

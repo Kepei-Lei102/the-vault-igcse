@@ -1,5 +1,7 @@
 ---
 chinese: 商法则 (shāng fǎzé)
+aliases:
+  - 商法则
 prerequisites:
   - "[[Product Rule]]"
   - "[[Chain Rule]]"
@@ -8,7 +10,6 @@ prerequisites:
 leads_to:
   - "[[Differentiation Rules]]"
   - "[[Implicit Differentiation]]"
-  - "[[Logarithmic Differentiation]]"
   - "[[Tangents and Normals]]"
   - "[[Parametric Differentiation]]"
 tags:
@@ -34,7 +35,6 @@ tags:
   - curriculum/Edexcel-IAL
   - curriculum/OxAQA-9660
   - type/deep
-
 ---
 
 # Quotient Rule 商法则
@@ -138,7 +138,7 @@ The first-principles version is structurally identical to the [[Product Rule]] p
 >
 > $$\dfrac{dy}{dx} = \dfrac{u}{v} \cdot \dfrac{u'v - uv'}{uv} = \dfrac{u'v - uv'}{v^2}.$$
 >
-> Same result, in three lines, using nothing but $\ln(a/b) = \ln a - \ln b$ and the chain rule on $\ln$. The technique generalises beautifully — products of three or more factors, exponents that depend on $x$, anything where multiplication and division dominate. The card to read for the technique itself is [[Logarithmic Differentiation]].
+> Same result, in three lines, using nothing but $\ln(a/b) = \ln a - \ln b$ and the chain rule on $\ln$. The technique generalises beautifully — products of three or more factors, exponents that depend on $x$, anything where multiplication and division dominate. Taking logs first and differentiating implicitly ([[Implicit Differentiation]]) handles all of them.
 
 ---
 
@@ -264,7 +264,7 @@ The Quotient Rule extends naturally to:
 
 - **Parent rules:** [[Product Rule]] (the rule we derived from), [[Chain Rule]] (supplies the $-1/v^2$ on the reciprocal), [[Power Rule]] (covers $v^{-1}$ as a power).
 - **Sibling differentiation rules:** [[Differentiation Rules]] (the master table of standard derivatives — pair the table with the Quotient Rule for full-strength rational-function differentiation).
-- **Direct extensions:** [[Logarithmic Differentiation]] (the "third proof" technique — $\ln(u/v) = \ln u - \ln v$ converts every quotient into a sum, sidestepping the rule entirely for messy products-and-quotients), [[Implicit Differentiation]] (uses the Quotient Rule whenever the implicit equation involves $y/f(x)$).
+- **Direct extensions:** Logarithmic Differentiation (the "third proof" technique — $\ln(u/v) = \ln u - \ln v$ converts every quotient into a sum, sidestepping the rule entirely for messy products-and-quotients), [[Implicit Differentiation]] (uses the Quotient Rule whenever the implicit equation involves $y/f(x)$).
 - **Direct applications:** [[Tangents and Normals]] (rational-function tangents), [[Stationary Points]] (set $\dfrac{u'v - uv'}{v^2} = 0$, so the *numerator* is zero — the denominator never makes a stationary point), [[Optimisation]] (rate-of-change problems with quotient structure), [[Connected Rates of Change]] (related rates with a quotient).
 - **Reverse:** [[Integration]] — there is no "quotient rule" for integration; quotients of polynomials integrate via [[Partial Fractions]], and other quotients via substitution or by-parts. Differentiation has more closed-form rules than integration; that asymmetry first becomes visible here.
 - **Where this gets used:** every $\dfrac{dy}{dx}$ exam question involving $\tan x$, $\sec x$, $\csc x$, $\cot x$ uses the Quotient Rule under the hood (or — once the standard derivatives are memorised — uses the Chain Rule on the implicit reciprocal). [[Differentiation Rules]] tabulates the resulting standard derivatives.

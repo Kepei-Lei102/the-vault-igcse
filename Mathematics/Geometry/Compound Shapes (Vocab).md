@@ -1,5 +1,7 @@
 ---
 chinese: 复合图形 (fùhé túxíng)
+aliases:
+  - 复合图形
 prerequisites:
   - "[[Area and Perimeter (Vocab)]]"
   - "[[Surface Area and Volume (Vocab)]]"

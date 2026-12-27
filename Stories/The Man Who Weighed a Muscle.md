@@ -1,5 +1,7 @@
 ---
 chinese: 称量肌肉的人 (chēngliáng jīròu de rén)
+aliases:
+  - 称量肌肉的人
 prerequisites:
   - "[[The Kinetic Chain]]"
   - "[[Torque]]"
@@ -76,7 +78,7 @@ By 1676 he was complaining that enemies blocked his work. One account, recorded 
 
 ## Act V — The weighing
 
-![[borelli-weighs-a-muscle-comic.png|700]]
+![[borelli-weighs-a-muscle-comic.webp|700]]
 
 *A strong young man, a cord and some iron: Proposition XXII, imagined in the Piarist schoolroom. The book does not say where or when the test was made.*
 

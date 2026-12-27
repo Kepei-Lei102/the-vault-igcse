@@ -4,6 +4,7 @@ aliases:
   - Spine Under Load
   - Spinal Loading
   - Lumbar Disc Compression
+  - 负重的脊柱
 prerequisites:
   - "[[Torque]]"
   - "[[Forces and Equilibrium]]"
@@ -11,7 +12,6 @@ prerequisites:
   - "[[Density and Pressure]]"
   - "[[Stress, Strain and Young Modulus]]"
   - "[[The Kinetic Chain]]"
-  - "[[The Man Who Weighed a Muscle]]"
 leads_to: []
 tags:
   - subject/physics

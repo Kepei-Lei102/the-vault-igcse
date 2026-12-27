@@ -1,12 +1,12 @@
 ---
 chinese: 正态分布 (zhèngtài fēnbù)
+aliases:
+  - 正态分布
 prerequisites:
   - "[[Probability Basics]]"
   - "[[Discrete Random Variables]]"
-  - "[[Why Probability and Statistics]]"
   - "[[Averages and Spread]]"
   - "[[Euler's Number]]"
-  - "[[Laplace and Napoleon]]"
 leads_to:
   - "[[Poisson Distribution]]"
   - "[[Repeated Measurements]]"
@@ -60,16 +60,7 @@ This card also carries the warning from [[Why Probability and Statistics]]: the 
 
 ### 中文锚点
 
-**正态分布 (zhèngtài fēnbù)** = 正态分布、钟形曲线 (bell curve)。
-
-**核心 4 步法** (P5 §5.5)：
-
-1. **标准化 (biāozhǔnhuà)**：把 $X \sim N(\mu, \sigma^2)$ 化为 $Z \sim N(0, 1)$，公式：$Z = \dfrac{X - \mu}{\sigma}$。
-2. **查表算概率**：用 MF19 上的 $\Phi(z)$ 表查出 $P(Z \le z)$。
-3. **反查**：给出概率求 $z$，用 MF19 上的临界值表。
-4. **二项近似**：$n$ 大时，$B(n, p) \approx N(np, np(1-p))$，连续性修正 ($\pm 0.5$)。
-
-**警告**：正态分布是一个*模型*，不是*真理*。请配合 [[Why Probability and Statistics]] 一起看。
+让几千颗钢珠从钉满一排排小钉子的木板上方落下；每颗钢珠每撞上一颗钉子，往左还是往右偏，都是一次独立的小随机偏折：要想落到最边上的槽里，几十次偏折必须次次都朝同一边偏，概率微乎其微；而左一下、右一下互相抵消的路径占了绝大多数，自然在正中间堆成一座对称的钟形小山。现实世界里，人的身高、传感器的噪声、零件的制造公差，背后都是无数独立小因素叠加的结果，所以最终都会趋于由均值 $\mu$ 和标准差 $\sigma$ 完全决定的**正态分布**。
 
 ---
 
@@ -443,7 +434,7 @@ The normal distribution is the most-encountered probability distribution in appl
 
 - **The four question shapes:** (1) standardise and look up — $z = \frac{x-\mu}{\sigma}$, then $\Phi$; (2) **inverse** use — given a probability, read $z$ backwards and unwind to $x$; (3) **find $\mu$ and/or $\sigma$** from one or two stated probabilities — the simultaneous-equations staple, where sign errors in $z$ kill both equations; (4) **normal approximation to the binomial** — check $np > 5$ *and* $nq > 5$, use $N(np, npq)$, and apply the **continuity correction** (a named marking point; "at least 25" becomes 24.5, and the direction of the half is where marks die).
 - Sketch the curve and shade — examiners explicitly credit a correct region diagram, and it catches wrong-tail errors before they cost three marks.
-- $\Phi$ tables and the standardisation are MF19-supported; the $np, nq$ thresholds and the continuity correction are **not** — memorise them.
+- The $\Phi$ and critical-values tables are MF19-supported; the standardisation formula, the $np, nq$ thresholds, and the continuity correction are **not** — memorise them.
 - Combining normal variables ($X \pm Y$, $aX + bY$) belongs to Paper 6: [[Linear Combinations of Random Variables]].
 
 ### IB AA / AP
@@ -455,7 +446,7 @@ The normal distribution is the most-encountered probability distribution in appl
 
 - **Prerequisites:** [[Probability Basics]], [[Discrete Random Variables]] (the discrete distributions this card extends to continuous), [[Why Probability and Statistics]] (the philosophical companion — when not to trust the normal), [[Averages and Spread]] (standard deviation as the spread parameter).
 - **Companion (philosophy):** [[Why Probability and Statistics]] — *why* the normal distribution is so universal (CLT) and *when* to be skeptical of normal-distribution claims (reference frames, fat tails). Read in tandem with this card; the technical four-step procedure here is empty without the "is the model right?" question from there.
-- **Leads to — P6:** [[Poisson Distribution]] — another distribution this card's binomial-approximation story connects to (Poisson is the "rare-event limit", normal is the "large-$n$ limit" of the binomial). [[Continuous Random Variables]] (P6 §6.3) — the integral version of the discrete distributions story; the normal is the most-used continuous DRV.
+- **Leads to — P6:** [[Poisson Distribution]] — another distribution this card's binomial-approximation story connects to (Poisson is the "rare-event limit", normal is the "large-$n$ limit" of the binomial). [[Continuous Random Variables]] (P6 §6.3) — the integral version of the discrete distributions story; the normal is the most-used continuous RV.
 - **Application:** every place "$Z = (x-\mu)/\sigma$" or "z-score" appears — sample-mean inference (CLT), confidence intervals, hypothesis tests, control charts, financial risk models, machine learning loss functions, biology measurements, and on.
 - **Hunter cross-reference:** [[Forward Reading and Problem Discovery]] — the reference-frame question ("is this *actually* normal in the relevant population?") is a forward-reading move applied to statistical models.
 - **Story:** [[Stories/Laplace and Napoleon]] — the man who proved the general central limit theorem in 1810, and why the determinist built the mathematics of doubt.

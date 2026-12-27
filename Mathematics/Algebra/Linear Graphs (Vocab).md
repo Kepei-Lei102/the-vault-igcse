@@ -1,5 +1,7 @@
 ---
 chinese: 线性图像 (xiànxìng túxiàng)
+aliases:
+  - 线性图像
 prerequisites:
   - "[[Cartesian Coordinates (Vocab)]]"
   - "[[Algebraic Expressions (Vocab)]]"
@@ -23,7 +25,6 @@ tags:
   - misconception/plotting-vs-sketching
   - curriculum/Cambridge-9709
   - curriculum/Cambridge-0606
-
 ---
 
 # Linear Graphs 线性图像

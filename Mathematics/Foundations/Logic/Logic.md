@@ -1,17 +1,16 @@
 ---
 chinese: 逻辑 (luójí)
+aliases:
+  - 逻辑
 prerequisites:
   - "[[Set]]"
   - "[[Set Operations]]"
-  - "[[Chain of Thought]]"
+  - "[[Euler's Number]]"
+  - "[[Surds]]"
 leads_to:
   - "[[Algebraic Proof]]"
   - "[[Geometrical Proof]]"
-  - "[[Proof by Contradiction]]"
   - "[[Proof by Induction]]"
-  - "[[Proof by Contrapositive]]"
-  - "[[Proof by Exhaustion]]"
-  - "[[Disproof by Counterexample]]"
   - "[[Recursion]]"
   - "[[Logic Gates]]"
   - "[[Boolean Algebra]]"
@@ -179,7 +178,7 @@ Quantifiers turn open sentences (like "$x^2 \geq 0$") into propositions.
 **Existential quantifier** $\exists$: "$\exists x \in \mathbb{R},\ x^2 = 2$" — this claims at least one such $x$ exists. To prove it, exhibit one (e.g., $x = \sqrt{2}$). To disprove it, you must show NO $x$ works.
 
 **Where you've already used these:**
-- Set-builder notation: $\{x : x \in \mathbb{Z} \text{ and } x > 0\}$ implicitly uses $\exists$ — "the set of $x$ such that there exists an element satisfying..."
+- Non-emptiness of a set: $\{x \in \mathbb{Z} : x > 0\} \neq \emptyset$ is an existential statement — $\exists x \in \mathbb{Z},\ x > 0$
 - Subset definition: $A \subseteq B \iff \forall x,\ (x \in A \Rightarrow x \in B)$ — every element of $A$ is also in $B$
 - Empty set is a subset of everything: $\forall A,\ \emptyset \subseteq A$ — true by vacuous truth (see [[Subset]])
 

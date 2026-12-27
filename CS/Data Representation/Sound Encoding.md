@@ -1,12 +1,12 @@
 ---
 chinese: 声音编码 (shēngyīn biānmǎ)
+aliases:
+  - 声音编码
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Number Bases]]"
   - "[[Text Encoding]]"
   - "[[Storage Units (Vocab)]]"
-  - "[[One Take, Many Tracks]]"
-  - "[[The Loudness War]]"
 leads_to:
   - "[[Digital Audio Workstation]]"
   - "[[Compression]]"
@@ -62,7 +62,7 @@ Two dials control everything — the exact twins of the image's two:
 
 **Sample rate** = the number of samples taken per second, in hertz. Intuition says: the faster you tick, the closer the dots trace the wave, and surely the wave *between* the dots is lost forever?
 
-Here intuition is beautifully, provably wrong. The **Nyquist–Shannon sampling theorem** (Nyquist 1928, Shannon 1949 — the same Shannon of **Information Theory** *(not yet released)*) says:
+Here intuition is beautifully, provably wrong. The **Nyquist–Shannon sampling theorem** (Nyquist 1928, Shannon 1949 — the same Shannon of [[Information Theory]]) says:
 
 > If a signal contains no frequency above $f$, then sampling at any rate **greater than $2f$** captures it *perfectly*. Not approximately — the smooth wave can be rebuilt **exactly** from the dots.
 
@@ -104,7 +104,7 @@ Each measurement must itself be stored in a finite number of bits: the **sample 
 So the two dials fail differently, and this is the sharpest way to remember them: **too low a sample rate loses the *highs* (and invents aliases); too low a resolution buries the sound in *noise*.** Rate is about *which frequencies survive*; resolution is about *how clean each one is*.
 
 > [!info] So what is "8-bit music," then?
-> *Not* 8-bit sampling! The chiptune sound of the NES and Game Boy era is **synthesised**, not sampled — those consoles barely played recordings at all; a sound chip *generated* square, triangle and noise waveforms live, and the music was a score the chip performed. The "8" names the **era's CPUs** — processors whose registers and data bus were one byte wide (**CPU Architecture and the Fetch-Execute Cycle** *(not yet released)*) — and the aesthetic is the shadow of the whole machine's constraints: two square-wave voices, a triangle, and noise, because that is all the chip had. True 8-bit *sampling* — the crunchy hiss in the demo above — is a different sound entirely (early samplers, answering machines). Today "8-bit" is pure style, composed on 64-bit machines by people who choose the constraints on purpose.
+> *Not* 8-bit sampling! The chiptune sound of the NES and Game Boy era is **synthesised**, not sampled — those consoles barely played recordings at all; a sound chip *generated* square, triangle and noise waveforms live, and the music was a score the chip performed. The "8" names the **era's CPUs** — processors whose registers and data bus were one byte wide ([[CPU Architecture and the Fetch-Execute Cycle]]) — and the aesthetic is the shadow of the whole machine's constraints: two square-wave voices, a triangle, and noise, because that is all the chip had. True 8-bit *sampling* — the crunchy hiss in the demo above — is a different sound entirely (early samplers, answering machines). Today "8-bit" is pure style, composed on 64-bit machines by people who choose the constraints on purpose.
 
 ---
 
@@ -114,7 +114,7 @@ $$\text{file size} \;=\; \text{sample rate} \times \text{sample resolution} \tim
 
 **Worked (a real exam setup):** a $50$ kHz recording, $16$ bits per sample, mono, $20$ minutes: $50{,}000 \times 16 \times 1200$ s $= 960{,}000{,}000$ bits $= 120{,}000{,}000$ B $= 120$ MB (decimal, as the question's "MB" requests — read the unit: MB ÷1000s, MiB ÷1024s, [[Storage Units (Vocab)]]).
 
-CD-quality stereo runs $44{,}100 \times 16 \times 2 = 1{,}411{,}200$ bits per second — about $10$ MiB per minute, the $30$ MiB three-minute song from [[Storage Units (Vocab)]]. Your streamed version is a tenth of that: **Compression** *(not yet released)* again, and for sound it can even throw away *real* data your ear would never have noticed — the perceptual trick that made the MP3 famous.
+CD-quality stereo runs $44{,}100 \times 16 \times 2 = 1{,}411{,}200$ bits per second — about $10$ MiB per minute, the $30$ MiB three-minute song from [[Storage Units (Vocab)]]. Your streamed version is a tenth of that: [[Compression]] again, and for sound it can even throw away *real* data your ear would never have noticed — the perceptual trick that made the MP3 famous.
 
 ---
 
@@ -163,9 +163,9 @@ The Fall 2025 CED does not prescribe audio sampling or sample-resolution/file-si
 - **Prerequisite:** [[Text Encoding]] — the treaty-vs-signal split: text needed no measuring, sound is pure measurement; and the sound file's header declares its rate and resolution, or the bytes are noise.
 - **Prerequisite:** [[Storage Units (Vocab)]] — the file-size formula and the MB/MiB discipline.
 - **Sibling:** [[Image Encoding]] — the same two dials in space instead of time; aliasing ↔ moiré; sample resolution ↔ colour depth. Read the two cards as one idea, sampled twice.
-- **Sequel:** **Compression** *(not yet released)* — sound is where compression gets *perceptual*: MP3 discards real data your ear masks anyway, the boldest version of "remove what won't be noticed."
-- **Cross-domain:** **Information Theory** *(not yet released)* — Shannon of Nyquist–Shannon; the sampling theorem is the bridge between continuous physics and discrete bits, and bits-per-second here is literally his channel currency. **Floating-Point Representation** *(not yet released)* — quantisation error *is* rounding error, caught at the microphone instead of the ALU.
-- **Physics:** [[Progressive Waves]] and [[Sound Waves]] — amplitude, frequency, superposition: the physical thing every sample measures. The microphone's diaphragm is doing mechanics before the ADC does mathematics.
+- **Sequel:** [[Compression]] — sound is where compression gets *perceptual*: MP3 discards real data your ear masks anyway, the boldest version of "remove what won't be noticed."
+- **Cross-domain:** [[Information Theory]] — Shannon of Nyquist–Shannon; the sampling theorem is the bridge between continuous physics and discrete bits, and bits-per-second here is literally his channel currency. **Floating-Point Representation** *(not yet released)* — quantisation error *is* rounding error, caught at the microphone instead of the ALU.
+- **Physics:** [[Progressive Waves]] and [[Sound|Sound Waves]] — amplitude, frequency, superposition: the physical thing every sample measures. The microphone's diaphragm is doing mechanics before the ADC does mathematics.
 - **Mathematics:** [[Fourier Series]] — periodic waveforms described by harmonic coefficients, with explicit convergence conditions. [[Fourier Transform]] extends the frequency description used in sampling theory. [[Logarithms]] explains the decibel scale and the roughly 6 dB change in quantisation signal-to-noise ratio per additional bit under the usual ideal model.
 - **Story:** [[Stories/One Take, Many Tracks]] — a century of studios fighting for what these numbers finally delivered: random access to time. Wax discs allowed no mistakes; tape met the razor blade; Les Paul stacked a dozen guitars on parallel tracks; digital made every edit a reversible pointer. The reason samples-are-numbers mattered, told through the people who needed it.
 

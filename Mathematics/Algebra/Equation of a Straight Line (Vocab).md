@@ -1,5 +1,7 @@
 ---
 chinese: 直线方程 (zhíxiàn fāngchéng)
+aliases:
+  - 直线方程
 prerequisites:
   - "[[Cartesian Coordinates (Vocab)]]"
   - "[[Linear Graphs (Vocab)]]"

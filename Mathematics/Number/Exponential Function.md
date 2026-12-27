@@ -1,5 +1,7 @@
 ---
 chinese: 指数函数 (zhǐshù hánshù)
+aliases:
+  - 指数函数
 prerequisites:
   - "[[Laws of Indices]]"
   - "[[Euler's Number]]"
@@ -62,18 +64,13 @@ Three things make $e^x$ the most important function in calculus, physics, and ap
 
 ### Intuition
 
-Think of $e^x$ as "the growth that keeps up with itself." If $y = e^x$ is the amount you have at time $x$, then the *rate at which $y$ is changing* at any moment is equal to $y$ itself — the more you have, the faster you grow. No other smooth, well-behaved function can do this without a correction factor stapled on (see §4 below for base $b$; see [[Euler's Number]] §3 for why this uniqueness pins $e$ down).
+Think of $e^x$ as "the growth that keeps up with itself." If $y = e^x$ is the amount you have at time $x$, then the *rate at which $y$ is changing* at any moment is equal to $y$ itself — the more you have, the faster you grow. No other smooth, well-behaved function can do this without a correction factor stapled on (see *General base* below for base $b$; see [[Euler's Number]] §3 for why this uniqueness pins $e$ down).
 
 ### 中文锚点
 
-**指数函数 $y = e^x$** 是数学中最重要的函数之一。它的核心特征：**自身的导数等于自身**，即 $\dfrac{d}{dx}e^x = e^x$。
+想象一个越滚越大的雪球，或者一团正在发酵的面团：它每一刻增长的速度，都恰好等于它此刻的大小。大多数函数一求导就会变成另一条曲线；唯独底数取 $e$ 时，曲线 $y = e^x$ 在每一点的高度都**分毫不差地等于那一点的斜率**。也就是说，不管对它反复求导多少次，它都原封不动地重现自己——正是这个「函数值等于自身变化率」的独特性质，让它成了描述一切连续增长与衰减的天然语言。
 
-三个关键事实：
-- **定义域** (domain): 全体实数 $\mathbb{R}$
-- **值域** (range): $y > 0$（永远为正）
-- **特殊值**: $e^0 = 1$, $e^1 = e$, $\lim_{x \to -\infty} e^x = 0$, $\lim_{x \to +\infty} e^x = \infty$
-
-它与[[Logarithms|自然对数]] $\ln x$ 互为**反函数** (inverse functions)：$\ln(e^x) = x$，$e^{\ln x} = x$。这张卡片讲 $e^x$ 作为一个**函数对象**——它的性质、它的图像、它的导数证明、以及为什么它在微积分中无处不在。
+---
 
 ## Notation
 
@@ -126,7 +123,7 @@ Above: $y = e^x$ (growth, solid blue) and $y = e^{-x}$ (decay, solid pink), both
 | Shape | rising, concave up | falling, concave up |
 
 > [!tip] $e^x$ is never zero, never negative
-> For every real $x$ — no matter how large and negative — $e^x$ is strictly positive. This is the same fact that makes $\log$ of zero or a negative number undefined (see [[Logarithms]] §"You cannot take the log of zero"). If an exam answer leads to $e^x = 0$ or $e^x = -4$, there is no solution — write "no real solution" rather than trying to force one.
+> For every real $x$ — no matter how large and negative — $e^x$ is strictly positive. This is the same fact that makes $\log$ of zero or a negative number undefined (see [[Logarithms]], *"You cannot take the log of zero or a negative number"*). If an exam answer leads to $e^x = 0$ or $e^x = -4$, there is no solution — write "no real solution" rather than trying to force one.
 
 ## The headline property: $\dfrac{d}{dx} e^x = e^x$
 
@@ -261,7 +258,7 @@ The curve rises from $-\infty$, crosses the $x$-axis at $x = -\ln 3$, crosses th
 
 ### 1. "$e^x$ grows like a polynomial."
 
-Wrong — and the failure is eventual, not immediate. For small $x$, a polynomial like $y = x^5$ may overshoot $y = e^x$; at $x = 5$, $x^5 = 3125$ while $e^5 \approx 148$. But **every** polynomial loses to $e^x$ as $x \to \infty$: at $x = 20$, $x^5 = 3.2 \times 10^6$ but $e^{20} \approx 4.85 \times 10^8$ — roughly 150 times bigger. At $x = 50$, $e^x$ dwarfs $x^{100}$ by a wide margin. This is the **exponential beats polynomial** fact, and every computer-science analysis of algorithm running time uses it.
+Wrong — and the failure is eventual, not immediate. For small $x$, a polynomial like $y = x^5$ may overshoot $y = e^x$; at $x = 5$, $x^5 = 3125$ while $e^5 \approx 148$. But **every** polynomial loses to $e^x$ as $x \to \infty$: at $x = 20$, $x^5 = 3.2 \times 10^6$ but $e^{20} \approx 4.85 \times 10^8$ — roughly 150 times bigger. At $x = 1000$, $e^x$ dwarfs $x^{100}$ by a wide margin. This is the **exponential beats polynomial** fact, and every computer-science analysis of algorithm running time uses it.
 
 **Fix.** Show the student a numerical table: $x = 1, 5, 10, 20, 50$, columns for $x^2$, $x^5$, $e^x$. Watch $e^x$ overtake and leave every polynomial behind. Connects directly to [[Exponential Graphs (Vocab)]] and the $y = 2^x$ vs $y = x^2$ comparison.
 
@@ -285,7 +282,7 @@ Wrong — and this comes from misreading notation. $e$ by itself is the constant
 
 ### 5. "You can't take $\ln$ of a negative number, so you can't take $e$ of a negative number either."
 
-Wrong — these are opposites. $\ln$ is undefined for $x \leq 0$ (because $e^y > 0$ always). But $e^x$ is defined for every real $x$ — including negatives — and $e^{\text{negative}}$ just gives a small positive number: $e^{-1} = 1/e \approx 0.368$, $e^{-10} \approx 0.0000454$. The student is confusing the *output* restriction of $\ln$ with an imagined *input* restriction on $e^x$.
+Wrong — these are opposites. $\ln$ is undefined for $x \leq 0$ (because $e^y > 0$ always). But $e^x$ is defined for every real $x$ — including negatives — and $e^{\text{negative}}$ just gives a small positive number: $e^{-1} = 1/e \approx 0.368$, $e^{-10} \approx 0.0000454$. The student is confusing the *input* restriction of $\ln$ with an imagined *input* restriction on $e^x$.
 
 **Fix.** $e^x$'s domain is all real numbers; its range is $(0, \infty)$. $\ln x$'s domain is $(0, \infty)$; its range is all real numbers. The two domains and ranges swap because $\ln$ and $e^x$ are inverses.
 

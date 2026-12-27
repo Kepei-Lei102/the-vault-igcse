@@ -1,5 +1,7 @@
 ---
 chinese: 物理量与单位 (wùlǐliàng yǔ dānwèi)
+aliases:
+  - 物理量与单位
 prerequisites:
   - "[[Units of Measure (Vocab)]]"
   - "[[Standard Form (Vocab)]]"

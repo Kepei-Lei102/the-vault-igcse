@@ -1,5 +1,7 @@
 ---
 chinese: 参数方程求导 (cānshù fāngchéng qiúdǎo)
+aliases:
+  - 参数方程求导
 prerequisites:
   - "[[Chain Rule]]"
   - "[[Quotient Rule]]"

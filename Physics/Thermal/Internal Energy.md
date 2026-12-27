@@ -1,5 +1,7 @@
 ---
 chinese: 内能 (nèinéng)
+aliases:
+  - 内能
 prerequisites:
   - "[[Kinetic Theory and the Ideal Gas]]"
   - "[[Work, Energy and Power]]"

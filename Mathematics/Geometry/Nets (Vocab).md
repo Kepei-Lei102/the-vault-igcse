@@ -1,5 +1,7 @@
 ---
 chinese: 展开图 (zhǎnkāitú)
+aliases:
+  - 展开图
 prerequisites:
   - "[[Solids (Vocab)]]"
   - "[[Geometrical Terms (Vocab)]]"

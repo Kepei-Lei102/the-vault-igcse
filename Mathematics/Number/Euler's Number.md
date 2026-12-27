@@ -1,5 +1,7 @@
 ---
 chinese: 自然常数 e (zìrán chángshù e)
+aliases:
+  - 自然常数 e
 prerequisites:
   - "[[Binomial Theorem]]"
   - "[[Exponential Growth and Decay]]"
@@ -15,7 +17,7 @@ leads_to:
   - "[[Differential Equations]]"
   - "[[Normal Distribution]]"
   - "[[Poisson Distribution]]"
-  - "[[Proof by Contradiction]]"
+  - "[[Logic]]"
   - "[[Euler's Formula and De Moivre's Theorem]]"
   - "[[The Hidden Number]]"
 tags:
@@ -52,12 +54,7 @@ The companion card [[Exponential Growth and Decay]] uses $e$ as a tool; this car
 
 ### 中文锚点
 
-自然常数 **$e \approx 2.71828$** —— 数学中继 $\pi$ 之后最重要的常数。它是**自然对数的底数**，即 $\ln x = \log_e x$。三种等价定义：
-1. 复利极限 $e = \lim_{n\to\infty}(1+1/n)^n$
-2. 无穷级数 $e = \sum_{k=0}^\infty 1/k!$
-3. 微积分特征 $\dfrac{d}{dx}e^x = e^x$，且 $e^0 = 1$
-
-$e$ 是**无理数**（1737 年欧拉证明）且**超越数**（1873 年 Hermite 证明）。这张卡片讲的是 $e$ 这个数本身的故事 —— 从 250 年的"盲人摸象"史，到它在微积分、概率、数论中无处不在的身影。
+假设有一家银行，年利率高达 $100\%$，你把 $1$ 块钱存进去：年底结一次息会变成 $2$ 块；改成按月利滚利 $(1 + \tfrac{1}{12})^{12}$ 会涨到 $2.61$ 块；要是再改成按天、按秒、乃至每一瞬间都在利滚利（连续复利），本息和并不会冲向无穷大——因为结算切得越碎，每一步分到的利率也按同样的比例缩小，两边的拉扯刚好抵消，结果稳稳收敛到一个上限，就是**自然常数** $e \approx 2.71828$。
 
 ---
 
@@ -90,9 +87,9 @@ In the mathematical zoo, numbers come in nested layers:
 
 $e$ lives in the outermost layer. It is **transcendental** — a stronger statement than just irrational.
 
-### Proof that $e$ is irrational — Euler's argument
+### Proof that $e$ is irrational — Fourier's series argument
 
-This is one of the cleanest proofs in all of mathematics. It uses only the series definition of $e$ and a factorial trick. If you've never seen a [[Proof by Contradiction]] end so neatly, strap in.
+This is one of the cleanest proofs in all of mathematics. (Euler's original 1737 proof used continued fractions; Joseph Fourier gave this factorial-series proof in 1815.) It uses only the series definition of $e$ and a factorial trick. If you've never seen a [[Logic|Proof by Contradiction]] end so neatly, strap in.
 
 **Setup.** Suppose, for contradiction, that $e$ **is** rational. Then we can write
 $$e = \frac{p}{q}$$
@@ -115,7 +112,7 @@ $$R = q! \sum_{k=q+1}^\infty \frac{1}{k!} = \frac{1}{q+1} + \frac{1}{(q+1)(q+2)}
 
 (The $q!$ cancels most of each denominator — the first leftover factor is $q+1$, the second is $(q+1)(q+2)$, and so on.)
 
-Each term is positive, and each term is strictly less than the corresponding term of the geometric series with common ratio $\tfrac{1}{q+1}$ — so:
+Each term is positive, and after the matching first term every term is strictly less than the corresponding term of the geometric series with common ratio $\tfrac{1}{q+1}$ — so:
 $$R \;<\; \frac{1}{q+1} + \frac{1}{(q+1)^2} + \frac{1}{(q+1)^3} + \cdots \;=\; \frac{1/(q+1)}{1 - 1/(q+1)} \;=\; \frac{1}{q}$$
 
 Since $q \geq 2$, we have $R < \tfrac{1}{q} \leq \tfrac{1}{2} < 1$. And $R > 0$ (it's a sum of positive numbers). So $0 < R < 1$. ✓
@@ -124,7 +121,7 @@ Since $q \geq 2$, we have $R < \tfrac{1}{q} \leq \tfrac{1}{2} < 1$. And $R > 0$ 
 
 $$\boxed{\;e \text{ is irrational.}\;}$$
 
-**Why this proof is beautiful.** It doesn't require heavy machinery — just the series definition, factorials, and a geometric-series bound. Euler could have written it on a napkin. Contrast Hermite's **transcendence** proof, which runs 20+ pages and uses auxiliary polynomials, integrals of $e^{-x}$, and a delicate inequality. Irrationality is a few strokes; transcendence is a cathedral.
+**Why this proof is beautiful.** It doesn't require heavy machinery — just the series definition, factorials, and a geometric-series bound. Fourier could have written it on a napkin. Contrast Hermite's **transcendence** proof, which runs 20+ pages and uses auxiliary polynomials, integrals of $e^{-x}$, and a delicate inequality. Irrationality is a few strokes; transcendence is a cathedral.
 
 ### Transcendence — stated, not proved
 
@@ -168,9 +165,9 @@ $$a_n = \sum_{k=0}^n \binom{n}{k}\frac{1}{n^k} = \sum_{k=0}^n \frac{1}{k!} \cdot
 
 That last form — each term is $\frac{1}{k!}$ multiplied by a finite product of factors $(1 - j/n)$ — is the key. Every move below comes from inspecting that product.
 
-**Step 1 — The sequence is increasing.** Compare term $k$ at $n$ versus term $k$ at $n+1$:
+**Step 1 — The sequence is increasing.** The first two terms ($k = 0$ and $k = 1$) equal $1$ for every $n$; compare term $k$ at $n$ versus term $k$ at $n+1$ from the third term onward:
 
-$$\frac{1}{k!}\prod_{j=0}^{k-1}\left(1 - \frac{j}{n+1}\right) \;>\; \frac{1}{k!}\prod_{j=0}^{k-1}\left(1 - \frac{j}{n}\right) \quad \text{for } k \geq 1$$
+$$\frac{1}{k!}\prod_{j=0}^{k-1}\left(1 - \frac{j}{n+1}\right) \;>\; \frac{1}{k!}\prod_{j=0}^{k-1}\left(1 - \frac{j}{n}\right) \quad \text{for } 2 \leq k \leq n$$
 
 because for any $j > 0$, the factor $1 - j/(n+1)$ is *larger* than $1 - j/n$ (the subtracted piece is smaller when the denominator is larger). Moreover, $a_{n+1}$ has **one more positive term** than $a_n$ — the $k = n+1$ term, which is positive. So $a_{n+1} > a_n$ termwise *and* in total length. The sequence strictly increases. ✓
 
@@ -212,7 +209,7 @@ This is the full justification of "Definition 1 ↔ Definition 2." Bernoulli pro
 
 $$\boxed{\;e = \sum_{k=0}^\infty \frac{1}{k!} = 1 + 1 + \frac{1}{2} + \frac{1}{6} + \frac{1}{24} + \frac{1}{120} + \frac{1}{720} + \cdots\;}$$
 
-This is the best form for **computing** decimal expansions. The factorials in the denominator grow so fast that just the first ten terms give $e$ correct to seven decimal places:
+This is the best form for **computing** decimal expansions. The factorials in the denominator grow so fast that just the first ten terms give $e$ correct to six decimal places:
 $$1 + 1 + \tfrac{1}{2} + \tfrac{1}{6} + \tfrac{1}{24} + \tfrac{1}{120} + \tfrac{1}{720} + \tfrac{1}{5040} + \tfrac{1}{40320} + \tfrac{1}{362880} \approx 2.7182815$$
 
 The series converges because $k! \geq 2^{k-1}$ for $k \geq 1$, so $\tfrac{1}{k!} \leq \tfrac{1}{2^{k-1}}$, and the geometric series $\sum \tfrac{1}{2^{k-1}}$ converges. This is what bounds the sequence in Definition 1 above by $3$.
@@ -316,7 +313,7 @@ uses the *natural* log. Try $\log_2$ or $\log_{10}$ and you pick up a correction
 
 Students sometimes treat $e$ like a decoration, an arbitrary number chosen to make formulas look fancy. They wonder why we couldn't just round it to 3 and move on.
 
-**Fix.** Emphasize Definition 3: $e^x$ is the *unique* function whose derivative equals itself. That uniqueness is what pins $e$ down — once you demand $f'(x) = f(x)$ and $f(0) = 1$, the value $f(1) = e \approx 2.71828\ldots$ is forced on you by the math. It's no more "arbitrary" than $\pi$ is: both are non-negotiable consequences of very simple geometric/analytic requirements.
+**Fix.** Emphasize Definition 3: $e^x$ is the *unique* function whose derivative equals itself with $f(0) = 1$ (without the initial condition, any constant multiple $Ce^x$ also satisfies $f' = f$). That uniqueness is what pins $e$ down — once you demand $f'(x) = f(x)$ and $f(0) = 1$, the value $f(1) = e \approx 2.71828\ldots$ is forced on you by the math. It's no more "arbitrary" than $\pi$ is: both are non-negotiable consequences of very simple geometric/analytic requirements.
 
 ### 2. "$e$ stands for 'Euler.'"
 
@@ -334,7 +331,7 @@ Operationally true at the level of IGCSE arithmetic, but students who think this
 
 Students see $e^{i\pi} + 1 = 0$ and assume $e$ and $\pi$ must be linked by some deep hidden formula.
 
-**Fix.** The identity is a consequence of Euler's *formula* $e^{ix} = \cos x + i\sin x$, which connects exponentials to circular motion. At $x = \pi$, the cosine and sine values happen to be $-1$ and $0$, giving the clean result. It's a bridge between two sides of math, not an algebraic relationship between the constants themselves. We still don't know whether $e + \pi$ or $e \cdot \pi$ are irrational, let alone transcendental — more than 350 years after Euler. The identity is a connection between *functions*, not a dependency between the numbers.
+**Fix.** The identity is a consequence of Euler's *formula* $e^{ix} = \cos x + i\sin x$, which connects exponentials to circular motion. At $x = \pi$, the cosine and sine values happen to be $-1$ and $0$, giving the clean result. It's a bridge between two sides of math, not an algebraic relationship between the constants themselves. We still don't know whether $e + \pi$ or $e \cdot \pi$ are irrational, let alone transcendental — nearly three centuries after Euler. The identity is a connection between *functions*, not a dependency between the numbers.
 
 ---
 
@@ -394,7 +391,7 @@ Rigorous real analysis (first-year undergraduate) introduces $e$ as $\lim(1+1/n)
 - **Motivation:** [[Exponential Growth and Decay]] — compound interest is where $e$ first makes itself known. That card handles $e$-as-a-growth-shape; this card handles $e$-as-a-number.
 - **Prerequisite for the convergence proof:** [[Binomial Theorem]] — expanding $(1+1/n)^n$ term-by-term is how Definition 1 ↔ Definition 2 gets proved.
 - **Prerequisite for the irrationality proof:** [[Surds]] — the habit of proof by contradiction, learned there for $\sqrt{2}$, reappears here for $e$.
-- **Proof technique:** [[Proof by Contradiction]] — Euler's $q!$ argument is the template: assume $e = p/q$, derive "an integer equals a non-integer," conclude no such $p, q$ exist.
+- **Proof technique:** [[Logic|Proof by Contradiction]] — Fourier's $q!$ argument is the template: assume $e = p/q$, derive "an integer equals a non-integer," conclude no such $p, q$ exist.
 - **Leads to:** [[Logarithms]] — the inverse $\ln x$; formal treatment of change-of-base and log laws.
 - **Leads to:** [[Differentiation]] — $\dfrac{d}{dx} e^x = e^x$ is the calculus characterization.
 - **Leads to:** [[Integration]] — $\int e^x\, dx = e^x + C$ and $\int \tfrac{dx}{x} = \ln|x| + C$ are the matching antiderivatives.

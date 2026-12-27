@@ -7,14 +7,11 @@ prerequisites:
   - "[[Cross Product]]"
   - "[[Electric Field]]"
   - "[[Electric Current]]"
-  - "[[Stories/The War of the Currents]]"
-  - "[[The War of the Currents]]"
   - "[[Circular Motion]]"
 leads_to:
   - "[[Particle Physics]]"
   - "[[Electromagnetic Induction]]"
   - "[[Maxwell's Equations]]"
-  - "[[Stories/Franklin's Coin Flip]]"
   - "[[Franklin's Coin Flip]]"
 tags:
   - subject/physics
@@ -85,7 +82,7 @@ A wire carrying current $I$, with length $L$ inside a field $B$, at angle $\thet
 $$F = BIL\sin\theta,$$
 
 maximum when wire ⊥ field, zero when parallel. Direction: **Fleming's left hand** (左手定则) — first finger along the **F**ield, second finger along the **C**urrent, and the thumb reports the **M**otion the force wants. In vector language it is $\mathbf{F} = I\,\mathbf{L} \times \mathbf{B}$ — the same cross product, wearing a wire.
-![[lorentz-hand-rules.png|697]]
+![[lorentz-hand-rules.webp|697]]
 **Where the formula comes from.** A current is not a new kind of object; it is a parade of drifting charges, and the wire's force is just their individual forces added up. *Tool: count the marchers.* In length $L$ of wire with $n$ carriers per unit volume, cross-section $A$, charge $q$, drift speed $v$: there are $N = nAL$ of them, each feeling $Bqv$ (next section). Total:
 
 $$F = (nAL)(Bqv) = B\,(nAqv)\,L = BIL,$$
@@ -142,11 +139,13 @@ Charges at that speed sail through dead straight; slower ones bend with the elec
 
 Run a current through a flat slab with a field $\mathbf{B}$ through its face. The drifting carriers get shoved **sideways** (same law, indoors now) and pile up along one edge, leaving the opposite edge oppositely charged.
 
-![[lorentz-hall.svg|697]]The pile-up builds an internal electric field that pushes back on later carriers, and it grows until the two forces balance — $qE_{\text{internal}} = Bqv$ — a steady-state that appears as a measurable voltage across the slab, the **Hall voltage**:
+![[lorentz-hall.svg|697]]
+
+The pile-up builds an internal electric field that pushes back on later carriers, and it grows until the two forces balance — $qE_{\text{internal}} = Bqv$ — a steady-state that appears as a measurable voltage across the slab, the **Hall voltage**:
 
 $$V_H = \frac{BI}{ntq}$$
 
-($n$ = carrier density, $t$ = slab thickness along $\mathbf{B}$). Two gifts follow. Practically, $V_H \propto B$ makes the slab a **magnetometer** — the Hall probe is how a lab (and the magnetic-field sensor row of **Sensors and Control Systems** *(not yet released)*, and the lid-closed sensor in a laptop) measures fields. Deeply, the *sign* of $V_H$ reveals the *sign of the carriers*: metals answer "negative, as expected" — and some semiconductors answer **positive**, forcing physics to take seriously the idea that missing electrons ("holes") flow as real positive carriers. A tabletop voltage, quietly reporting quantum mechanics. (Note why $V_H$ is tiny in copper but healthy in a semiconductor: $n$ sits in the denominator — fewer carriers must each drift *faster* to carry the same $I$, and faster drift means a bigger sideways shove.)
+($n$ = carrier density, $t$ = slab thickness along $\mathbf{B}$). Two gifts follow. Practically, $V_H \propto B$ makes the slab a **magnetometer** — the Hall probe is how a lab (and the magnetic-field sensor row of [[Sensors and Control Systems]], and the lid-closed sensor in a laptop) measures fields. Deeply, the *sign* of $V_H$ reveals the *sign of the carriers*: metals answer "negative, as expected" — and some semiconductors answer **positive**, forcing physics to take seriously the idea that missing electrons ("holes") flow as real positive carriers. A tabletop voltage, quietly reporting quantum mechanics. (Note why $V_H$ is tiny in copper but healthy in a semiconductor: $n$ sits in the denominator — fewer carriers must each drift *faster* to carry the same $I$, and faster drift means a bigger sideways shove.)
 
 ## Worked examples — every tool named
 
@@ -231,7 +230,7 @@ $E = Bv = 0.30 \times 2.5 \times 10^{5} = 7.5 \times 10^{4}\ \text{V m}^{-1}$. S
 - **Uses:** [[Electric Field]] — the $q\mathbf{E}$ half of the full Lorentz force, and the balancing act inside both the velocity selector and the Hall slab.
 - **Leads to:** [[Electromagnetic Induction]] — move the *wire* instead of the charge and the same sideways force drives charges along it: Faraday's flux law is next; [[Maxwell's Equations]] — the four-line constitution that makes electric and magnetic fields one object.
 - **Story:** [[Stories/The War of the Currents]] — the human prologue: every motor in that war spins on $F = BIL$.
-- **CS bridge:** **Sensors and Control Systems** *(not yet released)* — the magnetic-field row's Hall probe and reed switch are this card's physics in a sensor's costume; a laptop's lid-closed detection is a Hall slab reading a magnet.
+- **CS bridge:** [[Sensors and Control Systems]] — the magnetic-field row's Hall probe and reed switch are this card's physics in a sensor's costume; a laptop's lid-closed detection is a Hall slab reading a magnet.
 - **Mechanics bridge:** circular motion supplies the $mv^2/r$ that the sideways force equals — the orbit radius formula is one line of statics between two cards.
 
 ## What's on the formula sheet — and what isn't

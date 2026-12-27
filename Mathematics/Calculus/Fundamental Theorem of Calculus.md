@@ -1,5 +1,8 @@
 ---
 chinese: 微积分基本定理 (wēijīfēn jīběn dìnglǐ) / 牛顿-莱布尼茨公式 (Niúdùn–Láibùnící gōngshì)
+aliases:
+  - 微积分基本定理 (wēijīfēn jīběn dìnglǐ)
+  - 牛顿-莱布尼茨公式
 prerequisites:
   - "[[Differentiation]]"
   - "[[Integration]]"

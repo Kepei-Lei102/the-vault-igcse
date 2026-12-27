@@ -1,5 +1,7 @@
 ---
 chinese: 与必然的错误搏斗 (yǔ bìrán de cuòwù bódòu) — 机器如何学会修好自己
+aliases:
+  - 与必然的错误搏斗 (yǔ bìrán de cuòwù bódòu) — 机器如何学会修好自己
 prerequisites:
   - "[[Error Detection and Correction]]"
 leads_to:
@@ -25,6 +27,12 @@ tags:
 >
 > — Richard Hamming, on the Monday morning that started all of this
 
+## 中文锚点
+
+1947 年在贝尔实验室，年轻的理查德·汉明（Richard Hamming）平时排不上继电器计算机，只能周五傍晚把程序交上去跑周末；结果连着两个周一，他一推门就发现：机器因为周六半夜某个继电器跳错了一下，客客气气地停了机，把他整整两天的心血全扔进了废纸篓——就像今天下个八十 G 的游戏，下到 $99\%$ 时断网一秒，前功尽弃。别人骂继电器质量差，汉明却冲着**设计本身**发了火：「既然机器已经聪明到能发现出错了，为什么不能定位到是哪一位出错，再自己把它改过来？」这一问劈开了「检错」与「纠错」的边界：只要多加几个彼此交叠的校验位，坏掉的那一比特就会用「哪几组校验同时报警」亲手拼出自己的二进制门牌号；从汉明码到后来能扛住成片划痕的里德–所罗门码——划花的 CD、飞向深空的探测器和撕掉一半的二维码，今天照样都读得出来，靠的还是那个周一早上的不甘心。
+
+---
+
 ## Act I — The ruined weekend
 
 Bell Telephone Laboratories, New Jersey, 1947. Richard Hamming is thirty-two, newly arrived from Los Alamos, where he had spent the war running calculations for the bomb and thinking hard about what machines could and could not be trusted to do.
@@ -41,7 +49,7 @@ If 1947 makes that feel distant, translate it. It is the eighty-gigabyte game do
 
 He resubmitted. The following Monday, it happened again.
 
-![[inevitable-errors-monday-morning-comic.png|720]]
+![[inevitable-errors-monday-morning-comic.webp|720]]
 
 ## Act II — The question nobody had thought to ask
 
@@ -65,9 +73,9 @@ Don't send *one* extra bit. Send several — and make each one guard a **differe
 
 The machine no longer says "something is wrong". It says "**bit eleven**". And a wrong bit has only one possible correction.
 
-You can see the same trick in miniature in the **parity block** on **Error Detection and Correction** *(not yet released)* — parity on the rows, parity on the columns, and the bad bit sits at the intersection of the row that failed and the column that failed. Hamming's codes are that idea done efficiently, with the guards overlapping instead of laid out in a neat rectangle.
+You can see the same trick in miniature in the **parity block** on [[Error Detection and Correction]] — parity on the rows, parity on the columns, and the bad bit sits at the intersection of the row that failed and the column that failed. Hamming's codes are that idea done efficiently, with the guards overlapping instead of laid out in a neat rectangle.
 
-**And there was somebody down the corridor who could say what it meant.** Claude Shannon was at Bell Labs in exactly those years, assembling the paper that became *A Mathematical Theory of Communication* — the founding document of **Information Theory** *(not yet released)* — and Hamming's code appears in it. Shannon proved something almost unbelievable: for any channel, however noisy, there exists a coding scheme that gets your message through with as little error as you care to specify. He proved that such codes *exist*. He did not say how to build one.
+**And there was somebody down the corridor who could say what it meant.** Claude Shannon was at Bell Labs in exactly those years, assembling the paper that became *A Mathematical Theory of Communication* — the founding document of [[Information Theory]] — and Hamming's code appears in it. Shannon proved something almost unbelievable: for any channel, however noisy, there exists a coding scheme that gets your message through with as little error as you care to specify. He proved that such codes *exist*. He did not say how to build one.
 
 That gap — between knowing a thing is possible and knowing how to do it — is where the next fifty years of this story lives.
 
@@ -143,11 +151,11 @@ There is something worth taking out of the technical setting. Hamming's insight 
 
 ## Connections
 
-- **The card underneath:** **Error Detection and Correction** *(not yet released)* — parity, the parity block, checksums, check digits and ARQ, with the parity block standing as Hamming's insight in miniature.
+- **The card underneath:** [[Error Detection and Correction]] — parity, the parity block, checksums, check digits and ARQ, with the parity block standing as Hamming's insight in miniature.
 - **The mathematics:** [[Symmetric Functions of Roots]] — power sums of positions nobody can see, converted into a polynomial whose roots are the damage. Worked in full there over the integers mod 11.
-- **The theory next door:** **Information Theory** *(not yet released)* — Shannon proving that good codes must exist, in the same building and the same years, while Hamming was building one.
-- **Same distance, other purpose:** **Gray Code** *(not yet released)* — Hamming distance again, arranged so that consecutive values differ in one bit and a mistimed read is off by the smallest possible amount.
-- **Where the errors come from:** **Secondary Storage** *(not yet released)* — the physics of a scratch, a flux reversal and a floating gate, and why every storage medium is an analogue quantity with a decision boundary drawn across it.
+- **The theory next door:** [[Information Theory]] — Shannon proving that good codes must exist, in the same building and the same years, while Hamming was building one.
+- **Same distance, other purpose:** [[Gray Code]] — Hamming distance again, arranged so that consecutive values differ in one bit and a mistimed read is off by the smallest possible amount.
+- **Where the errors come from:** [[Secondary Storage]] — the physics of a scratch, a flux reversal and a floating gate, and why every storage medium is an analogue quantity with a decision boundary drawn across it.
 
 ---
 

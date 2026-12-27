@@ -1,5 +1,7 @@
 ---
 chinese: 压缩即智能 (yāsuō jí zhìnéng) — 预测得越准，需要的比特越少
+aliases:
+  - 压缩即智能 (yāsuō jí zhìnéng) — 预测得越准，需要的比特越少
 prerequisites:
   - "[[Information Theory]]"
   - "[[Compression]]"
@@ -7,9 +9,9 @@ prerequisites:
   - "[[The True IO Bound]]"
   - "[[Artificial Intelligence]]"
   - "[[The Perceptron and Move 78]]"
-leads_to:
-  - "[[The Feynman Technique]]"
-  - "[[Chain of Thought]]"
+leads_to: []
+teach_together:
+  - "[[From Instinct to Equations]]"
 tags:
   - subject/methodology
   - subject/philosophy
@@ -28,7 +30,7 @@ tags:
 
 ## What this card is for
 
-**Information Theory** *(not yet released)* proves that a message costs as many bits as it is surprising, and **Compression** *(not yet released)* shows how a file is shrunk by charging less for what was expected. Put the two sentences together and something larger falls out: **a compressor is exactly as good as its predictor**, and a predictor is exactly as good as its model of the world. That equivalence is not a metaphor. It is an identity with a unit (bits per character), it can be measured on any text, and it has quietly become the most concrete definition of intelligence anyone has.
+[[Information Theory]] proves that a message costs as many bits as it is surprising, and [[Compression]] shows how a file is shrunk by charging less for what was expected. Put the two sentences together and something larger falls out: **a compressor is exactly as good as its predictor**, and a predictor is exactly as good as its model of the world. That equivalence is not a metaphor. It is an identity with a unit (bits per character), it can be measured on any text, and it has quietly become the most concrete definition of intelligence anyone has.
 
 This card climbs it in five steps:
 
@@ -42,7 +44,11 @@ The card ends with what this makes the vault: a corpus compressed once, so that 
 
 ### 中文锚点
 
-视频通话时，只要你猛地一挥手，画面就会糊成一团马赛克，半秒后才恢复——为什么平时那么清楚，一动就糊？因为视频编码器根本**不传画面，只传"变化"**：它先根据上一帧**预测**这一帧，然后只发送预测错的那部分。你坐着不动，每帧只有几个像素在变，几千比特就够；你一挥手，整块画面都"出乎意料"，要传的东西暴涨，带宽跟不上，就糊了。这就是这张卡的全部：**压缩就是预测，预测得越准，需要的比特越少**。这不是比喻，是一个有单位的等式——每个字符要几比特。这张卡用本知识库自己的英文文本测了一遍：什么都不知道的模型每个字母要 8 比特，记住字母频率要 4.6，记住前三个字母要 2.1，gzip 要 2.9，而一个大语言模型只要 0.66——它**预测**得最准，所以它**压缩**得最好，而要把维基百科预测准，你得懂维基百科在讲什么。把同一个道理倒过来用，就是你的**记忆**：好学生不背整套推导，只记开头，剩下的当场推出来——记忆是种子加一台"解压器"，而追溯因果的能力就是那台解压器。再倒一层，是你的**感觉**：大脑传的也是"预测误差"，所以 MP3 敢把人耳听不到的部分整个扔掉，魔术师敢把手法藏在你的预测里。最后是两条边界：**没有免费的午餐**——没有一种压缩能压小所有文件，也没有一种智能能解决所有问题，每个预测器都是在赌自己会遇到一个什么样的世界；以及**编码即搜索**——好的压缩靠慢慢想，想一次，所有人都能快速解开。这个知识库本身，就是把整门课先压缩好，让老师、模型和你的预测能力，都省下来花在你身上。
+视频通话时你静静坐着，画面清楚得很；只要猛地一挥手，屏幕立刻糊成一团马赛克，半秒后才缓过来。原因在于视频编码器压根不传整张画面，而是拿上一帧**预测**这一帧，只发送「没猜中的变化」（**预测误差**）——你一挥手，整片画面全在编码器的意料之外，要传的数据量瞬间撑爆带宽。**压缩就是预测，预测得越准，花掉的比特就越少**。把这个道理挪到自己脑子里，就能看出死记硬背和真正学懂的分水岭在哪：死记的人把整页推导逐字硬塞进脑子，真正学懂的人只存一粒小小的因果**种子**，再把「懂道理」当成一台解压器，随时把剩下的步骤当场推出来。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | 一句话 |
 |---|---|---|
@@ -60,7 +66,7 @@ The card ends with what this makes the vault: a corpus compressed once, so that 
 
 ### The identity
 
-**Information Theory** *(not yet released)* gives a symbol with probability $p$ a cost of $\log_2(1/p)$ bits. A perfect coder pays exactly that. So if you can predict the next character of a text with probability $p$, you pay $\log_2(1/p)$ for it — almost nothing if you were nearly sure, a lot if you were surprised. Sum over the text and you have its compressed size. **A compressor's output length is the sum of its surprises.** Improve the predictor and the file shrinks; there is no other way to shrink it.
+[[Information Theory]] gives a symbol with probability $p$ a cost of $\log_2(1/p)$ bits. A perfect coder pays exactly that. So if you can predict the next character of a text with probability $p$, you pay $\log_2(1/p)$ for it — almost nothing if you were nearly sure, a lot if you were surprised. Sum over the text and you have its compressed size. **A compressor's output length is the sum of its surprises.** Improve the predictor and the file shrinks; there is no other way to shrink it.
 
 This is why the field talks about "models". A compression program is a predictor plus an arithmetic coder that converts probabilities into bits; the coder is a solved problem, and every gain since the 1980s has come from the model. And it is why the identity runs backwards: **anything that compresses well predicts well, and anything that predicts well must contain a model of what it predicts.**
 
@@ -139,7 +145,7 @@ Whether the brain is *only* a predictive codec is contested. What is not contest
 
 **MP3** is Weber and Fechner, engineered. A loud tone makes nearby quieter tones inaudible for a few milliseconds — **masking** — so a coder that models the ear's masking thresholds can throw away everything under them and lose nothing you can hear. Tuning those thresholds took years of listening. Karlheinz Brandenburg, leading the work at Fraunhofer in Erlangen around 1990, tested every version against Suzanne Vega's a cappella *Tom's Diner*, a bare voice with nowhere for artefacts to hide, until the codec passed it; he is said to have heard the song thousands of times, and Vega has been called the mother of MP3.
 
-![[compression-is-intelligence-mp3-comic.png|760]]
+![[compression-is-intelligence-mp3-comic.webp|760]]
 
 *Erlangen, about 1990. The tally sheet is the number of times he has listened to the same three minutes. The masking curve is on the whiteboard; the ear is the codec's specification, and the song is the unit test.*
 
@@ -151,7 +157,7 @@ The same knowledge in other hands is called something else. A magician's **misdi
 
 ### The pigeonhole, and its twin
 
-**Compression** *(not yet released)* proves, by counting, that no lossless scheme shrinks every file: there are $2^n$ files of $n$ bits and only $2^n - 1$ shorter ones to map them to, so any scheme that shrinks some files must *lengthen* others.
+[[Compression]] proves, by counting, that no lossless scheme shrinks every file: there are $2^n$ files of $n$ bits and only $2^n - 1$ shorter ones to map them to, so any scheme that shrinks some files must *lengthen* others.
 
 ![[compression-is-intelligence-pigeonhole.svg|880]]
 
@@ -199,8 +205,8 @@ The identity has one more consequence, and it is the practical one. If compressi
 ## Connections
 
 - **Parents:**
-   - **Information Theory** *(not yet released)* — $\log_2(1/p)$ bits per symbol, the source-coding theorem; this card is that theorem read as a claim about minds.
-   - **Compression** *(not yet released)* — RLE, Huffman, lossy coding, the pigeonhole proof, and the "compression is prediction" section this card grows from.
+   - [[Information Theory]] — $\log_2(1/p)$ bits per symbol, the source-coding theorem; this card is that theorem read as a claim about minds.
+   - [[Compression]] — RLE, Huffman, lossy coding, the pigeonhole proof, and the "compression is prediction" section this card grows from.
    - [[Forward Reading and Problem Discovery]] — tracing causality is the decompressor of Part II.
    - [[The True IO Bound]] — the sibling: that card is about what the filter *drops*, this one about how the codec *predicts*; reconstructive memory, chunking and the four-slot cache are shared ground.
 
@@ -208,7 +214,7 @@ The identity has one more consequence, and it is the practical one. If compressi
    - [[The Feynman Technique]] — the decompression test as the definition of understanding.
    - [[Chain of Thought]] — naming the trigger is storing the seed.
 
-- **Cross-domain:** **Hash Tables** *(not yet released)* and **Graphs** *(not yet released)* — nothing directly, except that the compression distance in the script clusters this vault's cards by subject with no notion of subject in the code; **Sensors and Control Systems** *(not yet released)* — prediction error as the signal in a control loop; [[Fun Is the Brachistochrone]] — the slow preset that makes every later metre cheaper is the cycloid's early plunge; [[Credit Is the Currency]] — a theorem as a proof compressed to a promise.
+- **Cross-domain:** [[Hash Tables]] and **Graphs** *(not yet released)* — nothing directly, except that the compression distance in the script clusters this vault's cards by subject with no notion of subject in the code; [[Sensors and Control Systems]] — prediction error as the signal in a control loop; [[Fun Is the Brachistochrone]] — the slow preset that makes every later metre cheaper is the cycloid's early plunge; [[Credit Is the Currency]] — a theorem as a proof compressed to a promise.
 
 - **Misconception traps cleared:** compression is a disk-space trick; the model compresses because it was told to; good memory is more storage; lossy compression cheats; general intelligence is right everywhere; compression is understanding.
 - **Prerequisite:** **Artificial Intelligence** *(not yet released)* — the learners this card's thesis is about, from a regression line to a deep network trained to predict the next token.

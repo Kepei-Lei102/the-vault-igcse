@@ -1,5 +1,7 @@
 ---
 chinese: 排列与组合 (páiliè yǔ zǔhé)
+aliases:
+  - 排列与组合
 prerequisites:
   - "[[Probability Basics]]"
   - "[[Factorial Notation]]"

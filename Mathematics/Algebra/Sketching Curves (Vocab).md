@@ -1,5 +1,7 @@
 ---
 chinese: 草图绘制 (cǎotú huìzhì)
+aliases:
+  - 草图绘制
 prerequisites:
   - "[[Cartesian Coordinates (Vocab)]]"
   - "[[Linear Graphs (Vocab)]]"

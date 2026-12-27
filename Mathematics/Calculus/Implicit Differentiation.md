@@ -1,12 +1,13 @@
 ---
 chinese: 隐函数求导 (yǐn hánshù qiúdǎo)
+aliases:
+  - 隐函数求导
 prerequisites:
   - "[[Chain Rule]]"
   - "[[Quotient Rule]]"
   - "[[Differentiation Rules]]"
   - "[[Differentiation]]"
 leads_to:
-  - "[[Logarithmic Differentiation]]"
   - "[[Connected Rates of Change]]"
   - "[[Tangents and Normals]]"
   - "[[Parametric Differentiation]]"
@@ -34,7 +35,6 @@ tags:
   - curriculum/Edexcel-IAL
   - curriculum/OxAQA-9660
   - type/deep
-
 ---
 
 # Implicit Differentiation 隐函数求导
@@ -367,7 +367,7 @@ The Implicit Function Theorem (above) is the rigorous foundation. First-year mul
 ## Connections
 
 - **Direct prerequisite:** [[Chain Rule]] — Implicit Differentiation is the chain rule applied to $y(x)$ inside $F(x, y) = 0$. Every implicit derivative is one chain-rule application per $y$-occurrence.
-- **Sibling technique:** [[Logarithmic Differentiation]] — for $y = f(x)^{g(x)}$ where neither power rule nor exponential rule applies, take $\ln$ of both sides and *implicit-differentiate* the resulting $\ln y = g(x) \ln f(x)$. Logarithmic differentiation IS implicit differentiation, applied after a log-rewrite.
+- **Sibling technique:** Logarithmic Differentiation — for $y = f(x)^{g(x)}$ where neither power rule nor exponential rule applies, take $\ln$ of both sides and *implicit-differentiate* the resulting $\ln y = g(x) \ln f(x)$. Logarithmic differentiation IS implicit differentiation, applied after a log-rewrite.
 - **Twin technique:** [[Connected Rates of Change]] — implicit differentiation with respect to time. Same machinery, time as the independent variable, physical-quantity setting. The cards are the static and dynamic faces of one technique.
 - **Parametric companion:** [[Parametric Differentiation]] — when $x$ and $y$ are *both* given as functions of a parameter $t$, $\dfrac{dy}{dx} = \dfrac{dy/dt}{dx/dt}$. Closes 9709 P3 §3.4 alongside Implicit and Quotient.
 - **Inverse-trig derivations:** [[Differentiation Rules]] — the inverse-trig entries ($\arcsin'$, $\arccos'$, $\arctan'$) are derived on that card by implicit differentiation; this card now provides the canonical statement of the technique they used.

@@ -1,10 +1,13 @@
 ---
 chinese: 换一种表示 (huàn yī zhǒng biǎoshì)
+aliases:
+  - 换一种表示
 prerequisites:
   - "[[Chain of Thought]]"
 leads_to: []
 teach_together:
   - "[[When a Model Breaks]]"
+  - "[[From Instinct to Equations]]"
 tags:
   - subject/methodology
   - domain/problem-solving
@@ -261,7 +264,7 @@ $$nc\quad\text{with}\quad C+nd.$$
 
 When $c>d$, conversion pays on this simplified accounting if $n>C/(c-d)$. Include reconstruction, storage and updating costs where the task requires them. These are comparable work units, not a universal wall-clock prediction.
 
-For a one-off question about a short list, building an index may cost more than reading it. For thousands of lookups over unchanged data, the index can earn its construction cost. A changing dataset makes maintenance part of the bill. **Hash Tables** *(not yet released)* and **Balanced Trees** *(not yet released)* show real data structures built around such choices.
+For a one-off question about a short list, building an index may cost more than reading it. For thousands of lookups over unchanged data, the index can earn its construction cost. A changing dataset makes maintenance part of the bill. [[Hash Tables]] and **Balanced Trees** *(not yet released)* show real data structures built around such choices.
 
 Human work has conversion costs too. A notation you cannot yet read can hide an insight that is obvious in a familiar diagram. Learning the notation may still be a good investment because many later tasks reuse it.
 

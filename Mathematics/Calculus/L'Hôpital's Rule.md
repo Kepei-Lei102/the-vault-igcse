@@ -1,14 +1,13 @@
 ---
 chinese: 洛必达法则 (luò bì dá fǎzé)
+aliases:
+  - 洛必达法则
 prerequisites:
   - "[[Mean Value Theorem]]"
   - "[[Differentiation]]"
   - "[[Limit]]"
   - "[[Differentiation Rules]]"
 leads_to:
-  - "[[Squeeze Theorem]]"
-  - "[[Taylor Series]]"
-  - "[[Stories/The Bernoulli Family]]"
   - "[[Maclaurin Series]]"
   - "[[The Bernoulli Family]]"
 tags:
@@ -309,7 +308,7 @@ $$g(x) = g'(a)(x - a) + \tfrac{1}{2}g''(a)(x - a)^2 + \cdots$$
 
 Then $\dfrac{f(x)}{g(x)} = \dfrac{f'(a)(x-a) + O((x-a)^2)}{g'(a)(x-a) + O((x-a)^2)} = \dfrac{f'(a) + O(x - a)}{g'(a) + O(x - a)} \to \dfrac{f'(a)}{g'(a)}$ as $x \to a$.
 
-The $(x - a)$ factor in numerator and denominator cancels — that's the *whole reason* the limit becomes $f'(a)/g'(a)$. Taylor series makes this transparent. (See [[Taylor Series]] for the full machinery; it's the upgrade path from L'Hôpital to a tool that handles iterated indeterminate forms in one step.)
+The $(x - a)$ factor in numerator and denominator cancels — that's the *whole reason* the limit becomes $f'(a)/g'(a)$. Taylor series makes this transparent. (See [[Maclaurin Series|Taylor Series]] for the full machinery; it's the upgrade path from L'Hôpital to a tool that handles iterated indeterminate forms in one step.)
 
 > [!info] When Taylor beats L'Hôpital
 > For higher-order $\tfrac{0}{0}$ limits, applying L'Hôpital iteratively is correct but slow. Example: $\lim_{x\to 0}\dfrac{x - \sin x}{x^3}$. L'Hôpital takes three iterations:
@@ -369,7 +368,7 @@ L'Hôpital is fundamental. First-year analysis courses prove it from Cauchy's MV
 - **Direct prerequisite:** [[Mean Value Theorem]] — Cauchy's MVT is the engine. The L'Hôpital card is where the Cauchy-MVT preview in *that* card gets cashed in. (See its "Used by" line — pointing here.)
 - **Honest-proof companion:** [[Squeeze Theorem]] — the *non-circular* tool for $\sin h / h \to 1$ and $(1 - \cos h)/h^2 \to 1/2$. Pair the two cards: L'Hôpital is fast and powerful *once derivatives are unlocked*; Squeeze is the geometric foundation that unlocks them. The pedagogical message of this card is that you need *both*, in the right order.
 - **Preview from:** [[Differentiation Rules]] — its "Beyond syllabus — L'Hôpital is the obvious tool, and it's circular here" callout previewed the circular trap; this card is the full treatment.
-- **Faster cousin:** [[Taylor Series]] — for higher-order indeterminate forms, Taylor beats iterated L'Hôpital. The two tools coexist: L'Hôpital for first-order $\tfrac{0}{0}$, Taylor for higher-order, both for sanity-checking each other.
+- **Faster cousin:** [[Maclaurin Series|Taylor Series]] — for higher-order indeterminate forms, Taylor beats iterated L'Hôpital. The two tools coexist: L'Hôpital for first-order $\tfrac{0}{0}$, Taylor for higher-order, both for sanity-checking each other.
 - **Application:** asymptotic-comparison rates ($1 \ll \ln x \ll x^p \ll e^x \ll x^x$) — every comparison is a single L'Hôpital. This is the cross-domain payoff: every algorithmic-complexity argument in computer science, every "exponential beats polynomial" sentence in physics, every "logs are slow" argument in statistics, ultimately rests on these limits.
 - **Bridge to philosophy:** [[Inertia and Bootstrapping]] — the foundational/recursive constraint *L'Hôpital depends on derivatives existing* is structurally the same as the bootstrap problem in compilers (you need an existing compiler to compile a compiler). Both are cold-start problems; both require an external geometric/manual tool to begin.
 - **For 9709 students:** [[MF19 Reference (9709)]] — L'Hôpital is *not* on MF19 because it's not on the 9709 syllabus. P3 limits use direct substitution + factoring + standard limits. Knowing L'Hôpital is a verification tool, not a syllabus method.

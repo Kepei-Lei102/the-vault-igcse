@@ -1,5 +1,7 @@
 ---
 chinese: 平行直线 (píngxíng zhíxiàn)
+aliases:
+  - 平行直线
 prerequisites:
   - "[[Gradient (Vocab)]]"
   - "[[Equation of a Straight Line (Vocab)]]"
@@ -22,7 +24,6 @@ tags:
   - curriculum/Cambridge-0606
   - curriculum/OxAQA-9660
   - curriculum/Edexcel-IAL
-
 ---
 
 # Parallel Lines 平行直线

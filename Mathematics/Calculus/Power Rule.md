@@ -1,5 +1,7 @@
 ---
 chinese: 幂法则 (mì fǎzé)
+aliases:
+  - 幂法则
 prerequisites:
   - "[[Differentiation]]"
   - "[[Limit]]"
@@ -36,7 +38,6 @@ tags:
   - curriculum/Edexcel-IAL
   - curriculum/OxAQA-9660
   - type/deep
-
 ---
 
 # Power Rule 幂法则

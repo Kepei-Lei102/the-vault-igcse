@@ -1,5 +1,7 @@
 ---
 chinese: 数学归纳法 (shùxué guīnàfǎ)
+aliases:
+  - 数学归纳法
 prerequisites:
   - "[[Logic]]"
   - "[[Sequences]]"
@@ -97,7 +99,7 @@ The domino picture is exact, not decorative: pillar 1 pushes the first domino; p
 
 Why is this *valid*? Because of what the integers **are**. Every integer $n \geq n_0$ is reachable from $n_0$ by finitely many $+1$ steps — that is not a theorem about the integers so much as the *definition* of them ([[Natural Numbers]]: Peano made "induction works" one of the axioms that pin down what "natural number" means). The inductive step is a relay theorem proved once, then invoked along the exact route by which every integer is built: $P(5)$ holds because $P(4) \Rightarrow P(5)$, because $P(3) \Rightarrow P(4)$, … down a *finite* chain to the base. Induction is infinitely many modus ponens for the price of one implication.
 
-There is a second lens, and it is a [[Proof by Contradiction]] worth doing slowly. Rephrase the claim as "if both pillars hold, then no counterexample exists," and name the negation explicitly: *a counterexample exists.*
+There is a second lens, and it is a [[Logic|Proof by Contradiction]] worth doing slowly. Rephrase the claim as "if both pillars hold, then no counterexample exists," and name the negation explicitly: *a counterexample exists.*
 
 1. Suppose some values $\geq n_0$ falsify $P$. Every non-empty set of integers bounded below has a **least** element — so there is a *smallest* failure, $m$. (The minimal criminal.)
 2. $m \neq n_0$, because the base case checked $P(n_0)$ directly.
@@ -288,7 +290,7 @@ Starting from the target equality at $k+1$ and manipulating both sides until som
 > Recall the hypothesis assumed $P$ at *one* value $k$. **Strong induction** assumes it at **every** value from $n_0$ up to $k$ — and with that heavier hypothesis, proves $P(k+1)$. The showpiece: *every integer $\geq 2$ is a product of primes.* Take $n$: if it's prime, done; if not, $n = ab$ with $2 \leq a, b < n$ — and the strong hypothesis covers **both** factors at once (ordinary induction, holding only $P(k)$, couldn't touch them). That is the existence half of the fundamental theorem of arithmetic — [[Prime Numbers]]. Despite the extra muscle, strong induction is exactly as strong as the ordinary kind: apply ordinary induction to $Q(k) =$ "$P(n_0)$ and … and $P(k)$" and the two become one theorem in different clothes.
 
 > [!info] Structural induction — CS runs on this card
-> Recall that induction climbs $\mathbb{N}$ along the $+1$ steps every integer is built from. But *any* recursively built world supports the same argument: prove the claim for the atoms, prove each construction rule preserves it, and the claim holds for everything constructible. That is **structural induction** — induction on shape rather than size — and it is how one proves facts about **Recursion** *(not yet released)* (a recursive function's correctness proof *is* an induction on its argument — the twin claim, made from the other side), about **Binary Trees** *(not yet released)* (every non-empty tree has one more node than edge), about every grammar written in BNF (**Compilers and Interpreters** *(not yet released)*). When a computer scientist says "by induction on the structure of the tree," this card is what they mean.
+> Recall that induction climbs $\mathbb{N}$ along the $+1$ steps every integer is built from. But *any* recursively built world supports the same argument: prove the claim for the atoms, prove each construction rule preserves it, and the claim holds for everything constructible. That is **structural induction** — induction on shape rather than size — and it is how one proves facts about [[Recursion]] (a recursive function's correctness proof *is* an induction on its argument — the twin claim, made from the other side), about **Binary Trees** *(not yet released)* (every non-empty tree has one more node than edge), about every grammar written in BNF (**Compilers and Interpreters** *(not yet released)*). When a computer scientist says "by induction on the structure of the tree," this card is what they mean.
 
 > [!info] The axiom at the bottom — and the edge of the method
 > Recall that induction follows the zero-and-successor structure of [[Natural Numbers]]. A condition ranging over **all subsets**, with full second-order semantics, rules out unreachable extra elements. **First-order Peano arithmetic (PA)** instead uses an induction schema for formulas and admits nonstandard models; the two formulations must be distinguished. **Goodstein's theorem** is true in the standard naturals but unprovable in PA. This is a limit of that formal system, not a failure of the induction method used in ordinary proofs. **Gödel's Incompleteness Theorems** *(not yet released)* develops the truth-versus-provability distinction. [Open Logic Text, §39.2](https://builds.openlogicproject.org/open-logic-complete.pdf#page=609)
@@ -297,10 +299,10 @@ Starting from the target equality at $k+1$ and manipulating both sides until som
 ## Connections
 
 - **Builds on:** [[Logic]] — the step is an implication proved the way implications are proved, the whole method is chained modus ponens, and Example 5's vacuous-truth subtlety is Logic's umbrella promise; [[Sequences]] — recurrences supply the conjecture-then-prove habitat, and this card is the cure for the pattern-spotting trap that card warns about.
-- **Leads to:** [[Summation of Series]] — the standard results $\sum r, \sum r^2, \sum r^3$ this method certifies; **Recursion** *(not yet released)* — induction made executable: same base, same step, computing instead of proving; [[Natural Numbers]] — induction promoted from method to axiom (teach together).
+- **Leads to:** [[Summation of Series]] — the standard results $\sum r, \sum r^2, \sum r^3$ this method certifies; [[Recursion]] — induction made executable: same base, same step, computing instead of proving; [[Natural Numbers]] — induction promoted from method to axiom (teach together).
 - **Proof in the wild:** [[Power Rule]] — the rule every calculus student uses daily, in three lines (Example 6); [[Euler's Formula and De Moivre's Theorem]] — de Moivre for integer $n$, proved by induction; [[Binomial Theorem]] — the classic inductive proof via Pascal's rule, and the other road to the power rule.
 - **Proof ingredient:** [[Product Rule]] — proved from first principles, so the inductive step of Example 6 borrows nothing it is trying to prove.
-- **Kindred:** [[Matrix]] — the multiplication engine under Example 3; [[Eigenvalues and Eigenvectors]] — why Example 3's answer is built from $1^n$ and $2^n$; [[Proof by Contradiction]] — the minimal-criminal lens; [[Chain of Thought]] — where induction sits among the proof structures; **Gödel's Incompleteness Theorems** *(not yet released)* — the method's outer edge.
+- **Kindred:** [[Matrix]] — the multiplication engine under Example 3; [[Eigenvalues and Eigenvectors]] — why Example 3's answer is built from $1^n$ and $2^n$; [[Logic|Proof by Contradiction]] — the minimal-criminal lens; [[Chain of Thought]] — where induction sits among the proof structures; **Gödel's Incompleteness Theorems** *(not yet released)* — the method's outer edge.
 - **For 9231 students:** the standard sums $\sum r$, $\sum r^2$, $\sum r^3$ are *printed* in MF19's Further Pure list — the exam hands you the destination because the marks are in the journey. (Booklet-wide audit: [[MF19 Reference (9231)]].)
 
 ## LaTeX Reference

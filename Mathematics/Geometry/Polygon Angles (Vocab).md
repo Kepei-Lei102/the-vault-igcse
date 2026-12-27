@@ -1,5 +1,7 @@
 ---
 chinese: 多边形的角 (duōbiānxíng de jiǎo)
+aliases:
+  - 多边形的角
 prerequisites:
   - "[[Angle Properties (Vocab)]]"
   - "[[Angles in Parallel Lines (Vocab)]]"

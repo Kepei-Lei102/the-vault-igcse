@@ -1,5 +1,7 @@
 ---
 chinese: 圆、弧和扇形 (yuán, hú hé shànxíng)
+aliases:
+  - 圆、弧和扇形
 prerequisites:
   - "[[Circle Vocabulary (Vocab)]]"
   - "[[Angle Properties (Vocab)]]"

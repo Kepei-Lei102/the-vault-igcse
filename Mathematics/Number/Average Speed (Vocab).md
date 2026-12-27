@@ -1,5 +1,7 @@
 ---
 chinese: 平均速率 (píngjūn sùlǜ)
+aliases:
+  - 平均速率
 prerequisites:
   - "[[Rates (Vocab)]]"
   - "[[Fractions (Vocab)]]"
@@ -20,7 +22,6 @@ tags:
   - syllabus/0580-E1-12
   - type/vocabulary
   - misconception/mean-of-speeds
-
 ---
 
 # Average Speed 平均速率

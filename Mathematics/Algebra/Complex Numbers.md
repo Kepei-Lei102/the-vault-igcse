@@ -1,5 +1,7 @@
 ---
 chinese: 复数 (fùshù)
+aliases:
+  - 复数
 prerequisites:
   - "[[Quadratic Equations]]"
   - "[[Discriminant]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 补码 (bǔmǎ)
+aliases:
+  - 补码
 prerequisites:
   - "[[Number Bases]]"
 leads_to:
@@ -100,7 +102,7 @@ $$a + (-a) = 2^n \;\xrightarrow{\text{carry off the top}}\; \boxed{0}.$$
 So $-a$ is not "$a$ wearing a minus sign in the top bit" — it is *defined* as the pattern that **cancels $a$ to zero**, and the overflow off the end is precisely what produces that zero. Read it the way you flagged it: the fixed-width limit (numbers must wrap) is turned into the one property that earns these patterns the name "negative." Everything else — subtraction on a single adder, the lone zero, the whole clock — falls out of this single guarantee.
 
 ![[twos-complement-wheel.svg|697]]
-*A 4-bit register as a wheel of its 16 patterns. Going clockwise counts up; each pattern has two readings — **unsigned** 0–15 (grey) and **two's-complement signed** −8…+7 (coloured). The top half (`0xxx`) is 0…7, the bottom half (`1xxx`) is −8…−1, and $-x$ always sits at position $16-x$ (so −5 is at 11 = `1011`). Two boundaries matter: between `1111` (−1) and `0000` (0) the wheel turns *smoothly* (add 1 to −1, drop the carry, get 0); between `0111` (+7) and `1000` (−8) is the **cliff** where +1 jumps from the largest positive to the smallest negative — that jump is overflow (**Overflow and Underflow** *(not yet released)*).*
+*A 4-bit register as a wheel of its 16 patterns. Going clockwise counts up; each pattern has two readings — **unsigned** 0–15 (grey) and **two's-complement signed** −8…+7 (coloured). The top half (`0xxx`) is 0…7, the bottom half (`1xxx`) is −8…−1, and $-x$ always sits at position $16-x$ (so −5 is at 11 = `1011`). Two boundaries matter: between `1111` (−1) and `0000` (0) the wheel turns *smoothly* (add 1 to −1, drop the carry, get 0); between `0111` (+7) and `1000` (−8) is the **cliff** where +1 jumps from the largest positive to the smallest negative — that jump is overflow ([[Overflow and Underflow]]).*
 
 ## Subtraction is just addition
 
@@ -118,11 +120,11 @@ Because $-x$ is built to wrap to zero, **$a - b$ is computed as $a + (\text{two'
 
 **Worked: $5 + (-5)$.** *Trigger: equal magnitudes with opposite signs. Tool: the additive inverse, computed modulo 256.* `0000 0101 + 1111 1011 = 1 0000 0000` → drop carry → `0000 0000` $= 0$. ✓
 
-One adder, both operations. This is why two's complement won: a CPU needs **no subtractor** — to compute $a-b$ it inverts $b$, feeds a 1 into the adder's carry-in (that's the "+1"), and adds. The **full-adder** *(not yet released)* you'd build from gates is the whole arithmetic unit for signed *and* unsigned numbers at once.
+One adder, both operations. This is why two's complement won: a CPU needs **no subtractor** — to compute $a-b$ it inverts $b$, feeds a 1 into the adder's carry-in (that's the "+1"), and adds. The [[Half-Adder and Full-Adder|full-adder]] you'd build from gates is the whole arithmetic unit for signed *and* unsigned numbers at once.
 
 ## The one wart: an asymmetric range
 
-The single price two's complement pays is a **lopsided range**: 8 bits run $-128 \dots +127$, one more negative than positive. The lonely value is $-128 =$ `1000 0000`, which has no positive partner ($+128$ doesn't fit in a byte). Try to negate it — invert `1000 0000` → `0111 1111`, add 1 → `1000 0000` — and you get $-128$ back. Negating the most-negative number overflows; it's the one input where "invert and add 1" can't give the right answer, because the right answer doesn't exist in the box. (This corner is a genuine source of real bugs — held for **Overflow and Underflow** *(not yet released)*.)
+The single price two's complement pays is a **lopsided range**: 8 bits run $-128 \dots +127$, one more negative than positive. The lonely value is $-128 =$ `1000 0000`, which has no positive partner ($+128$ doesn't fit in a byte). Try to negate it — invert `1000 0000` → `0111 1111`, add 1 → `1000 0000` — and you get $-128$ back. Negating the most-negative number overflows; it's the one input where "invert and add 1" can't give the right answer, because the right answer doesn't exist in the box. (This corner is a genuine source of real bugs — held for [[Overflow and Underflow]].)
 
 ## Worked examples
 
@@ -154,15 +156,15 @@ Flipping all the bits is **one's complement** — it's off by one. You must inve
 
 ### 4. "Overflow means something went wrong"
 
-The carry that drops off the top during subtraction is *intended* — it's the wraparound doing its job. Genuine overflow (a result that doesn't fit the range) is a separate event with its own detection rule, and even that is sometimes a *feature* (unsigned wraparound is defined modular arithmetic, used deliberately in hashing and cryptography). Sorting out "harmless dropped carry" from "true overflow" is the job of **Overflow and Underflow** *(not yet released)*.
+The carry that drops off the top during subtraction is *intended* — it's the wraparound doing its job. Genuine overflow (a result that doesn't fit the range) is a separate event with its own detection rule, and even that is sometimes a *feature* (unsigned wraparound is defined modular arithmetic, used deliberately in hashing and cryptography). Sorting out "harmless dropped carry" from "true overflow" is the job of [[Overflow and Underflow]].
 
-**Fix.** A dropped carry in a subtraction is normal; true overflow is when two same-signed numbers add to the wrong sign — see **Overflow and Underflow** *(not yet released)*.
+**Fix.** A dropped carry in a subtraction is normal; true overflow is when two same-signed numbers add to the wrong sign — see [[Overflow and Underflow]].
 
 ## Exam Notes
 
 ### Cambridge 0478 (IGCSE CS)
 
-**§1.1.6** — represent positive and negative integers in **two's complement** (8-bit), and convert both ways. **§1.1.4** — perform **binary addition** of two positive 8-bit integers (the addition mechanism is covered here; the overflow-detection and **logical shifts** of §1.1.4–5 are in **Overflow and Underflow** *(not yet released)*). Be ready to: write a given denary value in 8-bit two's complement, read a two's-complement byte back to denary, and negate via invert-and-add-1.
+**§1.1.6** — represent positive and negative integers in **two's complement** (8-bit), and convert both ways. **§1.1.4** — perform **binary addition** of two positive 8-bit integers (the addition mechanism is covered here; the overflow-detection and **logical shifts** of §1.1.4–5 are in [[Overflow and Underflow]]). Be ready to: write a given denary value in 8-bit two's complement, read a two's-complement byte back to denary, and negate via invert-and-add-1.
 
 ### Cambridge 9618 (A-Level CS)
 
@@ -174,7 +176,7 @@ The **full guide**, A1.2.1–2, requires integer binary/hexadecimal representati
 
 ### AP Computer Science A / Principles
 
-**AP CSA (Fall 2025), §1.5.B.3**, examines integer overflow as program behaviour; it does not prescribe two's-complement encoding/decoding. Java's `Integer.MAX_VALUE + 1` produces `Integer.MIN_VALUE`; the binary wheel explains that behaviour, while **Overflow and Underflow** *(not yet released)* carries the range question.
+**AP CSA (Fall 2025), §1.5.B.3**, examines integer overflow as program behaviour; it does not prescribe two's-complement encoding/decoding. Java's `Integer.MAX_VALUE + 1` produces `Integer.MIN_VALUE`; the binary wheel explains that behaviour, while [[Overflow and Underflow]] carries the range question.
 
 **AP CSP, Topic 2.1 (DAT-1.B/C)**, examines finite-bit range limitations and positive-integer binary conversions; two's-complement conversion and signed carry rules are enrichment. [College Board CED, pp. 47–48](https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-and-exam-description.pdf)
 
@@ -183,8 +185,8 @@ The **full guide**, A1.2.1–2, requires integer binary/hexadecimal representati
 ## Connections
 
 - **Prerequisite:** [[Number Bases]] — unsigned binary and place value; two's complement is "place value with a negative leading column."
-- **The circuit:** **Half-Adder and Full-Adder** *(not yet released)* — the full-adder built from gates is the one unit that does signed and unsigned add/subtract, *because* of two's complement.
-- **Next:** **Overflow and Underflow** *(not yet released)* — what happens at the cliff: detecting true overflow, underflow, logical/arithmetic shifts, and the famous overflow bugs (and deliberate wraparound).
+- **The circuit:** [[Half-Adder and Full-Adder]] — the full-adder built from gates is the one unit that does signed and unsigned add/subtract, *because* of two's complement.
+- **Next:** [[Overflow and Underflow]] — what happens at the cliff: detecting true overflow, underflow, logical/arithmetic shifts, and the famous overflow bugs (and deliberate wraparound).
 - **Maths underneath:** modular arithmetic — a fixed-width register is the ring $\mathbb{Z}/2^n\mathbb{Z}$; the clock is the right mental model.
 - **Story:** [[You Never Expect the Change of Needs]] — this card's overflow cliff with a date on it: the 32-bit signed second-counter that runs out at 03:14:07 UTC on 19 January 2038, and the museum of ceilings it belongs to.
 

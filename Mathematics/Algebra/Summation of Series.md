@@ -1,11 +1,14 @@
 ---
 chinese: 级数求和 (jíshù qiúhé)
+aliases:
+  - 级数求和
 prerequisites:
   - "[[Sequences]]"
   - "[[Partial Fractions]]"
   - "[[Arithmetic and Geometric Progressions]]"
   - "[[Proof by Induction]]"
   - "[[Limit]]"
+  - "[[Squeeze Theorem]]"
 leads_to:
   - "[[Maclaurin Series]]"
   - "[[De Moivre at Work]]"

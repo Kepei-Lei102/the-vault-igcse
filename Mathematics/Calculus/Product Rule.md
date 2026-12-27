@@ -1,5 +1,7 @@
 ---
 chinese: 乘法法则 (chéngfǎ fǎzé)
+aliases:
+  - 乘法法则
 prerequisites:
   - "[[Differentiation]]"
   - "[[Power Rule]]"

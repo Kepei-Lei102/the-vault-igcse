@@ -1,5 +1,7 @@
 ---
 chinese: 交集 (jiāojí)
+aliases:
+  - 交集
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
@@ -113,7 +115,7 @@ This is important in [[Probability Basics]]: if events $A$ and $B$ are disjoint 
 - **Combined with:** [[Union]], [[Complement]] → see [[Set Operations]] for the full picture
 - **Visual:** [[Venn Diagram]] — intersection is the overlapping region
 - **Counting:** [[Cardinality]] — $n(A \cap B)$ is the overlap you subtract in inclusion-exclusion
-- **Logic:** $A \cap B \leftrightarrow A$ AND $B$ → **Boolean Algebra** *(not yet released)*
+- **Logic:** $A \cap B \leftrightarrow A$ AND $B$ → [[Boolean Algebra]]
 - **Probability:** $P(A \cap B)$ — "probability of both" → [[Combined Probability]]
 - **CS bridge:** `A & B` or `A.intersection(B)` in Python
 

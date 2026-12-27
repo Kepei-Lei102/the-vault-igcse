@@ -1,5 +1,7 @@
 ---
 chinese: 展开括号 (zhǎnkāi kuòhào)
+aliases:
+  - 展开括号
 prerequisites:
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Collecting Like Terms (Vocab)]]"
@@ -28,7 +30,6 @@ tags:
   - syllabus/0580-E2-2
   - type/vocabulary
   - misconception/sign-errors-expanding
-
 ---
 
 # Expanding Brackets 展开括号

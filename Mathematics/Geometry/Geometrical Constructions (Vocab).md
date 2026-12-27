@@ -1,5 +1,7 @@
 ---
 chinese: 几何作图 (jǐhé zuòtú)
+aliases:
+  - 几何作图
 prerequisites:
   - "[[Triangles (Vocab)]]"
   - "[[Angle Properties (Vocab)]]"

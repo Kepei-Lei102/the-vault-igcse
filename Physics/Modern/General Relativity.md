@@ -1,5 +1,7 @@
 ---
 chinese: 广义相对论 (guǎngyì xiāngduìlùn)
+aliases:
+  - 广义相对论
 prerequisites:
   - "[[Special Relativity]]"
   - "[[Gravitational Fields]]"
@@ -7,6 +9,7 @@ prerequisites:
   - "[[Newton's Laws of Motion]]"
 leads_to:
   - "[[Emmy Noether]]"
+  - "[[Cosmology]]"
 tags:
   - subject/physics
   - domain/relativity

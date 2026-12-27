@@ -1,5 +1,8 @@
 ---
 chinese: 麦克劳林与泰勒级数 (Màikèláolín yǔ Tàilè jíshù)
+aliases:
+  - Taylor Series
+  - 麦克劳林与泰勒级数
 prerequisites:
   - "[[Differentiation]]"
   - "[[Differentiation Rules]]"
@@ -11,15 +14,14 @@ prerequisites:
   - "[[Binomial Series]]"
   - "[[L'Hôpital's Rule]]"
   - "[[Summation of Series]]"
+  - "[[Binomial Theorem]]"
+  - "[[Radians]]"
 leads_to:
   - "[[Numerical Methods]]"
   - "[[Differential Equations]]"
-  - "[[Standard Integrals]]"
   - "[[Euler's Formula and De Moivre's Theorem]]"
   - "[[Complex Numbers]]"
-  - "[[Mean Value Theorem]]"
-  - "[[Stories/Stigler's Law of Eponymy]]"
-  - "[[Hooke's Law for Springs]]"
+  - "[[Stigler's Law of Eponymy]]"
   - "[[Simple Harmonic Motion]]"
 tags:
   - subject/mathematics
@@ -98,7 +100,7 @@ The Taylor series is the answer to a daring question: *can we represent any well
 | $k$-th derivative | $f^{(k)}(a)$ | "$f$-$k$ of $a$" | $f^{(0)}(a) = f(a)$, $f^{(1)} = f'$, etc. |
 
 > [!warning] Notation trap
-> The "$k!$" in the denominator is *not* optional. Forgetting the factorial is the single most common student error — see [[#Common Misconceptions (Teaching Notes)|Misconception 1]]. The factorial comes from differentiating $x^k$ exactly $k$ times: each differentiation pulls down a factor that, multiplied out, gives $k(k-1)(k-2)\cdots 1 = k!$.
+> The "$k!$" in the denominator is *not* optional. Forgetting the factorial is the single most common student error — see Misconception 1 below. The factorial comes from differentiating $x^k$ exactly $k$ times: each differentiation pulls down a factor that, multiplied out, gives $k(k-1)(k-2)\cdots 1 = k!$.
 
 ## §1 — Where the formula comes from
 
@@ -447,17 +449,17 @@ Maclaurin series sits in **Further Pure 2**, §2.3 *Differentiation and integrat
 **Not on 9709 P1–P6.** Standard 9709 Pure does *not* cover Maclaurin / Taylor explicitly. [[Binomial Series]] (which IS on 9709 P3 §3.1) is the only power-series-shaped object the standard 9709 student meets. **However**, every existing 9709 P3 card in the vault that mentions "Maclaurin" — [[Binomial Series]] §3, [[Numerical Methods]] §3, [[Euler's Formula and De Moivre's Theorem]] §1 — uses it for derivation, and this card is the foundation those derivations rest on. *9709 students don't sit Maclaurin questions but benefit from understanding it as the engine behind the binomial series.*
 
 > [!info] Formula-sheet status — *what to memorise vs what's given*
-> The answer varies dramatically by board, and **the variation itself is exam-relevant**. The summary below describes typical practice and **must be verified against the actual booklet for the year of the student's exam** (Cambridge has revised MF19 before; IB and AP booklets are also revisable — `_meta` tracks this as cross-cutting task M1 awaiting the actual booklets).
+> The answer varies dramatically by board, and **the variation itself is exam-relevant**. The summary below describes typical practice and **must be verified against the actual booklet for the year of the student's exam** (Cambridge has revised MF19 before; IB and AP booklets are also revisable).
 >
 > **Cambridge 9709 (MF19):** Maclaurin/Taylor not tested → no entries on the sheet. The binomial series for general $n$ *is* on MF19 (see [[MF19 Reference (9709)]]). 9709 students don't need to memorise.
 >
-> **Cambridge 9231 (Further, MF19):** Standard expansions $e^x$, $\sin x$, $\cos x$, $\ln(1+x)$, $(1+x)^n$ are on MF19. The $\arctan$ Maclaurin is *not* listed — that one needs memorising.
+> **Cambridge 9231 (Further, MF19):** Standard expansions $e^x$, $\sin x$, $\cos x$, $\ln(1+x)$, $(1+x)^n$, and $\arctan$ (printed in inverse-tangent notation on the Further Pure page; the binomial series sits on the Pure page) are all on MF19; only tangent and secant expansions are omitted and derived directly by repeated differentiation.
 >
 > **IB AA HL:** The IB AA formula booklet provides $e^x$, $\sin x$, $\cos x$, $\ln(1+x)$, and the binomial. **The Maclaurin of $\arctan x$ is not given** — and HL questions test it (it's how IB introduces Gregory's series for $\pi$, which makes for clean exam problems).
 >
 > **AP Calculus BC:** The AP BC reference sheet provides $e^x$, $\sin x$, $\cos x$, and the **geometric series** $\dfrac{1}{1-x}$. It does **not** give $\ln(1+x)$, $\arctan x$, or the binomial series. AP BC students need to memorise those three — and the test loves all three.
 >
-> **The asymmetry that catches everyone:** the **$\arctan$ Maclaurin** is the expansion most heavily tested *and* least often given on the sheet (it's not on IB AA HL, AP BC, or 9709/9231's MF19 — only A-Level Further-via-Edexcel typically lists it). If you're going to memorise *one* expansion that isn't already on the formula booklet you're using, make it $\arctan x = x - \dfrac{x^3}{3} + \dfrac{x^5}{5} - \dfrac{x^7}{7} + \cdots$ (valid for $\lvert x \rvert \leq 1$).
+> **The asymmetry that catches IB and AP students:** the **$\arctan$ Maclaurin** is heavily tested yet omitted from both IB AA HL and AP BC formula booklets (Cambridge 9231's MF19 and Edexcel Further Maths do list it). If you're going to memorise *one* expansion that isn't already on your booklet, make it $\arctan x = x - \dfrac{x^3}{3} + \dfrac{x^5}{5} - \dfrac{x^7}{7} + \cdots$ (valid for $\lvert x \rvert \leq 1$).
 >
 > **The framing.** Students don't need to memorise formulas the exam will hand them — they need to *understand* them well enough to manipulate them. The boards that give the standard expansions are testing whether you can substitute, multiply, integrate, and bound errors. The boards that don't give them are also testing memory. **Always check what your board's current sheet provides** before deciding what to memorise.
 

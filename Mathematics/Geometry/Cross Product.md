@@ -1,5 +1,7 @@
 ---
 chinese: 叉积 (chā jī)
+aliases:
+  - 叉积
 prerequisites:
   - "[[3D Vectors and the Scalar Product]]"
   - "[[Vectors]]"

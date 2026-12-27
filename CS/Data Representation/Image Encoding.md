@@ -1,7 +1,8 @@
 ---
 chinese: 图像编码 (túxiàng biānmǎ)
+aliases:
+  - 图像编码
 prerequisites:
-  - "[[Layers]]"
   - "[[Number Bases]]"
   - "[[Text Encoding]]"
   - "[[Storage Units (Vocab)]]"
@@ -72,7 +73,7 @@ Hence **RGB**: one byte each for red, green, blue — $3$ bytes $= 24$ bits per 
 
 > [!info] And the "8-bit style"? — the 8 that isn't a depth at all
 > ![[image-encoding-8bit-style-cat.png|180]]
-> The retro pixel-art look is named "8-bit" after the **CPUs of the 1980s consoles** — chips whose registers and data bus were one byte wide (**CPU Architecture and the Fetch-Execute Cycle** *(not yet released)*) — not after any image measurement. The irony is lovely: the NES, the era's icon, drew its sprites at **2 bits per pixel** (four values: three colours plus transparent, per palette) from a master palette of about $54$ colours. The chunky charm is the shadow of the *whole machine's* constraints — $8\times8$ tiles, a few tiny palettes, $256\times240$ pixels — and today it is an aesthetic worn by games running on 64-bit processors, usually breaking every rule the real hardware enforced. When "8-bit" *is* a literal image term, it means $256$ greyscale levels or a $256$-colour palette — the sense above, not the style.
+> The retro pixel-art look is named "8-bit" after the **CPUs of the 1980s consoles** — chips whose registers and data bus were one byte wide ([[CPU Architecture and the Fetch-Execute Cycle]]) — not after any image measurement. The irony is lovely: the NES, the era's icon, drew its sprites at **2 bits per pixel** (four values: three colours plus transparent, per palette) from a master palette of about $54$ colours. The chunky charm is the shadow of the *whole machine's* constraints — $8\times8$ tiles, a few tiny palettes, $256\times240$ pixels — and today it is an aesthetic worn by games running on 64-bit processors, usually breaking every rule the real hardware enforced. When "8-bit" *is* a literal image term, it means $256$ greyscale levels or a $256$-colour palette — the sense above, not the style.
 
 Turn either dial down and the file shrinks — and the image degrades in its own characteristic way. Too few pixels: blockiness. Too few colours: smooth gradients collapse into visible stripes — **banding** (posterisation):
 
@@ -93,7 +94,7 @@ $$\text{file size} \;=\; \text{width} \times \text{height} \times \text{colour d
 **Worked:** $1920 \times 1080$ at $24$-bit $= 6{,}220{,}800$ B $\approx 5.93$ MiB. Double *both* dimensions and triple the depth ($8 \to 24$): $4 \times 3 = 12\times$ the size — the dials multiply, which is why raw images balloon so fast.
 
 > [!tip] "Wait — my phone's 4K photos are only about 4 MB?"
-> Good catch. The formula says a $3840 \times 2160$ photo at $24$-bit must cost $3840 \times 2160 \times 3$ B $\approx 23.7$ MiB — yet your gallery reports a fifth of that. The formula is not wrong; **the saved file is not the raw grid.** The moment the camera writes the photo, the grid's massive redundancy — a blue sky is millions of near-identical pixels — gets squeezed out (**Compression** *(not yet released)*). Exam calculations always ask for the *uncompressed* size: the before picture, the honest cost of the grid itself. The gap between your answer and your gallery is an entire topic waiting.
+> Good catch. The formula says a $3840 \times 2160$ photo at $24$-bit must cost $3840 \times 2160 \times 3$ B $\approx 23.7$ MiB — yet your gallery reports a fifth of that. The formula is not wrong; **the saved file is not the raw grid.** The moment the camera writes the photo, the grid's massive redundancy — a blue sky is millions of near-identical pixels — gets squeezed out ([[Compression]]). Exam calculations always ask for the *uncompressed* size: the before picture, the honest cost of the grid itself. The gap between your answer and your gallery is an entire topic waiting.
 
 > [!info] The file header — the treaty declaration
 > The pixel bytes alone are a number soup: $6$ million bytes could be $1920\times1080$ at $24$-bit or $2560\times810$ at $24$-bit or $1920\times2160$ at $12$-bit. So every image file opens with a **file header**: a few dozen bytes stating the format, the width and height, the colour depth, and where the pixel data starts. It is the same lesson [[Text Encoding]] taught — *bytes do not announce their own meaning* — solved the same way: declare the treaty at the top of the file. And notice what makes the declaration *work*: every image reader on Earth honours it, every time, which is the only reason a photo from a stranger's camera opens instantly on your phone. A protocol is a promise kept — [[Credit Is the Currency]].
@@ -210,8 +211,8 @@ The Fall 2025 CED does not prescribe bitmap/vector representation or image colou
 - **Prerequisite:** [[Text Encoding]] — the treaty lesson repeats: pixel bytes don't announce their meaning, so the file header declares it; and text vs image is *convention* vs *measurement*.
 - **Prerequisite:** [[Storage Units (Vocab)]] — the file-size formula and the unit ladder this topic's calculations run on.
 - **Sibling:** [[Sound Encoding]] — the same sampling story in time instead of space: sampling rate ↔ resolution, bit depth ↔ colour depth, aliasing ↔ moiré. Two cards, one idea.
-- **Sequel:** **Compression** *(not yet released)* — a bitmap is gloriously redundant (a blue sky is millions of near-identical pixels), which is exactly what run-length encoding and friends exploit; vectors are already compressed, in a sense — the recipe *is* the compact form.
-- **Physics:** [[Optics]] — everything here stands on the eye and on light: the three-cone retina is *why* RGB works, the water droplet magnifies because it is a lens, and a camera's sensor is photons counted per cell before it is numbers per pixel.
+- **Sequel:** [[Compression]] — a bitmap is gloriously redundant (a blue sky is millions of near-identical pixels), which is exactly what run-length encoding and friends exploit; vectors are already compressed, in a sense — the recipe *is* the compact form.
+- **Physics:** [[Reflection and Refraction|Optics]] — everything here stands on the eye and on light: the three-cone retina is *why* RGB works, the water droplet magnifies because it is a lens, and a camera's sensor is photons counted per cell before it is numbers per pixel.
 - **Mathematics:** [[Matrix Transformations]] — "zoom a vector graphic" means multiplying every coordinate in the drawing list by a scale matrix; rotation and reflection of the recipe are the same one idea. The reason vectors re-render perfectly is that transformations act on *coordinates*, not samples.
 - **Cross-domain:** the vault's own figures — every schematic in these notes is a vector drawing list you can open and read; the plots are rendered from [[Number Bases|numbers]] the same way a camera's samples are.
 

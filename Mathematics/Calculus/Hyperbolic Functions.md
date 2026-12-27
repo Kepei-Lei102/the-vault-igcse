@@ -1,5 +1,7 @@
 ---
 chinese: 双曲函数 (shuāngqū hánshù)
+aliases:
+  - 双曲函数
 prerequisites:
   - "[[Exponential Function]]"
   - "[[Logarithms]]"
@@ -236,7 +238,7 @@ The domain restriction is not decoration — it is the range of $\tanh$ read bac
 >
 > That division is the revision plan, and it is sharper than "memorise the list". The syllabus verb for the logarithmic forms is **derive** — so the sheet printing the answer does not excuse you from producing it, and a question saying *show that* wants the $u = e^y$ quadratic worked with the branch justified. The booklet hands you the destination precisely because **the marks are in the journey** — the same bargain [[Proof by Induction]] meets, where the standard summation formulae are printed and the proof is still what earns.
 >
-> **OxAQA 9660** additionally prints the $e^x$ definitions themselves. **Edexcel IAL** places hyperbolics in **FP3**, with the inverse-hyperbolic integrals on its booklet. Full audits: [[MF19 Reference (9709)]] and [[OxAQA 9660 Reference]].
+> **OxAQA 9660** additionally prints the $e^x$ definitions themselves. **Edexcel IAL** places hyperbolics in **FP3**, with the inverse-hyperbolic integrals on its booklet. Full audits: [[MF19 Reference (9231)]] and [[OxAQA 9660 Reference]].
 
 ## Worked examples
 
@@ -335,7 +337,7 @@ Hyperbolic functions sit in **FP3** on Edexcel IAL, with the inverse-hyperbolic 
 
 ### Where this is *not* examined
 
-**Not on Cambridge 9709** at any level — hyperbolic functions appear nowhere in the single-maths A-Level, which is why MF19 has no room for them. **Not on IB Analysis and Approaches**, HL included. **Not on AP Calculus AB or BC** — a notable absence, since BC covers integration techniques that would use them. In short: this is *Further* Mathematics content and nothing else, so a student meeting $\cosh$ in a physics or engineering context is meeting it ahead of their maths syllabus.
+**Not on Cambridge 9709** at any level — hyperbolic functions appear nowhere in the single-maths A-Level, which is why the Pure Mathematics pages of MF19 omit them (they appear only in the Further Pure Mathematics section). **Not on IB Analysis and Approaches**, HL included. **Not on AP Calculus AB or BC** — a notable absence, since BC covers integration techniques that would use them. In short: this is *Further* Mathematics content and nothing else, so a student meeting $\cosh$ in a physics or engineering context is meeting it ahead of their maths syllabus.
 
 > [!info] Beyond syllabus — the hanging chain, and Galileo's mistake
 > Hold a chain by its two ends and let it hang. The curve is a **catenary** (from Latin *catena*, chain), and its equation is $y = a\cosh(x/a)$. Galileo asserted it was a parabola, which is wrong but not foolish — over a short span with a shallow sag the two curves are very close, and $\cosh t = 1 + \tfrac{t^2}{2} + \tfrac{t^4}{24} + \cdots$ shows exactly why: **the catenary's series begins with a parabola**, and only the fourth-order term gives it away. The true curve was found in 1691, when Jacob Bernoulli posed the problem publicly and Johann Bernoulli, Huygens and Leibniz all solved it — a scene from the family in [[Stories/The Bernoulli Family]].

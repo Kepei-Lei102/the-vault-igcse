@@ -1,5 +1,7 @@
 ---
 chinese: 定积分的性质 (dìngjīfēn de xìngzhì)
+aliases:
+  - 定积分的性质
 prerequisites:
   - "[[Integration]]"
   - "[[Mean Value Theorem]]"

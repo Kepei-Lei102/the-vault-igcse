@@ -1,5 +1,7 @@
 ---
 chinese: 统计图表 (tǒngjì túbiǎo)
+aliases:
+  - 统计图表
 prerequisites:
   - "[[Classifying Data]]"
   - "[[Averages and Spread]]"
@@ -28,7 +30,6 @@ tags:
   - misconception/bar-chart-vs-histogram
   - misconception/pie-chart-angle
   - type/deep
-
 ---
 
 # Statistical Charts 统计图表
@@ -45,7 +46,13 @@ This card covers charts for **categorical and discrete data**: bar charts, pie c
 
 A table of numbers tells you everything but shows you nothing. A chart shows you patterns, comparisons, and outliers at a glance — things you'd miss staring at rows of figures. The skill is choosing the right chart for the data and the question you're asking.
 
-### 中文 Anchor
+### 中文锚点
+
+同样是一堆数字，想讲清楚「班费都花在哪些项目上、各占几成」，画成**饼图**一眼就能看出每块占整张饼的份额；想对比「五个社团各自招了多少人」，并排立起等宽的柱子画成**条形图**，比高低最干脆；要是既想看出全班上周学习时长的分布、又不想丢掉每个原始数值的个位数字，**茎叶图**把十位数当树干、个位数当叶子排开，远看像条形图，近看每个原始数字都还在。选图表，说到底就是看读者第一眼想问什么，再挑一种让眼睛最省力的图形来回答。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|
@@ -91,7 +98,7 @@ A table of numbers tells you everything but shows you nothing. A chart shows you
 | **Parts of a whole** (budget breakdown) | Pie chart | Shows proportions — must add to 100% |
 
 > [!tip] Interactive exploration
-> All the charts in this card are shown as static SVG diagrams. If you want to experiment — change the data and see the chart update live — try building them in Python with `matplotlib` in a Jupyter notebook. See [[Jupyter Notebooks]] for how to get started.
+> All the charts in this card are shown as static SVG diagrams. If you want to experiment — change the data and see the chart update live — try building them in Python with `matplotlib` in a Jupyter notebook.
 
 ### Bar Charts 条形图
 

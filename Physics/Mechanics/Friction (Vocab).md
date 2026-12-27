@@ -1,5 +1,7 @@
 ---
 chinese: 摩擦力 (mócā lì)
+aliases:
+  - 摩擦力
 prerequisites:
   - "[[Normal Force (Vocab)]]"
   - "[[Newton's Laws of Motion]]"

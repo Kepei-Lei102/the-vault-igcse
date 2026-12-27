@@ -3,6 +3,7 @@ chinese: 海蒂·拉玛与会跳频的钢琴 (Hǎidì Lāmǎ yǔ huì tiàopín 
 aliases:
   - Hedy Lamarr
   - George Antheil
+  - 海蒂·拉玛与会跳频的钢琴
 prerequisites: []
 leads_to: []
 teach_together:
@@ -91,7 +92,7 @@ The patent proposed synchronised perforated records, borrowing a familiar player
 
 The roll is a schedule. It is not a source of musical sound travelling through the sea.
 
-![[lamarr-piano-comic.png|950]]
+![[lamarr-piano-comic.webp|950]]
 
 *An imagined 1940s-style editorial joke. The dialogue and George's piano-sized misunderstanding are invented, not quotations or a documented meeting. The real proposal borrows a paper-roll control mechanism.*
 
@@ -119,7 +120,7 @@ print(received(schedule, late, jammed))     # 0 of 8
 
 This is a counting model, not a radio simulator. It assumes a blocked channel always fails and a matched clear channel always succeeds. Change the blocked channel to `{1, 2}`: the aligned hopping link now succeeds in four slots. Remove interference entirely: aligned radios succeed in all eight, while this particular one-slot-late schedule still fails throughout.
 
-The lesson is not that hopping guarantees safety. A jammer covering every available channel defeats this model; a predictable sequence can be followed; timing errors can defeat your own receiver. Nor does changing carrier frequency automatically encrypt the message or authenticate the sender. **Resistance to one kind of interference is one property, not every property called “security.”** **Encryption** *(not yet released)* and **Data Security** *(not yet released)* concern additional problems.
+The lesson is not that hopping guarantees safety. A jammer covering every available channel defeats this model; a predictable sequence can be followed; timing errors can defeat your own receiver. Nor does changing carrier frequency automatically encrypt the message or authenticate the sender. **Resistance to one kind of interference is one property, not every property called “security.”** [[Encryption]] and [[Data Security]] concern additional problems.
 
 ## Act IV — A patent is not a deployment
 
@@ -159,11 +160,11 @@ Something learned from trying to make pianos cooperate did.
 
 ## Connections
 
-- ****Networks** *(not yet released)*** — shared media, interference and the agreements that let devices communicate.
+- **[[Networks]]** — shared media, interference and the agreements that let devices communicate.
 - **[[Electromagnetic Spectrum]]** — carrier frequency belongs to the physical signal; changing it is not making the wave travel faster.
 - **[[Decouple and Recouple]]** — a mechanism useful in one setting becomes a component in another.
 - **[[Grace Hopper and the Nanosecond]]** — the gap between a memorable legend and an achievement worth describing accurately.
-- ****Encryption** *(not yet released)* / **Data Security** *(not yet released)*** — confidentiality, authentication and availability are different requirements.
+- **[[Encryption]] / [[Data Security]]** — confidentiality, authentication and availability are different requirements.
 
 ## Receipts
 

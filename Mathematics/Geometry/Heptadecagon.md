@@ -1,5 +1,7 @@
 ---
 chinese: 正十七边形 (zhèng shíqī biānxíng)
+aliases:
+  - 正十七边形
 prerequisites:
   - "[[Geometrical Constructions (Vocab)]]"
   - "[[Prime Factorisation (Vocab)]]"
@@ -7,8 +9,6 @@ prerequisites:
   - "[[Complex Numbers]]"
   - "[[Euler's Formula and De Moivre's Theorem]]"
 leads_to:
-  - "[[Polygons]]"
-  - "[[Stories/Gauss the Prodigy]]"
   - "[[Gauss the Prodigy]]"
 tags:
   - subject/mathematics
@@ -133,7 +133,7 @@ The Gauss–Wantzel theorem says **every** Fermat prime gives a constructible $n
 If a sixth Fermat prime exists, no human has found it (and computer searches have ruled out existence up to extremely large bounds). So the list of "honest" Fermat-prime $n$-gons might be complete at five.
 
 > [!info] Beyond syllabus — 65537 in computer science (the second life of $F_4$)
-> The same prime $F_4 = 65537$ that makes the 65537-gon constructible is, by no coincidence at all, **the standard public exponent in RSA encryption** — the value of `e` you'll find in nearly every TLS certificate, SSH keypair, and PGP key on the internet today. Why this number? RSA needs an `e` that is (a) prime and (b) has a *sparse binary representation*, because the public encryption operation $m \mapsto m^{e} \pmod{n}$ is fast only if $e$ has few 1-bits. Fermat primes nail both: $F_4 = 2^{16} + 1 = $ `0b10000000000000001` — only two bits are set, so the modular exponentiation reduces to 16 squarings and a single multiplication. The very same "$2^{2^k} + 1$" structure that powered Gauss's 1796 constructibility theorem also powers 1977's RSA. One number-theoretic property, two applications a century and a half apart. RSA itself is worked by hand in **Encryption** *(not yet released)*.
+> The same prime $F_4 = 65537$ that makes the 65537-gon constructible is, by no coincidence at all, **the standard public exponent in RSA encryption** — the value of `e` you'll find in nearly every TLS certificate, SSH keypair, and PGP key on the internet today. Why this number? RSA needs an `e` that is (a) prime and (b) has a *sparse binary representation*, because the public encryption operation $m \mapsto m^{e} \pmod{n}$ is fast only if $e$ has few 1-bits. Fermat primes nail both: $F_4 = 2^{16} + 1 = $ `0b10000000000000001` — only two bits are set, so the modular exponentiation reduces to 16 squarings and a single multiplication. The very same "$2^{2^k} + 1$" structure that powered Gauss's 1796 constructibility theorem also powers 1977's RSA. One number-theoretic property, two applications a century and a half apart. RSA itself is worked by hand in [[Encryption]].
 >
 > A further bonus for computer scientists: $65537 = 2^{16} + 1$ is the smallest positive integer that *doesn't* fit in an unsigned 16-bit field — it sits exactly one above $65535$, the maximum 2-byte word. So whenever you see the magic number $65537$ in a hex dump or a port range, you're probably looking at a Fermat prime in disguise.
 
@@ -170,12 +170,12 @@ For day-to-day teaching, the heptadecagon is the delight card: the one you bring
 - **Prerequisite:** [[Geometrical Constructions (Vocab)]] — the basic compass operations (perpendicular bisector, angle bisector, perpendicular at a point) on which Richmond's construction is built
 - **Prerequisite:** [[Prime Factorisation (Vocab)]] — Fermat primes are a specific shape of prime; understanding prime factorisation is the door
 - **Prerequisite:** [[Surds]] — the algebra of nested square roots; Gauss's formula for $\cos(2\pi/17)$ is a four-level nested radical
-- **Sibling:** [[Polygons]] — the regular polygon family in general; this card is the famous outlier
+- **Sibling:** [[Polygon Angles (Vocab)|Polygons]] — the regular polygon family in general; this card is the famous outlier
 - **Application:** Galois theory (university) — the Gauss–Wantzel theorem is the pin-up example of the Galois correspondence
 - **Story:** [[Stories/Galois at Twenty]] — the boy who founded that theory, dead in a duel at twenty. Gauss's 1796 trick here — splitting the 17th roots of unity into nested pairs, each solvable by one quadratic — is the same idea (a tower of solvable steps) thirty years before Galois named it
 - **History:** Gauss's diary, 30 March 1796 — the dated entry "Principia quibus innititur sectio circuli, ac divisibilitas eiusdem geometrica in septemdecim partes etc." marks the moment he settled on a mathematical career
 - **Bridge to physics:** Crystallography rules out 5-fold and 7-fold symmetry in repeating patterns (the "crystallographic restriction"). The 17-gon doesn't tile the plane — but its constructibility is what made Gauss notice the deep link between *number-theoretic* (Fermat-prime) and *geometric* (constructible) constraints.
-- **Bridge to computer science:** [[RSA]] uses $F_4 = 65537$ as its standard public exponent for the same reason Gauss could construct the 65537-gon — Fermat primes have a sparse binary representation, which makes modular exponentiation fast. See also [[Modular Exponentiation]].
+- **Bridge to computer science:** [[Encryption|RSA]] uses $F_4 = 65537$ as its standard public exponent for the same reason Gauss could construct the 65537-gon — Fermat primes have a sparse binary representation, which makes modular exponentiation fast. See also Modular Exponentiation.
 
 ---
 

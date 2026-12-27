@@ -1,5 +1,7 @@
 ---
 chinese: 几何术语 (jǐhé shùyǔ)
+aliases:
+  - 几何术语
 prerequisites: []
 leads_to:
   - "[[Triangles (Vocab)]]"

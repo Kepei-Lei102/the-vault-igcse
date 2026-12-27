@@ -1,5 +1,7 @@
 ---
 chinese: 分部积分法 (fēnbù jīfēn fǎ)
+aliases:
+  - 分部积分法
 prerequisites:
   - "[[Integration]]"
   - "[[Differentiation]]"

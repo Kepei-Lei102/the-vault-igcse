@@ -1,5 +1,7 @@
 ---
 chinese: MF19 公式表对照（进阶数学）(gōngshì biǎo duìzhào — jìnjiē shùxué)
+aliases:
+  - MF19 公式表对照（进阶数学）
 prerequisites: []
 leads_to: []
 tags:
@@ -29,6 +31,12 @@ The point is not to memorise less for its own sake. It is to spend memorisation 
 
 ### 中文锚点
 
+拎一只上下两层的共用工具箱去干活，下层专门放专用配件，所以厂家故意不在下层再放一把上层已经有的常用螺丝刀。要是只盯着下层看，就会误以为箱子里没配螺丝刀，白白往自己兜里多揣一把；其实上下任一层里已有的工具，只要摸熟位置，都能随手拿到，不必另带。先看清哪些工具上下两层哪儿都没有、必须自己装进口袋，哪些已经在上下某一层里、只需摸熟位置，准备时才不会白费力气。
+
+---
+
+### Key Vocabulary · 术语对照
+
 | English | 中文 | note |
 |---|---|---|
 | formula booklet | 公式表 | handed out with every paper — you do not bring your own |
@@ -36,6 +44,8 @@ The point is not to memorise less for its own sake. It is to spend memorisation 
 | must memorise | 需背诵 | not on the sheet |
 | critical value | 临界值 | the cut-off read from a statistical table |
 | degrees of freedom | 自由度 | the parameter that selects a row of the $t$ or $\chi^2$ table |
+
+---
 
 ## The shape of the booklet
 
@@ -156,7 +166,7 @@ Printed as a table: $\sin^{-1}x$, $\cos^{-1}x$, $\sinh x$, $\cosh x$, $\tanh x$,
 | Equation of trajectory $y = x\tan\theta - \dfrac{gx^2}{2V^2\cos^2\theta}$ | ✅ | §3.1 |
 | Elastic string/spring: $T = \dfrac{\lambda x}{l}$, $E = \dfrac{\lambda x^2}{2l}$ | ✅ | §3.4 Hooke's law |
 | Uniform circular motion: acceleration towards the centre, magnitude $\omega^2 r$ or $\dfrac{v^2}{r}$ | ✅ | §3.3 |
-| Centres of mass: triangular lamina $\tfrac23$ along the median; solid hemisphere $\tfrac38 r$; hemispherical shell $\tfrac12 r$; circular arc $\dfrac{r\sin\alpha}{\alpha}$; circular sector $\dfrac{2r\sin\alpha}{3\alpha}$; cone or pyramid $\tfrac34 h$ from vertex | ✅ | §3.2 |
+| Centres of mass: triangular lamina $\tfrac23$ along the median from vertex; solid hemisphere $\tfrac38 r$ from centre; hemispherical shell $\tfrac12 r$ from centre; circular arc of angle $2\alpha$, $\dfrac{r\sin\alpha}{\alpha}$ from centre; circular sector of angle $2\alpha$, $\dfrac{2r\sin\alpha}{3\alpha}$ from centre; solid cone or pyramid $\tfrac34 h$ from vertex | ✅ | §3.2 |
 | SUVAT | ✅ ×4 | in the **Mechanics** (9709) block — and only four of the five, as [[MF19 Reference (9709)]] records |
 | §3.5 Linear motion under a variable force | ❌ | nothing — including $a = v\dfrac{dv}{dx}$, which is the whole section |
 | §3.6 Momentum | ❌ | nothing — impulse, restitution, the coefficient $e$ |

@@ -1,5 +1,7 @@
 ---
 chinese: 子集 (zǐjí)
+aliases:
+  - 子集
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
@@ -106,7 +108,7 @@ See [[Empty Set]] for more on vacuous truth.
 
 ### Counting subsets
 
-A set with $n$ elements has exactly $2^n$ subsets (including $\emptyset$ and the set itself). See [[Indices]] for more on powers.
+A set with $n$ elements has exactly $2^n$ subsets (including $\emptyset$ and the set itself). See [[Laws of Indices|Indices]] for more on powers.
 
 | Set | Elements | Subsets | Count |
 |-----|----------|---------|-------|
@@ -170,8 +172,8 @@ $A \subseteq B$ means $A$ is inside $B$ — the "open" side of $\subseteq$ faces
 - **Parent concepts:** [[Set]], [[Element]]
 - **Sibling:** [[Empty Set]] — the empty set is a subset of everything
 - **Leads to:** [[Universal Set]], [[Set Operations]], [[Venn Diagram]]
-- **Counting:** [[Cardinality]] — $2^{n(A)}$ subsets; [[Indices]] — why $2^n$
-- **Logic bridge:** $A \subseteq B$ is equivalent to "if $x \in A$ then $x \in B$" — this is an implication (**Boolean Algebra** *(not yet released)*)
+- **Counting:** [[Cardinality]] — $2^{n(A)}$ subsets; [[Laws of Indices|Indices]] — why $2^n$
+- **Logic bridge:** $A \subseteq B$ is equivalent to "if $x \in A$ then $x \in B$" — this is an implication ([[Boolean Algebra]])
 - **CS bridge:** `A.issubset(B)` or `A <= B` in Python
 
 ---

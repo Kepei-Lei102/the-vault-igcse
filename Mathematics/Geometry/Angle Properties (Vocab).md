@@ -1,5 +1,7 @@
 ---
 chinese: 角的性质 (jiǎo de xìngzhì)
+aliases:
+  - 角的性质
 prerequisites:
   - "[[Geometrical Terms (Vocab)]]"
 leads_to:

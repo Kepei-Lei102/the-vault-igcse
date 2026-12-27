@@ -1,5 +1,7 @@
 ---
 chinese: 二次方程 (èrcì fāngchéng)
+aliases:
+  - 二次方程
 prerequisites:
   - "[[Completing the Square]]"
   - "[[Factorising (Vocab)]]"
@@ -44,7 +46,6 @@ tags:
   - curriculum/Cambridge-9709
   - curriculum/Cambridge-9231
   - type/deep
-
 ---
 
 # Quadratic Equations 二次方程
@@ -61,7 +62,7 @@ A quadratic equation has **at most two solutions** (also called *roots*). Findin
 
 ### 中文锚点
 
-把一个球抛出去，问它什么时候正好在两米高。实打实的答案有两个：上去的时候一次，下来的时候一次，这就是为什么二次方程有两个解：高度随时间画出来是一条只拐一次弯的曲线，一条水平线可以穿过它两次，碰它一下，或者根本碰不到。每一个二次方程 $ax^2 + bx + c = 0$ 问的都是这个问题。因式分解是在两个交点的横坐标恰好是一眼就能看出的整数时，把它们找出来；配方法是把方程改写成以拐点为中心的形式，于是两个答案就落在拐点两边同样远的地方；求根公式则是把配方法一劳永逸地做完，而判别式 $b^2 - 4ac$ 让你还没开始算就知道，那条水平线是穿过曲线两次、只碰一下，还是根本碰不到。三种方法，一幅画。
+把一个球抛出去，问它什么时候正好在两米高。实打实的答案有两个：上去的时候一次，下来的时候一次，这就是为什么二次方程有两个解：高度随时间画出来是一条只拐一次弯的曲线，一条水平线可以穿过它两次，碰它一下，或者根本碰不到。每一个二次方程 $ax^2 + bx + c = 0$ 问的都是这个问题。因式分解是在两个交点的横坐标恰好是一眼就能看出的整数时，把它们找出来；配方法是把方程改写成以顶点为中心的形式，于是两个答案就落在顶点两边同样远的地方；求根公式则是把配方法一劳永逸地做完，而判别式 $b^2 - 4ac$ 让你还没开始算就知道，那条水平线是穿过曲线两次、只碰一下，还是根本碰不到。三种方法，一幅画。
 
 ### 术语对照 (Terms)
 
@@ -288,16 +289,16 @@ The numbers are $9$ and $12$.
 
 ### Cambridge 0580 Extended
 
-**Syllabus ref:** E2.7 — "Solve quadratic equations by factorisation, completing the square or by use of the formula." Same three methods as 9260. Discriminant analysis is less explicitly tested than on 9260 but can appear in "show that this equation has no solutions."
+**Syllabus ref:** E2.5 — "Solve quadratic equations by factorisation, completing the square or by use of the formula." Same three methods as 9260. Discriminant analysis is less explicitly tested than on 9260 but can appear in "show that this equation has no solutions."
 
 ### Cambridge 0606
 
-**Syllabus ref:** 2.2 — "Solve quadratic equations for real roots." 0606 additionally expects: (a) forming quadratics from given roots using sum/product, (b) conditions for real/complex roots via discriminant, (c) maximum/minimum problems using completed square form.
+**Syllabus ref:** 2.4 (with 2.2–2.3) — "Solve quadratic equations for real roots." 0606 additionally expects: (a) forming quadratics from given roots using sum/product, (b) conditions for real/complex roots via discriminant, (c) maximum/minimum problems using completed square form.
 
 
 ### Cambridge 9709 (A-Level Mathematics) — **Paper 1, §1.1 Quadratics**
 
-Quadratics open the A-Level syllabus and carry five named learning objectives — this was missing from the card until 2026-08-13:
+Quadratics open the A-Level syllabus and carry five named learning objectives:
 
 - **complete the square** for $ax^2+bx+c$ and *use* the completed form — to locate the vertex or sketch the graph;
 - **find and use the discriminant**, e.g. to determine the number of real roots. The term **"repeated root"** is explicitly included;
@@ -324,7 +325,7 @@ Nothing here is beyond any of the boards covered — quadratics are universal. T
 - **Prerequisite:** [[Expanding Brackets (Vocab)]] — checking factorisations; forming equations from roots
 - **Prerequisite:** [[Surds]] — irrational roots require surd simplification and rationalisation
 - **Leads to:** [[Simultaneous Equations (Vocab)|Simultaneous Equations]] — one linear + one quadratic is a 9260 Extension question type
-- **Leads to:** [[Sketching Curves (Vocab)\|Sketching Curves]] — roots are the $x$-intercepts; discriminant tells you how many
+- **Leads to:** [[Sketching Curves (Vocab)|Sketching Curves]] — roots are the $x$-intercepts; discriminant tells you how many
 - **Leads to:** [[Graphs of Functions]] — parabola shape, vertex, axis of symmetry, transformations
 - **Leads to:** [[Trigonometric Equations]] — solving $\sin^2\theta + \sin\theta - 2 = 0$ is a "quadratic in disguise"
 - **Parallel:** [[Algebraic Proof]] — discriminant arguments prove "always positive" or "no real roots"

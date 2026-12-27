@@ -4,11 +4,13 @@ aliases:
   - Hubble's Law
   - Hubble–Lemaître Law
   - Big Bang Theory
+  - 哈勃定律与膨胀的宇宙
 prerequisites:
   - "[[Doppler Effect]]"
   - "[[Stellar Luminosity and Size]]"
 leads_to:
   - "[[The Pigeons and the Beginning of Everything]]"
+  - "[[Cosmology]]"
 teach_together:
   - "[[Henrietta Leavitt and the Cosmic Yardstick]]"
 tags:

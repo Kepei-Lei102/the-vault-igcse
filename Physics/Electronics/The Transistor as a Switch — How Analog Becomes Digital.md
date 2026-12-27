@@ -5,6 +5,7 @@ aliases:
   - MOSFET
   - Digital Abstraction
   - Noise Margin
+  - 晶体管开关与数字信号
 prerequisites:
   - "[[Electric Field]]"
   - "[[Capacitors]]"
@@ -122,7 +123,7 @@ For a two-input NAND:
 - The **NMOS pull-down devices are in series**. Both $A$ and $B$ must be HIGH to connect the output to ground.
 - The **PMOS pull-up devices are in parallel**. Either LOW input provides a path to the positive supply.
 
-Thus only $A=B=1$ produces 0. For NOR, exchange series and parallel: either HIGH input can pull down, while both inputs must be LOW to pull up. This is De Morgan’s laws in **Boolean Algebra** *(not yet released)* made into conducting paths.
+Thus only $A=B=1$ produces 0. For NOR, exchange series and parallel: either HIGH input can pull down, while both inputs must be LOW to pull up. This is De Morgan’s laws in [[Boolean Algebra]] made into conducting paths.
 
 NAND and NOR are economical *static complementary CMOS* structures; adding an inverter gives AND or OR. Their universality is a mathematical construction result, not a claim that every processor is physically built only from NANDs. Real standard-cell libraries also contain inverters, XORs, multiplexers, flip-flops and compound gates. [SkyWater's open cell catalogue](https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hd/tree/main/cells) makes the variety visible.
 
@@ -285,7 +286,7 @@ Real short-channel devices need additional physics, including velocity saturatio
 
 ### Why a clock does not abolish the transition region
 
-Recall that a gate needs time to settle. A chain's total delay limits how soon a register may safely sample its result. Inputs arriving too close to a storage element's sampling edge can lead to **metastability**; noise margins alone do not solve that timing problem. **Flip-Flops** *(not yet released)* connects the voltage-level story to setup and hold timing.
+Recall that a gate needs time to settle. A chain's total delay limits how soon a register may safely sample its result. Inputs arriving too close to a storage element's sampling edge can lead to **metastability**; noise margins alone do not solve that timing problem. [[Flip-Flops]] connects the voltage-level story to setup and hold timing.
 
 ## Exam Notes
 
@@ -295,7 +296,7 @@ For CS, distinguish the **Boolean interface** from its physical implementation:
 
 | Course | What is specified | What this adds |
 |---|---|---|
-| Cambridge 0478 (2026–28) | §10: six gates, circuits, expressions and truth tables; §3.3.3: flash storage, including transistor control/floating gates | Why voltage-controlled channels and reliable logic levels work; detailed flash operation belongs with **Secondary Storage** *(not yet released)* and [[Quantum Tunnelling]] |
+| Cambridge 0478 (2026–28) | §10: six gates, circuits, expressions and truth tables; §3.3.3: flash storage, including transistor control/floating gates | Why voltage-controlled channels and reliable logic levels work; detailed flash operation belongs with [[Secondary Storage]] and [[Quantum Tunnelling]] |
 | Cambridge 9618 (2027–29) | §3.2 gates/circuits; §15.2 Boolean algebra, Karnaugh maps, adders and flip-flops | Device physics, CMOS networks, voltage contracts and switching energy |
 | IB CS (first assessment 2027) | A1.2.3–A1.2.5: gates, truth tables, simplification and diagrams, including XNOR | The analog implementation underneath those logical operations |
 | AP CSA | Java programming; transistor circuits are not a specified topic | Enrichment only |
@@ -306,8 +307,8 @@ For a logic-circuit question, use the stated Boolean behaviour. For the engineer
 
 - **[[Electric Field]]** — voltage changes charge distribution without charge crossing the gate insulator.
 - **[[Capacitors]]** — storing charge makes switching take time and energy; supplies the $Q=CV$ and $\tfrac12CV^2$ foundations.
-- **[[Logic Gates]] and **Boolean Algebra** *(not yet released)*** — the Boolean functions whose physical contracts CMOS implements.
-- ****Flip-Flops** *(not yet released)*** — combining gates with feedback makes storage; timing brings additional obligations.
+- **[[Logic Gates]] and [[Boolean Algebra]]** — the Boolean functions whose physical contracts CMOS implements.
+- **[[Flip-Flops]]** — combining gates with feedback makes storage; timing brings additional obligations.
 - **[[Quantum Tunnelling]]** — leakage in scaled devices and deliberate charge transfer in flash memory.
 - **[[The Boolean-to-Silicon Bridge]]** — the historical route from logical operations to switching circuits.
 - ****The GPU — From Triangles to Tensors** *(not yet released)*** — doing more operations at once still faces charge movement, bandwidth and power constraints.

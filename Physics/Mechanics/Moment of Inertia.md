@@ -1,11 +1,12 @@
 ---
 chinese: 转动惯量 (zhuàndòng guànliàng)
+aliases:
+  - 转动惯量
 prerequisites:
   - "[[Torque]]"
   - "[[Centre of Mass]]"
   - "[[Newton's Laws of Motion]]"
   - "[[Integration]]"
-  - "[[Areas and Volumes by Integration]]"
   - "[[Work, Energy and Power]]"
 leads_to:
   - "[[Angular Momentum]]"
@@ -59,16 +60,9 @@ But $I$ has a twist that mass doesn't. Mass is an intrinsic property of a body �
 
 ### 中文锚点
 
-**转动惯量**（zhuàndòng guànliàng）：转动里"质量"的对应物——抵抗**角加速度**的本领，遵从转动版牛顿第二定律 $\tau = I\alpha$。
+拿一根长扫帚，先握住杆子正中间，手腕左右来回拧，轻松得很；再改成只手握住最末端，去挥动整把扫帚，明明还是那根扫帚、质量连一克都没加，抡起来却沉了好几倍！说到转动，衡量一个物体「有多难被转起来、又有多难被刹住」的，不是质量 $m$，而是**转动惯量** $I = \sum m_i r_i^2$——每一小块质量的「拖累」，都要按它到转轴距离的**平方**来加权。距离变成两倍，难转的程度就变成四倍，所以在同样重量、同样半径的前提下，圆环永远比实心圆盘更难转起来，也更难停下。
 
-$$I = \sum m_i r_i^2 \quad\text{(离散)},\qquad I = \int r^2\,dm \quad\text{(连续)}$$
-
-$r$ 是**到转轴的垂直距离**。两个关键点：
-
-1. **它不是物体的固有属性**——和质量不同，转动惯量取决于**转轴位置**和**质量分布**。同一根棒，绕不同轴，$I$ 不同。
-2. **$r^2$ 是全部的秘密**：离轴越远，贡献越大，而且是**平方**地大。所以质量集中在边缘（铁环）比集中在中心（实心球）更"难转"。
-
-平动 $m$ ↔ 转动 $I$；$F=ma$ ↔ $\tau=I\alpha$；$\tfrac12 mv^2$ ↔ $\tfrac12 I\omega^2$。
+---
 
 ## The mass ↔ inertia analogy — and the one big difference
 
@@ -119,7 +113,7 @@ $$\sum_i m_i r_i^2 \;\longrightarrow\; I = \int r^2 \, dm.$$
 Once $dm$ is written in terms of a coordinate, the integral is an ordinary one.
 
 > [!info] Calculus prerequisite — building area and volume by integration
-> The disc and sphere results below lean on a skill from calculus: assembling a shape's **area or volume by integrating thin rings, shells, or discs**. The disc's mass uses the *ring* picture — a circle's area is $\int_0^R 2\pi r\,dr = \pi R^2$, the sum of thin rings of circumference $2\pi r$ — and the sphere stacks discs the same way its volume is built by integration. If "the area of a circle is $\int 2\pi r\,dr$" isn't yet second nature, read [[Integration]] (which sets up area-under-a-curve and the disc method for volumes of revolution) and [[Areas and Volumes by Integration]] (the ring-and-shell method, with the circle-area and sphere-volume derivations worked in full) first.
+> The disc and sphere results below lean on a skill from calculus: assembling a shape's **area or volume by integrating thin rings, shells, or discs**. The disc's mass uses the *ring* picture — a circle's area is $\int_0^R 2\pi r\,dr = \pi R^2$, the sum of thin rings of circumference $2\pi r$ — and the sphere stacks discs the same way its volume is built by integration. If "the area of a circle is $\int 2\pi r\,dr$" isn't yet second nature, read [[Integration]] (which sets up area-under-a-curve and the disc method for volumes of revolution) and [[Centres of Mass by Integration]] first.
 
 **Worked derivation — thin rod about its centre.** Uniform rod, mass $M$, length $L$, so $\lambda = M/L$. Axis through the centre, perpendicular to the rod. A slice at position $x$ has width $dx$, mass $dm = \lambda\,dx$, and sits a distance $r = \lvert x\rvert$ from the axis. Substitute $r^2 = x^2$ and $dm = \lambda\,dx$:
 

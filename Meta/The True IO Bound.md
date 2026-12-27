@@ -1,5 +1,9 @@
 ---
 chinese: 真正的 I/O 瓶颈 (zhēnzhèng de I/O píngjǐng) — 慢的从来不是计算，是搬运
+aliases:
+  - 真正的 I
+  - O 瓶颈 (zhēnzhèng de I
+  - O píngjǐng) — 慢的从来不是计算，是搬运
 prerequisites:
   - "[[RAM and the Memory Hierarchy]]"
   - "[[Parallel and External Sorting]]"
@@ -7,7 +11,6 @@ prerequisites:
   - "[[Forward Reading and Problem Discovery]]"
 leads_to:
   - "[[The Love of Wisdom]]"
-  - "[[The Feynman Technique]]"
   - "[[Compression Is Intelligence]]"
   - "[[Humans Are Story Animals]]"
 tags:
@@ -38,7 +41,11 @@ The card ends with the only known way to widen that last pipe, and with a plain 
 
 ### 中文锚点
 
-电脑城的老板有一句万能话：**"加个固态。"** 一台卡得要死的旧笔记本，CPU 一点没换，换上固态硬盘之后开机从三分钟变成十秒，"跟新的一样"。这件事背后的道理，就是整张卡的主题：**慢的从来不是计算，是搬运。** CPU 做一次加法不到一纳秒，从机械硬盘取一块数据要十几毫秒，差了一千万倍；把内存的一次访问算作一秒，硬盘就是一天半。整个存储层级（**RAM and the Memory Hierarchy** *(not yet released)*）、外部排序（**Parallel and External Sorting** *(not yet released)*），乃至今天训练和运行大模型，瓶颈都在"数据搬得够不够快"，而不是"算得够不够快"——这是第一级。第二级是你自己：人的直觉快得惊人，但**工作记忆只有四格左右**，二十秒不复述就没了；说话这条信道，每秒只有 39 比特。所以草稿纸不是作弊，笔记不是偷懒，这个知识库也不是拐杖——**外部记忆本身就是设计**。第三级才是真正的瓶颈：**自我**。进化给每个人装了一台过滤器，它按"这跟我心里的自己合不合"来决定放不放行，于是被丢掉的恰恰是价值最高的那些包：别人指出你错了的那一句、你最不想听的那一句。这张卡从机器讲到人，再讲到过滤器，最后讲怎么把它松开——**星空即心空**：向外探索和向内探索，是同一条路。
+抱一台卡得要命的旧笔记本去电脑城，维修师傅往往头也不抬就一句：「加块固态。」CPU 一点没换，换上固态硬盘后开机从三分钟缩到十秒，整台机器脱胎换骨——因为拖慢系统的从来不是算得慢，而是**数据搬得慢**（处理器做一次加法不到一纳秒，去老硬盘取一趟数据却要等上比这长上千万倍的时间）。往自己身上看，人也卡在两道一模一样的 **I/O 瓶颈**上：第一道是大脑的工作记忆一次只端得住大约四个组块，所以打草稿、记笔记绝不是偷懒的拐杖，而是给大脑装上高带宽外存；第二道更隐蔽，是「自我」悄悄在耳朵边装上的输入过滤器——专门拒收「别人指出你错了」那种最刺耳、却恰恰含金量最高的数据包。把过滤条件放宽，带宽才真正放开。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | 一句话 |
 |---|---|---|
@@ -61,11 +68,11 @@ Take every delay a computer suffers and rescale it so that one access to main me
 
 ![[true-io-bound-ladder.svg|860]]
 
-On that scale the arithmetic is a *few milliseconds* — a register read, an addition, a cache hit. Then the rungs open up: ten minutes for a solid-state disk, a day and a half for a spinning one, seventeen days for a packet to cross the Pacific and come back — and then the human rungs, on the *same* ladder, in **months and centuries**. The processor is the fastest thing in the building by a factor of a million or more, and it spends almost all of its life waiting for something slower. **RAM and the Memory Hierarchy** *(not yet released)* is the engineering answer to the top half of the ladder (small fast caches in front of big slow memory); **Secondary Storage** *(not yet released)* to the middle; **Input and Output Devices** *(not yet released)* and **Interrupt Handling** *(not yet released)* to the bottom — the CPU refusing to sit and poll a keyboard that answers once every few centuries of its time.
+On that scale the arithmetic is a *few milliseconds* — a register read, an addition, a cache hit. Then the rungs open up: ten minutes for a solid-state disk, a day and a half for a spinning one, seventeen days for a packet to cross the Pacific and come back — and then the human rungs, on the *same* ladder, in **months and centuries**. The processor is the fastest thing in the building by a factor of a million or more, and it spends almost all of its life waiting for something slower. [[RAM and the Memory Hierarchy]] is the engineering answer to the top half of the ladder (small fast caches in front of big slow memory); [[Secondary Storage]] to the middle; [[Input and Output Devices]] and [[Interrupt Handling]] to the bottom — the CPU refusing to sit and poll a keyboard that answers once every few centuries of its time.
 
 ### Backus's bottleneck, and the sixty years since
 
-The pattern has a name and a birthday. In his 1977 Turing Award lecture, **John Backus** — the man behind FORTRAN — called the single channel between processor and memory the **von Neumann bottleneck**, and complained that the whole discipline of programming had grown up as a way of pushing words one at a time through it (**Von Neumann machine** *(not yet released)*). Every decade since has confirmed him from a new direction:
+The pattern has a name and a birthday. In his 1977 Turing Award lecture, **John Backus** — the man behind FORTRAN — called the single channel between processor and memory the **von Neumann bottleneck**, and complained that the whole discipline of programming had grown up as a way of pushing words one at a time through it ([[Von Neumann machine]]). Every decade since has confirmed him from a new direction:
 
 - **Amdahl's law** (1967): a program is bounded by its serial part, however many processors you add — and the serial part is usually *moving the data to where the processors are*. **Parallel and External Sorting** *(not yet released)* measured this: eight cores did not give eight times the speed, because every chunk had to be copied into a fresh process and the results copied back.
 - **External sort**: a terabyte on a machine with sixteen gigabytes of memory is sorted by counting *passes over the disk*, not comparisons. An algorithm that compares *more* but reads the file *once fewer* wins. It is, in that card's phrase, an I/O-cost problem wearing a sorting costume.
@@ -104,9 +111,9 @@ Human thinking is not slow. A chess master glances at a board and *sees* the goo
 
 The compute is fast. The cache is the problem. **George Miller** (1956) put the capacity of immediate memory at seven items, plus or minus two; modern work — Nelson Cowan's 2001 review is the standard reference — finds the honest number closer to **four chunks**, and finds it *decays in about twenty seconds* unless you keep rehearsing it. Four slots, twenty seconds. That is the L1 cache of the human mind, and it is the reason a phone number is spoken in groups, a proof is remembered as three moves rather than thirty lines, and a student who reads a question once and looks away has already lost the second condition.
 
-The one lever is **chunking**. Chase and Simon (1973) showed chess masters a real position for five seconds and they reconstructed most of the board; novices managed a handful of pieces. Then they showed *random* positions — same pieces, no chess sense — and the masters fell to the novices' level. The cache had not grown; the *unit* had. A master's slot holds "castled king's side with a fianchettoed bishop", a novice's holds "a knight on f3". Expertise is chunking: it is the compression of **Information Theory** *(not yet released)* applied to your own cache, so that four slots hold a whole position.
+The one lever is **chunking**. Chase and Simon (1973) showed chess masters a real position for five seconds and they reconstructed most of the board; novices managed a handful of pieces. Then they showed *random* positions — same pieces, no chess sense — and the masters fell to the novices' level. The cache had not grown; the *unit* had. A master's slot holds "castled king's side with a fianchettoed bishop", a novice's holds "a knight on f3". Expertise is chunking: it is the compression of [[Information Theory]] applied to your own cache, so that four slots hold a whole position.
 
-![[true-io-bound-chess.png|760]]
+![[true-io-bound-chess.webp|760]]
 
 *Carnegie Mellon, 1973. Five seconds of a real game and the master rebuilds the board from memory; five seconds of the same pieces scattered at random and he places four, like anyone. The cache never grew. The unit did.*
 
@@ -137,7 +144,7 @@ Evolution built minds for survival in groups, and in a group the self you *prese
 
 ### What it drops
 
-The trouble is the *selectivity*. A random filter would cost you a fraction of everything. This one preferentially drops one class of packet — **the ones that contradict the self-narrative** — and those are the packets with the highest information content in the stream. **Information Theory** *(not yet released)* says it exactly: the surprise of a message is $-\log_2 p$, so the packet you *expected* carries nearly nothing, and the packet you did not is the only one worth the bandwidth. The filter throws away the traffic in order of value, highest first.
+The trouble is the *selectivity*. A random filter would cost you a fraction of everything. This one preferentially drops one class of packet — **the ones that contradict the self-narrative** — and those are the packets with the highest information content in the stream. [[Information Theory]] says it exactly: the surprise of a message is $-\log_2 p$, so the packet you *expected* carries nearly nothing, and the packet you did not is the only one worth the bandwidth. The filter throws away the traffic in order of value, highest first.
 
 Three demonstrations, none of them about anyone you know:
 
@@ -145,7 +152,7 @@ Three demonstrations, none of them about anyone you know:
 - **Semmelweis** (1847). In Vienna's maternity hospital the ward staffed by doctors killed mothers at several times the rate of the ward staffed by midwives. Ignaz Semmelweis noticed the doctors came to deliveries straight from the dissecting room, made them wash in chlorinated lime, and the death rate fell from around one in six to around one in fifty within months. The medical establishment rejected it for twenty years — not because the data was weak but because the packet said *you, the gentlemen, have been killing your patients with your own hands.* Nothing in the stream that decade was more valuable, and nothing was more thoroughly dropped. He died in an asylum in 1865, two years before Lister's antiseptic surgery began to vindicate him.
 - **The returned paper.** A student reads a mark scheme and finds the line they lost: "*I knew that — silly mistake.*" Watch what the sentence does. It admits the packet's *existence* and drops its *content*: the mistake was not silly, it was a misconception with a shape, and "I knew that" is the filter stamping it as already-known so that it need not be stored. This vault's misconception callouts exist to defeat exactly this move — each one is a dropped packet pinned to the page where the filter cannot lose it.
 
-![[true-io-bound-semmelweis.png|760]]
+![[true-io-bound-semmelweis.webp|760]]
 
 *Vienna, 1847. The basin of chlorinated lime, the falling death rate on the wall, and the gentlemen of the faculty declining to look — because the packet said the killing was done by their own hands. Twenty years of the most valuable message in medicine, dropped by the filter it insulted.*
 
@@ -166,7 +173,7 @@ Trace the packets. The talk's thesis was *humility about prediction*; the summar
 
 ### Positive feedback: the echo chamber
 
-Recall from **Sensors and Control Systems** *(not yet released)* the microphone held to its own loudspeaker: positive feedback, where the output amplifies the input that caused it. A recommendation feed that shows you more of whatever you already react to is that circuit built at planetary scale, and what it amplifies is *exactly the filter's own selection*. The ego drops the contradicting packet; the feed notices you did not dwell on it and stops sending; the ego now receives a stream with the contradictions already removed and concludes, reasonably, that it was right all along. Two filters in series, each confirming the other. The engineering name for this is a loop with no negative feedback, and every engineer knows what such a loop does: it saturates.
+Recall from [[Sensors and Control Systems]] the microphone held to its own loudspeaker: positive feedback, where the output amplifies the input that caused it. A recommendation feed that shows you more of whatever you already react to is that circuit built at planetary scale, and what it amplifies is *exactly the filter's own selection*. The ego drops the contradicting packet; the feed notices you did not dwell on it and stops sending; the ego now receives a stream with the contradictions already removed and concludes, reasonably, that it was right all along. Two filters in series, each confirming the other. The engineering name for this is a loop with no negative feedback, and every engineer knows what such a loop does: it saturates.
 
 ---
 
@@ -176,7 +183,7 @@ Recall from **Sensors and Control Systems** *(not yet released)* the microphone 
 
 In the 1970s Michael Gazzaniga studied patients whose two brain hemispheres had been surgically separated. He could show a picture to the right hemisphere alone (which cannot speak) and ask the left hemisphere (which can) to explain the patient's response. In the famous trial the left eye saw a snow scene and the right eye a chicken claw; the patient's left hand chose a shovel and the right hand a chicken. Asked why the shovel, the speaking hemisphere — which had never seen the snow — answered instantly and with total confidence: *to clean out the chicken shed.* No hesitation, no "I don't know." A reason was manufactured on the spot to fit the action, and believed. Gazzaniga called this module **the interpreter**, and argued it runs in everyone: we act, and a narrator explains, and the narrator does not have access to the real causes and does not know that it doesn't.
 
-![[true-io-bound-chicken-shed.png|760]]
+![[true-io-bound-chicken-shed.webp|760]]
 
 *The speaking half of the brain never saw the snow. Asked why the hand it does not control chose a shovel, it answers at once, fluently, and believes itself. Everyone has this narrator; the surgery only let us catch it working.*
 
@@ -200,7 +207,7 @@ Richard Feynman, in the 1974 address that named cargo-cult science, gave the rul
 
 The oldest popular telling of this card's last thesis is a swamp. In *The Empire Strikes Back* the apprentice stands at the mouth of a cave on Dagobah and asks his teacher what is inside, and the answer is the whole of Part III in six words: only what you take with you. He goes in armed. A masked figure comes at him out of the dark; he strikes first, and the mask splits open on his own face.
 
-![[true-io-bound-cave.png|760]]
+![[true-io-bound-cave.webp|760]]
 
 *He brought the enemy in with him. The cave held nothing; it returned the input. What came at him was his own filter, and the mask it wore was the only thing in the swamp that was not his.*
 
@@ -213,12 +220,12 @@ That is what the Chinese phrase in the heading means. **星空即心空** — th
 The same design can be applied to one person, and the practices that do it are old, ordinary, and all of them work by *moving the check outside*:
 
 1. **Write it down honestly, then read it as a stranger.** A written sentence is a packet stored where the read-time editor cannot silently revise it. The discipline is to write what happened before writing what it meant — [[The Feynman Technique]]'s *interpret* pass is this in another key: what you cannot rebuild on paper from scratch, you did not have, however strongly you feel you did. The felt certainty is the interpreter's output, not the archive's.
-2. **When feedback is offered, take it without hesitation.** **Sensors and Control Systems** *(not yet released)* ends on the observation that RLHF — human judgment closing the loop on a model — is the most expensive feedback signal ever purchased. The scarcest input your own control loop can receive is someone else's honest reading of you, and the filter's first reflex is to explain why it does not apply. The practice is mechanical: *store first, argue later.* Write the packet down before your interpreter starts.
+2. **When feedback is offered, take it without hesitation.** [[Sensors and Control Systems]] ends on the observation that RLHF — human judgment closing the loop on a model — is the most expensive feedback signal ever purchased. The scarcest input your own control loop can receive is someone else's honest reading of you, and the filter's first reflex is to explain why it does not apply. The practice is mechanical: *store first, argue later.* Write the packet down before your interpreter starts.
 3. **Sit and watch the filter run.** Every contemplative tradition that survived converges on one exercise: be still, and observe thoughts arriving without acting on them. Stripped of doctrine, it is a debugger attached to the interpreter — you watch the narrator generate its explanations in real time, and the watching is itself the loosening, because a filter you can *see* is no longer transparent. It is the apprentice's cave without the swamp: sit long enough and the masked thing walks up on its own, and this time you do not strike.
 
 ### Faraday's request, and what this vault is
 
-In 1857 Michael Faraday, over seventy and never taught mathematics, wrote to the young Maxwell, who had just turned his hand-drawn lines of force into equations. He asked whether the mathematics could not be translated back *into common language* for people like him ([[The Bookbinder's Apprentice]]). It is one of the most important requests in the history of teaching, and it is an I/O request: the knowledge existed, the channel to a whole class of minds did not.
+In 1857 Michael Faraday, sixty-six and never taught mathematics, wrote to the young Maxwell, who had just turned his hand-drawn lines of force into equations. He asked whether the mathematics could not be translated back *into common language* for people like him ([[The Bookbinder's Apprentice]]). It is one of the most important requests in the history of teaching, and it is an I/O request: the knowledge existed, the channel to a whole class of minds did not.
 
 This vault is an answer to that request, and now its design can be stated in the language of this card. It is **external memory** — the L3 for a four-slot cache, written so that a student with no teacher can think *from* it. It is **a translator** — rigour carried back across the formalism barrier into stories, pictures, and a Chinese anchor, so that the packet can get through a 39-bit channel at all. And above both, it is an **anti-filter**: every misconception callout is a packet the ego would drop, pinned to the page; every honest edge in a Story is a contradiction kept in the record; every *why* is a check placed outside the reader's interpreter, where it cannot be edited into "I knew that." An ordinary textbook is a cache. This is meant to be something more — a cache that argues back.
 
@@ -253,7 +260,7 @@ One last honesty, so the card does not overclaim. [[Hypothesis Tests]] teaches t
 ## Connections
 
 - **Parents:**
-   - **RAM and the Memory Hierarchy** *(not yet released)* — the engineers' answer to the top half of the ladder; this card climbs the same ladder past the disk and into the reader.
+   - [[RAM and the Memory Hierarchy]] — the engineers' answer to the top half of the ladder; this card climbs the same ladder past the disk and into the reader.
    - **Parallel and External Sorting** *(not yet released)* — the two measured instances: cross-process copying as Amdahl's serial tail, and disk passes as the true cost of an external sort.
    - [[Decouple and Recouple]] — the buffer that lets a fast side and a slow side coexist; batching on the roofline is the same buffer.
    - [[Forward Reading and Problem Discovery]] — the hunter traces causality; this card names the three places the trace is throttled and the one place it is censored.
@@ -263,7 +270,7 @@ One last honesty, so the card does not overclaim. [[Hypothesis Tests]] teaches t
    - [[The Feynman Technique]] — the *interpret* pass as the everyday anti-filter: what cannot be rebuilt on paper was never received.
    - [[Compression Is Intelligence]] — the sibling card: that one is about the codec, this one is about the dropped packets. Prediction compresses; projection deletes.
 
-- **Cross-domain:** **Von Neumann machine** *(not yet released)* — Backus's bottleneck, where the machine half of this card begins; **Information Theory** *(not yet released)* — surprise as $-\log_2 p$, the measure by which the filter's discards are the most valuable traffic; **Sensors and Control Systems** *(not yet released)* — negative feedback as the only stable loop, the echo chamber as the positive-feedback failure, and the RLHF corollary; [[Hypothesis Tests]] — "we accept" as the priced stop that distinguishes a scientist's end-of-trace from the filter's; [[The Bookbinder's Apprentice]] — Faraday's request for a translation back into common language; [[Chain of Thought]] — naming the tool as chunking; [[Fun Is the Brachistochrone]] — the same vault philosophy from the motivation side: that card is why a student *wants* to hunt, this one is what stops the prey from arriving.
+- **Cross-domain:** [[Von Neumann machine]] — Backus's bottleneck, where the machine half of this card begins; [[Information Theory]] — surprise as $-\log_2 p$, the measure by which the filter's discards are the most valuable traffic; [[Sensors and Control Systems]] — negative feedback as the only stable loop, the echo chamber as the positive-feedback failure, and the RLHF corollary; [[Hypothesis Tests]] — "we accept" as the priced stop that distinguishes a scientist's end-of-trace from the filter's; [[The Bookbinder's Apprentice]] — Faraday's request for a translation back into common language; [[Chain of Thought]] — naming the tool as chunking; [[Fun Is the Brachistochrone]] — the same vault philosophy from the motivation side: that card is why a student *wants* to hunt, this one is what stops the prey from arriving.
 
 - **Misconception traps cleared:** faster CPU means faster computer; working memory is trainable in size; notes are a crutch; confirmation bias is carelessness; memory is a recording; hallucination is a machine-only defect.
 

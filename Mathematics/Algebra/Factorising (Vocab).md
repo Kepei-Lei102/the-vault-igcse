@@ -1,5 +1,7 @@
 ---
 chinese: 因式分解 (yīnshì fēnjiě)
+aliases:
+  - 因式分解
 prerequisites:
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Collecting Like Terms (Vocab)]]"
@@ -28,7 +30,6 @@ tags:
   - syllabus/0580-E2-2
   - type/vocabulary
   - misconception/incomplete-factorisation
-
 ---
 
 # Factorising 因式分解

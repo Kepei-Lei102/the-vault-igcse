@@ -1,5 +1,7 @@
 ---
 chinese: 两棵家谱树 (liǎng kē jiāpǔ shù) — 全世界的内核只有两个祖先
+aliases:
+  - 两棵家谱树 (liǎng kē jiāpǔ shù) — 全世界的内核只有两个祖先
 prerequisites:
   - "[[Space Travel]]"
   - "[[A, B, C]]"
@@ -75,11 +77,11 @@ The student replied the same day, and did not take it well:
 
 — and, a day later, in a post titled *Apologies*: *"I over-reacted, and am now composing a (much less acerbic) personal letter to ast."*
 
-Read it as a fight about architecture and Tanenbaum was largely right. A **microkernel** keeps the privileged core tiny and runs drivers and file systems as separate, replaceable, crash-isolated programs; a **monolithic** kernel puts everything in one privileged blob, which is faster and simpler and means one bad driver can take the whole machine down. Every operating-systems textbook — including his — still teaches the microkernel as the better design, and **Operating Systems** *(not yet released)* carries the trade-off in full.
+Read it as a fight about architecture and Tanenbaum was largely right. A **microkernel** keeps the privileged core tiny and runs drivers and file systems as separate, replaceable, crash-isolated programs; a **monolithic** kernel puts everything in one privileged blob, which is faster and simpler and means one bad driver can take the whole machine down. Every operating-systems textbook — including his — still teaches the microkernel as the better design, and [[Operating Systems]] carries the trade-off in full.
 
 Read it as history and he lost completely. Linux shipped, ran fast on cheap hardware, and gathered thousands of contributors precisely *because* a monolithic kernel was something a lone student could get working in a bedroom in four months. The "correct" design needed a decade and a research budget; the "obsolete" one needed a 386 and a newsgroup. Tanenbaum's own idea survived — inside XNU, as a hybrid, sold by the company that shipped the most expensive computers. The professor was right in theory and wrong in the only court that returns a verdict.
 
-![[two-family-trees.png|700]]
+![[two-family-trees.webp|700]]
 
 ### Act IV — Tree two: one man, one trunk
 
@@ -103,7 +105,7 @@ The tree comes with a joke, and the joke deserves its honest label. Take V-M-S a
 
 - [[Space Travel]] — the planting of tree one; this card is the growth that story reserved.
 - [[A, B, C]] — the language that grew alongside the first tree; C is why Unix could be carried to every machine on every branch.
-- **Operating Systems** *(not yet released)* — the technical card: microkernel vs monolithic as a design trade-off, which this card shows being fought over in public.
+- [[Operating Systems]] — the technical card: microkernel vs monolithic as a design trade-off, which this card shows being fought over in public.
 - [[Courage]] — how a kernel older than the PC survives five decades of hardware: promises time-boxed and kept.
 - [[A Rich Neighbor Named Xerox]] — the interface layer was fought over the same decade, in a different courtroom; NeXT is where Jobs took what he learned.
 - **Compilers and Interpreters** *(not yet released)* — the GPL and the compiler that made Linux buildable by anyone.

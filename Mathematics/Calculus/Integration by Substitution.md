@@ -1,5 +1,7 @@
 ---
 chinese: 换元积分法 (huànyuán jīfēn fǎ)
+aliases:
+  - 换元积分法
 prerequisites:
   - "[[Integration]]"
   - "[[Chain Rule]]"
@@ -34,7 +36,6 @@ tags:
   - curriculum/OxAQA-9660
   - curriculum/Cambridge-9231
   - type/deep
-
 ---
 
 # Integration by Substitution 换元积分法
@@ -55,7 +56,7 @@ This is the **[[Chain Rule]] running in reverse**: the chain rule differentiates
 
 ### 中文锚点
 
-用一把被拉得不均匀的橡皮尺去量一条弯路：尺子上的一格，在有的地方盖住很长一段路，在有的地方只盖住一点。换元就是用一把新尺子 $u = g(x)$ 来读一个积分。$u$ 上的每一小步值 $g'(x)$ 个 $x$ 上的小步，所以换算因子 $du = g'(x)\,dx$ 必须跟着变量一起换，就像换掉地图的比例尺，图上每一段距离都要跟着换算。这个方法是链式法则倒着读：如果被积函数长得像"$g(x)$ 的某个函数乘以 $g'(x)$"，那么求导早已把换算因子交到你手上，换成新变量之后，积分就是一道平常的题。
+用一把被拉得不均匀的橡皮尺去量一条弯路：尺子上的一格，在有的地方盖住很长一段路，在有的地方只盖住一点。换元就是用一把新尺子 $u = g(x)$ 来读一个积分。$x$ 上的每一小步对应 $u$ 上的 $g'(x)$ 小步，所以换算因子 $du = g'(x)\,dx$ 必须跟着变量一起换，就像换掉地图的比例尺，图上每一段距离都要跟着换算。这个方法是链式法则倒着读：如果被积函数长得像"$g(x)$ 的某个函数乘以 $g'(x)$"，那么求导早已把换算因子交到你手上，换成新变量之后，积分就是一道平常的题。
 
 ---
 
@@ -96,7 +97,7 @@ For $\displaystyle \int f(g(x)) \, g'(x) \, dx$:
 
 1. **Choose $u$.** Pick $u = g(x)$ — typically the "inside" of a composite function, or the expression whose derivative you can spot elsewhere in the integrand.
 2. **Compute $du$.** Differentiate: $\dfrac{du}{dx} = g'(x)$, so $du = g'(x) \, dx$.
-3. **Rewrite the integrand in $u$.** Every $g(x)$ becomes $u$; the $g'(x) \, dx$ piece becomes $du$. If a constant factor is off, absorb it explicitly (e.g., if $g'(x) \, dx = 2 \, du$, rearrange to $dx = du/(2x)$ or multiply/divide as needed).
+3. **Rewrite the integrand in $u$.** Every $g(x)$ becomes $u$; the $g'(x) \, dx$ piece becomes $du$. If a constant factor is off, absorb it explicitly (e.g., if $du = 2x \, dx$ and the integrand has $x \, dx$, rewrite $x \, dx = \tfrac{1}{2} \, du$).
 4. **Integrate in $u$.** You should now have a standard integral $\int f(u) \, du$.
 5. **Substitute back.** Replace $u$ with $g(x)$ to express the answer in the original variable. (For indefinite integrals only — see the definite-integral shortcut below.)
 
@@ -317,7 +318,7 @@ Out of desperation, writing "let $u = x \sqrt{1 + x^2}$" for the whole messy exp
 
 **Paper 3 §3.5** explicitly requires substitution — and Cambridge almost always **gives the substitution** in the question stem ("Using the substitution $u = \ldots$, evaluate…"). The exam skill is execution, not invention. Typical instruction:
 
-> "Use the substitution $u = 1 + \sqrt{x}$ to show that $\int_0^{\,9} \dfrac{dx}{\sqrt{x}(1 + \sqrt{x})} = 2 \ln 2.$"
+> "Use the substitution $u = 1 + \sqrt{x}$ to show that $\int_1^{\,9} \dfrac{dx}{\sqrt{x}(1 + \sqrt{x})} = 2 \ln 2.$"
 
 Memorise the three-line procedure: (1) compute $du$; (2) change the limits; (3) rewrite the integrand in $u$. Two marks for each.
 
@@ -359,7 +360,7 @@ Substitution generalises to **the change-of-variable theorem** in multivariable 
 
 $$\iint_R f(x, y) \, dA = \iint_{R'} f(x(u,v), y(u,v)) \, \lvert J \rvert \, du \, dv,$$
 
-where $\lvert J \rvert$ is the absolute value of the **Jacobian determinant**. In 1D, the Jacobian is just $|g'(x)|$, which is why 1D substitution has the $g'(x) \, dx = du$ that this card is built around. Polar coordinates ($dA = r \, dr \, d\theta$) are the most famous example — the $r$ is the 2D Jacobian.
+where $\lvert J \rvert$ is the absolute value of the **Jacobian determinant**. In 1D, an unoriented interval picks up $|g'(x)|$, while oriented limits absorb the sign to give the $g'(x) \, dx = du$ that this card is built around. Polar coordinates ($dA = r \, dr \, d\theta$) are the most famous example — the $r$ is the 2D Jacobian.
 
 ---
 
@@ -369,7 +370,7 @@ where $\lvert J \rvert$ is the absolute value of the **Jacobian determinant**. I
 - **Reverse of:** [[Chain Rule]] — this card is the chain rule run backwards, and every substitution that works does so because some composite $F(g(x))$ chain-ruled to produce the original integrand.
 - **Siblings:** [[Integration by Parts]] (reverses the product rule instead of the chain rule); [[Partial Fractions]] (algebraic pre-processing before integration).
 - **Application:** [[Differential Equations]] — separable ODEs are solved by substitution in the $dy$ direction.
-- **Application — reserved:** [[Kinematics Calculus]] — velocity-to-displacement integrals often need substitution when the velocity depends on a composite expression of time.
+- **Application:** [[Kinematics Calculus]] — velocity-to-displacement integrals often need substitution when the velocity depends on a composite expression of time.
 
 ---
 

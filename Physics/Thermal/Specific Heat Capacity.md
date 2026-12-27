@@ -1,5 +1,7 @@
 ---
 chinese: 比热容与潜热 (bǐrèróng yǔ qiánrè)
+aliases:
+  - 比热容与潜热
 prerequisites:
   - "[[Internal Energy]]"
   - "[[Kinetic Theory and the Ideal Gas]]"

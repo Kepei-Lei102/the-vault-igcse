@@ -1,5 +1,7 @@
 ---
 chinese: 能级与线状光谱 (néngjí yǔ xiànzhuàng guāngpǔ)
+aliases:
+  - 能级与线状光谱
 prerequisites:
   - "[[Electric Potential]]"
   - "[[Wave-Particle Duality]]"
@@ -329,7 +331,7 @@ The 2028–30 syllabus is the canonical version; this topic is unchanged from 20
 
 ### IB Physics — first assessment 2025
 
-**E.1, SL and HL:** discrete levels, photon emission/absorption, $E=hf$, and chemical identification from spectra. **Additional HL:** the Bohr hydrogen ladder $E_n=-13.6/n^2$ eV and quantised angular momentum $mvr=nh/(2\pi)$. These correspond to the topic map's E.1.2 and E.1.4 rows. The booklet prints $E=hf$ and both HL formulae; interpret them rather than memorising the page.
+**E.1, SL and HL:** discrete levels, photon emission/absorption, $E=hf$, and chemical identification from spectra. **Additional HL:** the Bohr hydrogen ladder $E_n=-13.6/n^2$ eV and quantised angular momentum $mvr=nh/(2\pi)$. The booklet prints $E=hf$ and both HL formulae; interpret them rather than memorising the page.
 
 The November 2025 Q1 above checks transition counting and the inverse wavelength–gap relationship. Composition from absorption lines also supports the stellar-properties strand of E.5; this does not by itself cover stellar temperatures, radii or evolution. Nuclear gamma/alpha energy evidence is a separate E.3 topic.
 

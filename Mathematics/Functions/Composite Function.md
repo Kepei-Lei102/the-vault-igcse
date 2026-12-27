@@ -1,5 +1,7 @@
 ---
 chinese: 复合函数 (fùhé hánshù)
+aliases:
+  - 复合函数
 prerequisites:
   - "[[Function]]"
 leads_to:

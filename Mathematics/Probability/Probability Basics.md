@@ -1,5 +1,7 @@
 ---
 chinese: 概率基础 (gàilǜ jīchǔ)
+aliases:
+  - 概率基础
 prerequisites:
   - "[[Set]]"
   - "[[Venn Diagram]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 数值方法 (shùzhí fāngfǎ) — 根的逼近
+aliases:
+  - 数值方法 (shùzhí fāngfǎ) — 根的逼近
 prerequisites:
   - "[[Differentiation]]"
   - "[[Differentiation Rules]]"

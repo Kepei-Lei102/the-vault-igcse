@@ -1,5 +1,7 @@
 ---
 chinese: 极坐标 (jí zuòbiāo)
+aliases:
+  - 极坐标
 prerequisites:
   - "[[Radians]]"
   - "[[Trigonometric Identities]]"
@@ -290,7 +292,7 @@ Polar lives in **Unit 9** (§9.7–9.9): polar functions, $\tfrac{\mathrm dy}{\m
 > Kepler's law is the statement that this quantity is constant — and multiplying by $2m$ reveals what is really being conserved: $m r^2 \dot\theta$ is the planet's [[Angular Momentum]]. Equal areas in equal times *is* conservation of angular momentum, seen through a polar area integral, three centuries before anyone had the word for it. Orbits are the native habitat of polar coordinates: a force pointing always at one centre makes $(r, \theta)$ the honest description and $(x, y)$ the clumsy one.
 
 > [!info] Beyond syllabus — the two great spirals
-> ![[polar-two-spirals-comic.png|760]]
+> ![[polar-two-spirals-comic.webp|760]]
 >
 > The **Archimedean spiral** $r = a\theta$ grows by *adding* — each turn the same step further out, the shape of everything humans roll: rope, carpet, the groove of a record. The **logarithmic spiral** $r = ae^{b\theta}$ grows by *multiplying* — each turn the same factor further out, identical at every scale, the shape of everything that *grows*: the nautilus, the hurricane, the galaxy. Nature prefers the second because living and swirling things grow in proportion to their current size, which is the defining property of [[Exponential Function|the exponential]].
 >

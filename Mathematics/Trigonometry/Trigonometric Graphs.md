@@ -1,5 +1,7 @@
 ---
 chinese: 三角函数图像 (sānjiǎo hánshù túxiàng)
+aliases:
+  - 三角函数图像
 prerequisites:
   - "[[Trigonometric Functions]]"
   - "[[Radians]]"
@@ -29,7 +31,6 @@ tags:
   - curriculum/Cambridge-9709
   - curriculum/Edexcel-IAL
   - curriculum/Cambridge-0580
-
 ---
 
 # Trigonometric Graphs 三角函数图像
@@ -38,7 +39,7 @@ tags:
 
 A **trigonometric graph** is the plot of a function like $y = a\sin(bx) + c$, $y = a\cos(bx) + c$, or $y = a\tan(bx) + c$ — a *transformed* version of one of the three parent graphs $y = \sin x$, $y = \cos x$, $y = \tan x$.
 
-This card teaches you to:
+You will learn to:
 - **Sketch** a trig graph from its equation (forward problem)
 - **Identify** the equation from a sketch (reverse problem)
 - **Recognize** the three transformations — *amplitude*, *period*, *vertical shift* — that the parameters $a$, $b$, $c$ control
@@ -47,15 +48,14 @@ The skill matters because trig functions model every periodic phenomenon — osc
 
 ### 中文锚点
 
-三角函数图像 = $y = a\sin(bx) + c$ 等等的图像，在三个"母函数" $\sin x, \cos x, \tan x$ 上做三种变换：
-
-- **振幅 (amplitude)** $a$：纵向拉伸 — 控制曲线的"高度"
-- **周期 (period)** $b$：横向压缩 — 周期 $T = \dfrac{2\pi}{b}$（sin/cos）或 $\dfrac{\pi}{b}$（tan）
-- **垂直平移 (vertical shift)** $c$：上下整体移动
-
-考试两个方向：（1）给方程画图（forward），（2）给图找方程（reverse）。两边都要会。
+在暗室里给匀速转动的自行车轮边缘绑上一颗发光小灯，以时间为横轴、小灯相对车轴的高度为纵轴连续记录，光点就会描出一条周而复始的平滑波浪。换一只更大的车轮，波峰与波谷离开中心线的摆幅跟着变大（**振幅**）；蹬得快一倍，同样一段时间里就挤进两倍的起伏，转满一圈所需的时间缩成一半（**周期**）；把整根车轴往高处抬，整条波浪只是跟着中心线一起往上移，起伏的快慢和高矮丝毫不变（**上下平移**）。
 
 ---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE Extended (`0580` E6.4, OxAQA `9260` A12 Ext):** Focus on **The Three Parent Graphs** ($y = \sin x, \cos x, \tan x$ in degrees over $0° \le x \le 360°$, including $\tan$'s asymptotes); parameter transformations belong to `0606` and AS.
+> - **Cambridge `0606` (§10.2–10.3):** Master **The Three Transformations** ($a, b, c$ in degrees or radians, with no horizontal phase shift), **Combining the Three**, **Reverse Problem**, and **Tan and Its Asymptotes**.
+> - **AS / A-Level (`9709` P1 §1.5, Edexcel IAL P1 §3.3):** Add horizontal **phase shift** $y = a\sin\bigl(b(x - h)\bigr) + k$ using the inside-is-backwards rule from [[Graphs of Functions]]. (`0580` Core and `9260` Core have no trig graphs.)
 
 ## The Three Parent Graphs
 
@@ -128,6 +128,8 @@ The midline is often the easiest feature to identify when reading a graph backwa
 
 **Sketch $y = 3\sin(2x) - 1$ on $0 \le x \le 2\pi$.**
 
+*Trigger:* Transformed sine equation $y = a\sin(bx) + c$ over a fixed radian interval $[0, 2\pi]$. *Tool:* Read midline $y = c$, bounds $c \pm \lvert a \rvert$, and period $T = 2\pi/\lvert b \rvert$ first so quarter-period landmarks subdivide the domain cleanly.
+
 Identify the parameters:
 - $a = 3$ → amplitude $3$
 - $b = 2$ → period $\dfrac{2\pi}{2} = \pi$
@@ -165,6 +167,8 @@ Given a sin/cos graph, recover $a$, $b$, $c$ in this order:
 
 **Example.** A graph oscillates between $y = 5$ and $y = -1$, completing one cycle every $\pi/2$ units of $x$, and passes through the midline rising at $x = 0$. Find the equation.
 
+*Trigger:* Extremes ($\max = 5, \min = -1$), cycle length ($T = \pi/2$), and $x = 0$ behaviour given; formula requested. *Tool:* Midline $c = (\max + \min)/2$, amplitude $\lvert a \rvert = (\max - \min)/2$, frequency multiplier $b = 2\pi/T$, and $x = 0$ phase check.
+
 - $c = (5 + (-1))/2 = 2$
 - $a = (5 - (-1))/2 = 3$
 - $T = \pi/2$, so $b = 2\pi / T = 4$
@@ -196,6 +200,20 @@ For example, $y = \tan(2x)$ has asymptotes at $x = \pi/4, 3\pi/4, 5\pi/4, \dots$
 5. **Confusing amplitude with vertical shift.** Both are vertical things, but: amplitude controls *how tall* the wave is, vertical shift controls *where the wave's centre sits*. A wave from $y = -3$ to $y = 5$ has amplitude $4$ and vertical shift $1$, *not* amplitude $5$ or vertical shift $4$.
 6. **Treating tan like sin/cos for amplitude.** $a$ in $y = a\tan(bx)$ doesn't give a "max" — tan never has a max. Don't write "amplitude $= a$" for tan.
 7. **Sketching tan without asymptotes.** Drawing the tan graph as a smooth curve through everywhere misses its defining feature. Always plot the asymptotes (dashed vertical lines) before sketching the curve.
+
+## Check your understanding
+
+1. State the period and the $x$-coordinates of all vertical asymptotes of $y = 2\tan(3x) - 1$ on $0 \le x \le \pi$. Does the factor $2$ give the curve an "amplitude of $2$"?
+   > [!success]- Check your reasoning
+   > Period of $\tan(3x)$ is $T = \dfrac{\pi}{3}$ (not $2\pi/3$). Parent asymptotes at $3x = \dfrac{\pi}{2}, \dfrac{3\pi}{2}, \dfrac{5\pi}{2}$ divide by $3$ to give **$x = \dfrac{\pi}{6}, \dfrac{\pi}{2}, \dfrac{5\pi}{6}$**. Tangent has **no amplitude** because its outputs are unbounded ($\pm\infty$); the factor $2$ is a vertical stretch of steepness, not a maximum height.
+
+2. A smooth periodic wave oscillates between $y = -2$ and $y = 6$, starts at its **minimum** $(0, -2)$, and next reaches that minimum at $x = \pi$. Write its equation in the form $y = a\cos(bx) + c$.
+   > [!success]- Check your reasoning
+   > Midline $c = \dfrac{6 + (-2)}{2} = 2$; amplitude $\lvert a \rvert = \dfrac{6 - (-2)}{2} = 4$; period $T = \pi \Rightarrow b = \dfrac{2\pi}{\pi} = 2$. Because it starts at the **minimum** at $x = 0$, cosine is reflected ($a = -4$): **$\mathbf{y = -4\cos(2x) + 2}$**.
+
+3. (AS / A-Level) By how much and in which direction is $y = \sin\!\left(2x + \dfrac{\pi}{3}\right)$ horizontally translated relative to $y = \sin(2x)$?
+   > [!success]- Check your reasoning
+   > Factor out $b = 2$ inside the bracket first: $y = \sin\!\left(2\left(x + \dfrac{\pi}{6}\right)\right)$. By the inside-is-backwards rule ([[Graphs of Functions]]), it is translated **left by $\dfrac{\pi}{6}$** (not $\dfrac{\pi}{3}$!).
 
 ---
 
@@ -234,7 +252,7 @@ Cambridge 0580 Core and OxfordAQA 9260 Core have no trigonometric graphs. AP Pre
 
 - **Prerequisite:** [[Trigonometric Functions]] — the unit-circle definition of $\sin, \cos, \tan$ that gives the parent graphs their shape
 - **Prerequisite:** [[Radians]] — the natural unit for trig graphs in calculus contexts
-- **Prerequisite:** [[Graphs of Functions]] — the general "$y = af(b(x-c))+d$" framework; this card is its trig instance
+- **Prerequisite:** [[Graphs of Functions]] — the general "$y = af(b(x-c))+d$" framework applied here to periodic parent functions
 - **Sibling:** [[Trigonometric Identities]] — co-function identities explain why $\cos$ is just $\sin$ shifted; double-angle identities relate $\sin(2x)$ to $2\sin x\cos x$
 - **Application:** [[Trigonometric Equations]] — graph–intersection interpretation of solving $a\sin(bx) + c = k$ (count the intersections of $y = a\sin(bx) + c$ with the horizontal $y = k$)
 - **Application:** *physics* — simple harmonic motion is $x(t) = A\cos(\omega t + \phi)$; the parameters here are exactly amplitude, angular frequency, and phase

@@ -1,5 +1,7 @@
 ---
 chinese: 特征值与特征向量 (tèzhēngzhí yǔ tèzhēng xiàngliàng)
+aliases:
+  - 特征值与特征向量
 prerequisites:
   - "[[Invariant Points and Lines]]"
   - "[[Determinants and Inverses]]"

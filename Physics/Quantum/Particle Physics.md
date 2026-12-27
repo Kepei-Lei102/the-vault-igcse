@@ -1,5 +1,7 @@
 ---
 chinese: 粒子物理 (lìzǐ wùlǐ)
+aliases:
+  - 粒子物理
 prerequisites:
   - "[[Nuclear Physics]]"
   - "[[Special Relativity]]"

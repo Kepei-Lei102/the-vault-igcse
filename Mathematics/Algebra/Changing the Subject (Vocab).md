@@ -1,5 +1,7 @@
 ---
 chinese: 公式变形 (gōngshì biànxíng)
+aliases:
+  - 公式变形
 prerequisites:
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Inverse Operations (Vocab)]]"

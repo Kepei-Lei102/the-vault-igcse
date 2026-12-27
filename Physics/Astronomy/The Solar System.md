@@ -5,12 +5,14 @@ aliases:
   - Seasons
   - Phases of the Moon
   - Accretion Model
+  - 太阳系
 prerequisites:
   - "[[Gravitational Fields]]"
   - "[[Circular Motion]]"
   - "[[Work, Energy and Power]]"
   - "[[Density and Pressure]]"
-leads_to: []
+leads_to:
+  - "[[Exoplanets]]"
 tags:
   - subject/physics
   - domain/astronomy

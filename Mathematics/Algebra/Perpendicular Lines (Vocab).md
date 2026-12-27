@@ -1,5 +1,7 @@
 ---
 chinese: 垂直直线 (chuízhí zhíxiàn)
+aliases:
+  - 垂直直线
 prerequisites:
   - "[[Gradient (Vocab)]]"
   - "[[Equation of a Straight Line (Vocab)]]"
@@ -23,7 +25,6 @@ tags:
   - misconception/negative-reciprocal-vs-negative
   - curriculum/Cambridge-0606
   - curriculum/OxAQA-9660
-
 ---
 
 # Perpendicular Lines 垂直直线

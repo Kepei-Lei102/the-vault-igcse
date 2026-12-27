@@ -1,5 +1,7 @@
 ---
 chinese: 元素 (yuánsù)
+aliases:
+  - 元素
 prerequisites:
   - "[[Set]]"
 leads_to:

@@ -1,7 +1,8 @@
 ---
 chinese: 几何证明 (jǐhé zhèngmíng)
+aliases:
+  - 几何证明
 prerequisites:
-  - "[[Chain of Thought]]"
   - "[[Logic]]"
   - "[[Angle Properties (Vocab)]]"
   - "[[Angles in Parallel Lines (Vocab)]]"

@@ -1,5 +1,7 @@
 ---
-chinese: "你是架构师，AI 是砌砖工 (nǐ shì jiàgòushī, AI shì qìzhuāngōng)"
+chinese: 你是架构师，AI 是砌砖工 (nǐ shì jiàgòushī, AI shì qìzhuāngōng)
+aliases:
+  - 你是架构师，AI 是砌砖工
 prerequisites:
   - "[[Forward Reading and Problem Discovery]]"
   - "[[Chain of Thought]]"
@@ -287,7 +289,7 @@ A generated explanation is a claim about the work. Compare it with the actual co
 
 Try writing one small function yourself, then compare approaches. Predict a result before running it. Change a requirement and predict which parts must change. Explain the failure without using the model's explanation as your script.
 
-This is the practical reason to learn **Programming Fundamentals** *(not yet released)*, algorithms and data structures even when code can be generated: they let you recognise what a design implies and construct a meaningful objection. You need not memorise every library to supervise work, but unfamiliarity with a crucial part is a reason to learn, simplify or get a qualified review.
+This is the practical reason to learn [[Programming Fundamentals]], algorithms and data structures even when code can be generated: they let you recognise what a design implies and construct a meaningful objection. You need not memorise every library to supervise work, but unfamiliarity with a crucial part is a reason to learn, simplify or get a qualified review.
 
 Verification is not automatically easy. Deciding whether arbitrary software satisfies arbitrary intentions can be harder than writing a small replacement. Good boundaries, explicit assumptions and limited scope make *this* work more checkable; the difficulty has been managed, not abolished.
 
@@ -314,7 +316,7 @@ The user receives the system you accepted. The practical question remains whethe
 - **Parents:** [[Forward Reading and Problem Discovery]] supplies causal tracing; [[Chain of Thought]] supplies tool-selection triggers; [[Learning as Verification]] supplies checks that can refuse plausible work.
 - **Engineering companion:** **Program Development Life Cycle and Testing** *(not yet released)* names the stages and testing methods used in the loop.
 - **Design companion:** [[Decouple and Recouple]] explains why separating responsibilities can make parts easier to change and recombine.
-- **Practical foundation:** **Programming Fundamentals** *(not yet released)* supplies the variables, selection, iteration and functions needed to read the allocation code.
+- **Practical foundation:** [[Programming Fundamentals]] supplies the variables, selection, iteration and functions needed to read the allocation code.
 - **Learning check:** [[The Feynman Technique]] — explain the remainder policy and rebuild the argument without reading the implementation.
 
 ---

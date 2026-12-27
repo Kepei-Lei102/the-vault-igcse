@@ -1,5 +1,9 @@
 ---
 chinese: 行程图 (xíngchéngtú) / 距离-时间图 / 速度-时间图
+aliases:
+  - 行程图 (xíngchéngtú)
+  - 距离-时间图
+  - 速度-时间图
 prerequisites:
   - "[[Cartesian Coordinates (Vocab)]]"
   - "[[Gradient (Vocab)]]"

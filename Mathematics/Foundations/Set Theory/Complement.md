@@ -1,5 +1,7 @@
 ---
 chinese: 补集 (bǔjí)
+aliases:
+  - 补集
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
@@ -139,7 +141,7 @@ $(A')' = A$ — this simple fact trips students up in multi-step problems where 
 - **Combined with:** [[Union]], [[Intersection]] → see [[Set Operations]]
 - **Counting:** [[Cardinality]] — $n(A') = n(\xi) - n(A)$
 - **Visual:** [[Venn Diagram]] — complement is everything outside $A$'s circle but inside the rectangle
-- **Logic:** $A' \leftrightarrow$ NOT $A$ → **Boolean Algebra** *(not yet released)*
+- **Logic:** $A' \leftrightarrow$ NOT $A$ → [[Boolean Algebra]]
 - **Probability:** $P(A') = 1 - P(A)$ → [[Probability Basics]]
 - **CS bridge:** Complement doesn't have a direct Python operator for sets, but `xi - A` (set difference) gives $A'$ when `xi` is the universal set
 

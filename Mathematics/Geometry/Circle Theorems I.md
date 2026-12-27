@@ -1,17 +1,16 @@
 ---
 chinese: 圆定理（一）(yuán dìnglǐ yī)
+aliases:
+  - 圆定理（一）
 prerequisites:
   - "[[Circle Vocabulary (Vocab)]]"
   - "[[Angle Properties (Vocab)]]"
   - "[[Angles in Parallel Lines (Vocab)]]"
   - "[[Triangles (Vocab)]]"
   - "[[Polygon Angles (Vocab)]]"
-  - "[[Sine and Cosine Rules]]"
-  - "[[Trigonometric Ratios]]"
 leads_to:
   - "[[Circle Theorems II]]"
   - "[[Geometrical Proof]]"
-  - "[[Similarity]]"
 tags:
   - subject/mathematics
   - domain/geometry

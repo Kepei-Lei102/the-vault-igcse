@@ -1,5 +1,7 @@
 ---
 chinese: 方位角 (fāngwèijiǎo)
+aliases:
+  - 方位角
 prerequisites:
   - "[[Angle Properties (Vocab)]]"
   - "[[Angles in Parallel Lines (Vocab)]]"

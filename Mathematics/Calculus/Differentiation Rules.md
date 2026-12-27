@@ -1,5 +1,7 @@
 ---
 chinese: 微分法则 (wēifēn fǎzé)
+aliases:
+  - 微分法则
 prerequisites:
   - "[[Differentiation]]"
   - "[[Power Rule]]"
@@ -16,7 +18,6 @@ prerequisites:
 leads_to:
   - "[[Standard Integrals]]"
   - "[[Implicit Differentiation]]"
-  - "[[Logarithmic Differentiation]]"
   - "[[L'Hôpital's Rule]]"
   - "[[Binomial Series]]"
   - "[[Fundamental Theorem of Calculus]]"
@@ -292,7 +293,7 @@ When $a = e$ this reduces to $1/x$ as expected.
 
 ## Inverse Trig Derivatives (beyond 0606 — IB HL / AP BC)
 
-These three derivatives complete the calculus toolkit. The proof technique — *implicit differentiation on the defining equation* — is the same one that gave us $\ln'$ and $a^{x'}$. It generalises to any inverse function (the **inverse function rule**: if $f(g(x)) = x$ then $g'(x) = 1/f'(g(x))$).
+These three derivatives complete the calculus toolkit. The proof technique — *implicit differentiation on the defining equation* — is the same one that gave us $(\ln x)'$. It generalises to any inverse function (the **inverse function rule**: if $f(g(x)) = x$ then $g'(x) = 1/f'(g(x))$).
 
 ### $\dfrac{d}{dx}\arcsin x = \dfrac{1}{\sqrt{1 - x^2}}$
 
@@ -328,10 +329,10 @@ $$
 
 The middle step uses the Pythagorean corollary $\sec^2 y = 1 + \tan^2 y$ from [[Trigonometric Identities]].
 
-> [!info] Beyond 0606 — but in scope for 9709 P3 / IB / AP — the integral side
+> [!info] Beyond 0606 — but in scope for 9709 P3 / 9231 / IB / AP — the integral side
 > Reading these derivatives backwards gives two of the most useful integrals in calculus:
 > $$\int \frac{dx}{\sqrt{1 - x^2}} = \arcsin x + C, \qquad \int \frac{dx}{1 + x^2} = \arctan x + C.$$
-> These integrals are **explicitly in the 9709 Paper 3 §3.5 syllabus** ("integration of $1/(x^2 + a^2)$ giving $\tan^{-1}$") and on the A-Level / IB AA / AP BC formula sheets. The *derivatives* of inverse trig on this card aren't required at A-Level (only at IB HL / AP BC), but the integrals — the same formulas read backwards — are 9709 P3 standard. They will land in the [[Standard Integrals]] reference table. The $\arctan$ integral is particularly important — it's the model for "complete-the-square + trig substitution" on integrals like $\int \frac{dx}{x^2 + 4x + 13}$.
+> The second integral is **explicitly in the 9709 Paper 3 §3.5 syllabus** ("integration of $1/(x^2 + a^2)$ giving $\tan^{-1}$"), while the $\arcsin$ integral belongs to **9231 Paper 2 §2.4** (and IB AA HL / AP BC). Likewise on the derivative side, 9709 P3 §3.4 requires $\tan^{-1} x$ (printed on MF19) and leaves $\sin^{-1} x$ and $\cos^{-1} x$ to 9231 §2.3, IB AA HL, and AP AB/BC. Both integrals live in the [[Standard Integrals]] reference table. The $\arctan$ integral is particularly important — it's the model for "complete-the-square + trig substitution" on integrals like $\int \frac{dx}{x^2 + 4x + 13}$.
 
 ---
 
@@ -409,16 +410,16 @@ $$
 
 **Syllabus ref:** §14.3. The 0606 syllabus requires derivatives of polynomials (Power Rule), $\sin x$, $\cos x$, $\tan x$ in radians, $e^x$, $\ln x$. The reciprocal trig functions and inverse trig functions are *not* explicitly required for 0606 — but they appear in some questions through the back door (e.g., $\frac{d}{dx}\ln(\cos x) = -\tan x$, which a strong student should be comfortable with).
 
-> [!tip] Formula-sheet status (placeholder — Queue M1)
-> 0606 students typically get a small reference sheet listing the derivatives of $\sin, \cos, \tan, e^x, \ln x$. Reciprocal-trig and inverse-trig derivatives are A-Level / IB / AP only and may need to be memorised or re-derived. The full per-board breakdown varies by board. The safe play: **memorise the seven entries in the "Trigonometric" + "Exponential" + "Logarithmic" sections** of the reference table above. The inverse-trig three are nice-to-have for IB HL / AP BC.
+> [!tip] Formula-sheet status (Cambridge 0606)
+> The 0606 syllabus states explicitly under §14 Calculus: *"No formulas will be given in the List of formulas for the Calculus section."* Every required derivative — $x^n$, $\sin, \cos, \tan, e^x, \ln x$, plus chain, product, and quotient rules — must be **memorised**. Reciprocal-trig and inverse-trig derivatives are A-Level / IB / AP only (see the per-board tables above for what each board prints).
 
 ### A-Level / 9709
 
-**Syllabus refs:** 9709 **P1 §1.7** (basic differentiation, polynomials and trig), **P2 §2.4** (extends to log/exp/composite), **P3 §3.4** (full elementary function table including reciprocal trig). All derivatives in this card are A-Level Pure Maths content. *(Watch the numbering: differentiation is the seventh subsection of Paper 1 but the fourth of Papers 2 and 3 — §1.3 is coordinate geometry, and §2.3 / §3.3 are trigonometry.)*
+**Syllabus refs:** 9709 **P1 §1.7** (rational powers $x^n$ and chain rule), **P2 §2.4** (adds $e^x, \ln x, \sin x, \cos x, \tan x$, product/quotient, parametric and implicit), **P3 §3.4** (adds $\tan^{-1} x$; MF19 also prints $\sec x, \csc x, \cot x$, while $\sin^{-1} x$ and $\cos^{-1} x$ move to 9231). *(Watch the numbering: differentiation is the seventh subsection of Paper 1 but the fourth of Papers 2 and 3 — §1.3 is coordinate geometry, and §2.3 / §3.3 are trigonometry.)*
 
 ### Cambridge 9231 Further Mathematics — **Further Pure 2, Paper 2**
 
-The per-board tables above mark eight rows as 9231 territory, but the section was missing until 2026-08-12. **§2.3 Differentiation** wants:
+The per-board table above marks the $\arcsin$, $\arccos$, hyperbolic, and inverse-hyperbolic rows as 9231 territory. **§2.3 Differentiation** wants:
 
 - the derivatives of $\sin^{-1} x$, $\cos^{-1} x$, $\tan^{-1} x$ **and the inverse hyperbolic functions** — every one of them **printed on MF19**, so the examinable skill is applying them inside a chain or quotient rule, not recalling them;
 - $\dfrac{d^2y}{dx^2}$ for relations given **implicitly or parametrically** — see [[Implicit Differentiation]] and [[Parametric Differentiation]], where the parametric second derivative's extra $\dfrac{dt}{dx}$ factor is the standard mark-loser;
@@ -437,10 +438,10 @@ IB AA HL and AP Calculus AB/BC require all entries in the table including the in
 - **Prerequisite:** [[Differentiation]] — what a derivative *is* and the formal definition $\lim_{h \to 0}(f(x+h) - f(x))/h$
 - **Prerequisite:** [[Power Rule]] — $\frac{d}{dx}x^n = nx^{n-1}$, the polynomial side
 - **Prerequisite:** [[Product Rule]] — and quotient rule as its corollary, used in $\tan'$, $\cot'$, etc.
-- **Prerequisite:** [[Chain Rule]] — used in $\cos'$, $a^{x'}$, and every "function-of-a-function" derivative
+- **Prerequisite:** [[Chain Rule]] — used in $\cos'$, $(a^x)'$, and every "function-of-a-function" derivative
 - **Prerequisite:** [[Trigonometric Identities]] — Pythagorean identity collapses the quotient-rule numerator to $1$; sum formula drives the $\sin'$ first-principles proof
 - **Prerequisite:** [[Radians]] — the limit $\lim_{h \to 0}\sin h / h = 1$ is *the* fact that makes $\sin' = \cos$ in the first place; works only in radian measure
-- **Prerequisite:** [[Exponential Function]] — supplies the $e^{x'} = e^x$ and $\ln' x = 1/x$ proofs used by reference here
+- **Prerequisite:** [[Exponential Function]] — supplies the $(e^x)' = e^x$ and $(\ln x)' = 1/x$ proofs used by reference here
 - **Sibling:** [[Standard Integrals]] — every derivative in this table reads backwards into an integral; see for the integral side
 - **Application:** [[Integration by Substitution]] — uses the chain-rule reversed; the entries here become the antiderivative table
 - **Application:** [[Integration by Parts]] — picks $u$ and $dv$ from this table; the LIATE heuristic is about which entries collapse fastest under differentiation

@@ -1,12 +1,13 @@
 ---
 chinese: 四色定理 (sì sè dìnglǐ)
+aliases:
+  - 四色定理
 prerequisites:
   - "[[Topology]]"
   - "[[Graphs]]"
   - "[[Proof by Induction]]"
 leads_to:
   - "[[Learning as Verification]]"
-  - "[[Compilers and Interpreters]]"
   - "[[P vs NP]]"
 tags:
   - subject/mathematics
@@ -125,7 +126,7 @@ Kempe's idea was not wasted. The *shape* of his argument — show that every pla
 
 ## Part VI — Four colours suffice (1976), and the argument about what a proof is
 
-![[four-colour-appel-haken-comic.png|640]]
+![[four-colour-appel-haken-comic.webp|640]]
 
 For eighty years after Heawood the strategy was clear and the arithmetic was not. Heinrich Heesch, working from the 1930s, developed the two ideas that made it feasible: **discharging**, a bookkeeping method in which each vertex is given a "charge" $6 - \deg(v)$ (which sums, by Euler, to exactly $12$) and the charges are moved around by rules so that a positive charge must end up on one of a listed set of configurations — proving the set unavoidable — and computer tests for **reducibility**. The list, though, ran to thousands of configurations, and checking each by hand was hopeless.
 

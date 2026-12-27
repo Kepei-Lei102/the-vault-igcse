@@ -1,5 +1,7 @@
 ---
 chinese: 多重积分 (duōchóng jīfēn)
+aliases:
+  - 多重积分
 prerequisites:
   - "[[Integration]]"
   - "[[Partial Derivatives and the Gradient]]"
@@ -333,7 +335,7 @@ This is the second topic of any multivariable calculus course, directly after pa
 
 - **Prerequisites:** [[Integration]], [[Partial Derivatives and the Gradient]] (holding one variable fixed; the small-change formula), [[Integration by Substitution]] (the one-dimensional Jacobian), [[Polar Coordinates]], [[Determinants and Inverses]] (a determinant as an area-scale factor), [[Matrix Transformations]].
 - **The single-integral versions:** [[Centres of Mass by Integration]], [[Moment of Inertia]], [[Continuous Random Variables]], [[Normal Distribution]].
-- **The discrete version:** [[Summation of Series]] (double sums), **Big-O Notation** *(not yet released)* (counting the runs of nested loops).
+- **The discrete version:** [[Summation of Series]] (double sums), [[Big-O Notation]] (counting the runs of nested loops).
 - **Extensions:** [[Vector Calculus]], [[Maxwell's Equations]] (whose integral forms are surface and volume integrals), [[Gravitational Fields]] and [[Electric Field]] (the field of an extended body is a triple integral over it).
 
 ## LaTeX Reference

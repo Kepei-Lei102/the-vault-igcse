@@ -1,5 +1,7 @@
 ---
 chinese: 整数 (zhěngshù)
+aliases:
+  - 整数
 prerequisites:
   - "[[Natural Numbers]]"
   - "[[Number Sets (Vocab)]]"
@@ -241,7 +243,7 @@ An integer grid location can change by $(\Delta x,\Delta y)=(3,-2)$. The signs e
 
 ### Mathematical integers versus machine integers
 
-$\mathbb Z$ has no largest or smallest member. An $n$-bit two's-complement word has only $2^n$ patterns and the signed range $-2^{n-1}$ to $2^{n-1}-1$. In an 8-bit wrapping model, $127+1$ decodes as $-128$. This is a representation limit, not a new law of integer addition. Real languages differ in overflow behaviour; see [[Two's Complement]] and **Overflow and Underflow** *(not yet released)*.
+$\mathbb Z$ has no largest or smallest member. An $n$-bit two's-complement word has only $2^n$ patterns and the signed range $-2^{n-1}$ to $2^{n-1}-1$. In an 8-bit wrapping model, $127+1$ decodes as $-128$. This is a representation limit, not a new law of integer addition. Real languages differ in overflow behaviour; see [[Two's Complement]] and [[Overflow and Underflow]].
 
 Python's `int` expands as needed, subject to available memory, rather than overflowing at a fixed word size. Its `/` and `//` also answer different questions: `-7 / 3` is a floating-point quotient; `-7 // 3` is `-3`, rounded down. Python gives `-7 % 3 == 2`, keeping `-7 == (-3)*3 + 2`. These are programming conventions to inspect, not consequences of the word “integer.” [Python numeric types](https://docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex).
 
@@ -342,7 +344,7 @@ AP Calculus AB/BC assumes fluent algebraic arithmetic; integer construction is n
 
 - **Parents:** [[Natural Numbers]] — successor, recursion and the arithmetic being extended; [[Number Sets (Vocab)]] — where $\mathbb Z$ sits; [[Four Operations (Vocab)]] — operation language.
 - **Structure:** [[Group Theory]] — addition with inverses.
-- **Applications:** [[Two's Complement]], **Overflow and Underflow** *(not yet released)* and **Java Values and Expressions** *(not yet released)* — finite representations and language rules; [[Cartesian Coordinates (Vocab)]] — signed positions.
+- **Applications:** [[Two's Complement]], [[Overflow and Underflow]] and **Java Values and Expressions** *(not yet released)* — finite representations and language rules; [[Cartesian Coordinates (Vocab)]] — signed positions.
 - **Next questions:** [[Prime Numbers]] — divisibility inside $\mathbb Z$; [[Fractions (Vocab)]] — making nonzero division possible.
 
 ## LaTeX Reference

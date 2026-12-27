@@ -1,5 +1,7 @@
 ---
 chinese: 指数增长与衰减 (zhǐshù zēngzhǎng yǔ shuāijiǎn)
+aliases:
+  - 指数增长与衰减
 prerequisites:
   - "[[Simple and Compound Interest (Vocab)]]"
   - "[[Laws of Indices]]"
@@ -55,7 +57,9 @@ All three describe the same curve in different clothing. The rest of this card i
 
 ### 中文锚点
 
-指数增长/衰减：**变化率 ∝ 当前数量**。银行利息、放射性衰变、牛顿冷却、药物代谢 —— 都共享这一结构。离散复利 $(1+r)^n$ 在连续化极限下变为 $e^{rt}$，其中 $e = \lim_{n\to\infty}(1+1/n)^n \approx 2.71828$。这是自然界最常见的增长模式。关键工具：取对数 $\ln$ 可以从指数里解出 $t$ 或 $k$。
+桌上放一杯刚泡好的热茶，头两分钟降温快得像飞一样，二十分钟后接近室温时却凉得极慢——因为**每一刻降温的快慢，都正比于它和室温还差多少度**。无论是培养皿里成倍增殖的酵母细胞，还是血液里按半衰期清除的咖啡因，只要「变化率正比于当前剩下的量」，每过一段固定时间就会把现有数量乘上同一个倍数；而要想反过来算出「还要等多久才降到目标值」，取对数就能把时间从指数位置上解出来。
+
+---
 
 ## 1. From Compound Interest to Continuous Growth
 
@@ -88,14 +92,14 @@ The sequence **converges** — not to a round number, but to a fundamental const
 
 $$\boxed{\;e = \lim_{m \to \infty} \left(1 + \frac{1}{m}\right)^m \approx 2.71828\ldots\;}$$
 
-### What this limit actually is — the toolkit for this card
+### What this limit actually is — the operational toolkit
 
-The table *looks* like it's approaching something. Proving it actually does — and proving that value equals the constant $e \approx 2.71828\ldots$ you've seen on calculators — takes a careful argument using the **binomial theorem**, the **Monotone Convergence Theorem** (every increasing sequence bounded above converges), and a final [[Squeeze Theorem]] step to identify the value. **The full four-step proof lives in [[Euler's Number]] §3 Definition 1** alongside two *other* equivalent definitions of $e$ — an infinite series $e = \sum_{k=0}^\infty 1/k!$ and a calculus characterization — plus Euler's proof that $e$ is irrational.
+The table *looks* like it's approaching something. Proving it actually does — and proving that value equals the constant $e \approx 2.71828\ldots$ you've seen on calculators — takes a careful argument using the **binomial theorem**, the **Monotone Convergence Theorem** (every increasing sequence bounded above converges), and a final [[Squeeze Theorem]] step to identify the value. **The full four-step proof lives in [[Euler's Number]] §3 Definition 1** alongside two *other* equivalent definitions of $e$ — an infinite series $e = \sum_{k=0}^\infty 1/k!$ and a calculus characterization — plus Fourier's proof that $e$ is irrational.
 
-For everything on *this* card, all you need is:
+For everything that follows, all you need is:
 
 - $e \approx 2.71828\ldots$ is a fixed constant (irrational, even transcendental — see [[Euler's Number]] for proofs).
-- $e^x$ is the unique exponential whose derivative equals itself: $\dfrac{d}{dx} e^{kt} = k\, e^{kt}$. This is what makes base $e$ the calculus-friendly choice.
+- $e^x$ is the unique exponential whose derivative equals itself: $\dfrac{d}{dx} e^{kx} = k\, e^{kx}$. This is what makes base $e$ the calculus-friendly choice.
 - The inverse of $e^x$ is the **natural logarithm** $\ln x$, satisfying $e^{\ln x} = x$ and $\ln(e^x) = x$. We'll use $\ln$ in §5 whenever $t$ is trapped inside an exponent. The full treatment of $\ln$ — change of base, log laws, its graph — lives in [[Logarithms]]; here we treat it operationally as "the thing that undoes $e^x$".
 
 That's the full operational toolkit. Onward.
@@ -170,7 +174,7 @@ Same formula shape — the direction is absorbed by the sign of $k$. Both consta
 
 ### Why these are *constants*
 
-A carbon-14 atom does not "know how old" it is. Its probability of decay in the next second is the same whether the atom is new or 10,000 years old. A population growing at 3% per year grows by the same factor in any 23-year window. Every exponential process has this **memorylessness** — and this is precisely what distinguishes exponential from a *power-law* function ($y = t^2$, $y = t^3$, etc.) where the doubling time shrinks as $t$ grows.
+A carbon-14 atom does not "know how old" it is. Its probability of decay in the next second is the same whether the atom is new or 10,000 years old. A population growing at 3% per year grows by the same factor in any 23-year window. Every exponential process has this **memorylessness** — and this is precisely what distinguishes exponential from a *power-law* function ($y = t^2$, $y = t^3$, etc.) where the doubling time grows as $t$ grows.
 
 > [!note] Yes — the video game
 > Valve's *Half-Life* (1998), the game that launched Gordon Freeman, a crowbar, and one of the most influential shooters in history, is named after exactly this concept. Its sequel has been in development so long that fans joke it's undergoing a second half-life. The science name came first, though: physicists coined "half-life" in the early 1900s to describe radioactive decay once they realized the halving time was a constant of the isotope, not of the sample.

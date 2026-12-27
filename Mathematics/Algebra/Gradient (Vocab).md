@@ -1,5 +1,7 @@
 ---
 chinese: 斜率 (xiélǜ)
+aliases:
+  - 斜率
 prerequisites:
   - "[[Cartesian Coordinates (Vocab)]]"
   - "[[Linear Graphs (Vocab)]]"

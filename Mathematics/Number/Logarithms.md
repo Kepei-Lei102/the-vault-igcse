@@ -1,5 +1,7 @@
 ---
 chinese: 对数 (duìshù)
+aliases:
+  - 对数
 prerequisites:
   - "[[Laws of Indices]]"
   - "[[Euler's Number]]"
@@ -60,14 +62,9 @@ A second intuition that pays off later: logarithms turn **multiplication into ad
 
 ### 中文锚点
 
-**对数 (duìshù)** 就是**指数**的逆运算。$\log_b x = y$ 即 "以 $b$ 为**底 (dǐ)**，$x$ 是**真数 (zhēnshù)**，$y$ 是**对数值**"。它回答的是 "**$b$ 的几次方等于 $x$**？"
+拿一张纸反复对折，乘方问的是「折 $10$ 次有几层」（$2^{10} = 1024$），而**对数**反过来问：「要想叠出 $1024$ 层，得对折几次？」（$\log_2 1024 = 10$）。对数关心的不是最终有多大，而是**翻了多少番**；正因如此，两个天文数字相乘，在对数的眼里不过是把各自「翻番的次数」加起来——地震震级和声音分贝能把相差几百万倍的能量，收进人一眼能把握的日常刻度里，靠的就是这把尺子。
 
-三个关键中文术语：
-- **底 (dǐ)** = base ($b$)
-- **真数 (zhēnshù)** = argument / number ($x$) — "the real number"，即取对数的对象
-- **对数值 / 指数** = logarithm value ($y$)
-
-两个特殊底要记牢：**常用对数 $\lg x = \log_{10} x$**（十进制），**自然对数 $\ln x = \log_e x$**（以 $e$ 为底，微积分专用）。中国教材用 $\lg$，英国/国际教材更多用 $\log$（无下标默认十为底）。
+---
 
 ## Notation — three log symbols you will meet
 
@@ -292,7 +289,7 @@ There is *no* simplification for $\log(a+b)$. You cannot pull the sum apart. Num
 
 ### Logarithmic scales
 
-The human ear, eye, and earthquake sensors all respond to stimuli on a *log* scale, not a linear one. That's why we measure sound in **decibels** ($10 \log_{10}$ of the intensity ratio), earthquakes on the **Richter scale** (base-$10$ log of amplitude), and stellar brightness on a log magnitude scale. Doubling a logarithm-scale value means the underlying physical quantity grew by a constant **factor**, not a constant amount.
+The human ear, eye, and earthquake sensors all respond to stimuli on a *log* scale, not a linear one. That's why we measure sound in **decibels** ($10 \log_{10}$ of the intensity ratio), earthquakes on the **Richter scale** (base-$10$ log of amplitude), and stellar brightness on a log magnitude scale. Adding a constant step to a logarithm-scale value means the underlying physical quantity grew by a constant **factor**, not a constant amount.
 
 Linear instincts badly mislead on log scales: a magnitude-8 earthquake is not "twice as strong" as magnitude 4. It's $10^4 = 10{,}000$ times stronger in amplitude, and releases roughly $32^4 \approx 10^6$ times more energy.
 
@@ -324,7 +321,7 @@ $$I(p) = -\log_2 p \text{ bits.}$$
 
 If something was certain ($p = 1$), learning it gives zero bits of information. If something had probability $1/2$, learning it gives one bit. Probability $1/8$ → three bits. This is why $\log_2$ shows up so often in computer science — it measures "how many yes/no questions worth of information is this?"
 
-The full story — Shannon's 1948 paper founding information theory, the formula for **entropy** $H = -\sum p_i \log_2 p_i$, the channel capacity theorem behind every WiFi / 5G speed limit, and how all of it connects to data compression and AI — deserves its own deep card. See **Information Theory** *(not yet released)*.
+The full story — Shannon's 1948 paper founding information theory, the formula for **entropy** $H = -\sum p_i \log_2 p_i$, the channel capacity theorem behind every WiFi / 5G speed limit, and how all of it connects to data compression and AI — deserves its own deep card. See [[Information Theory]].
 
 ### The Prime Number Theorem
 

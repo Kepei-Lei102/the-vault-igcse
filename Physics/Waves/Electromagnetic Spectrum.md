@@ -1,5 +1,7 @@
 ---
 chinese: 电磁波谱 (diàncí bōpǔ)
+aliases:
+  - 电磁波谱
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Maxwell's Equations]]"
@@ -205,7 +207,7 @@ In the first case the receiver recognises each symbol and emits a fresh clean si
 
 An analogue amplifier amplifies the signal and the accumulated noise together. Digital regeneration can prevent small amplitude errors accumulating over successive links, extending the useful communication range. Error detection and correction can add protection, but digital does not mean infallible.
 
-Digital systems can support high data rates through efficient coding, modulation and multiplexing. The engineering limits still include **bandwidth** (the frequency interval available) and signal-to-noise ratio. A higher carrier frequency is not itself a bit rate, and writing a sound in binary does not automatically make its transmission faster. **Information Theory** *(not yet released)* explains that limit; **Error Detection and Correction** *(not yet released)* explains how a receiver can notice corrupted data.
+Digital systems can support high data rates through efficient coding, modulation and multiplexing. The engineering limits still include **bandwidth** (the frequency interval available) and signal-to-noise ratio. A higher carrier frequency is not itself a bit rate, and writing a sound in binary does not automatically make its transmission faster. [[Information Theory]] explains that limit; [[Error Detection and Correction]] explains how a receiver can notice corrupted data.
 
 ## Harmful effects — separate photon energy from total exposure
 
@@ -320,7 +322,7 @@ The CED explicitly says **exact wavelength ranges are not required**. Polarisati
 - **Parents:** [[Progressive Waves]] supplies $v=f\lambda$; [[Maxwell's Equations]] explains why one field theory covers the whole spectrum; [[Superposition and Interference]] and [[Diffraction]] explain how wavelengths can be separated and measured.
 - **Next:** [[Polarisation]] — select a direction of electric-field oscillation rather than a wavelength.
 - **Quantum bridge:** [[Wave-Particle Duality]] gives $E_\gamma=hf$; [[Energy Levels and Line Spectra]] connects selected photon energies to atomic transitions; [[Nuclear Physics]] supplies nuclear gamma sources.
-- **Information bridge:** [[Sound Encoding]] turns sound into samples and bits; **Error Detection and Correction** *(not yet released)* and **Information Theory** *(not yet released)* explain corruption, redundancy and capacity.
+- **Information bridge:** [[Sound Encoding]] turns sound into samples and bits; [[Error Detection and Correction]] and [[Information Theory]] explain corruption, redundancy and capacity.
 - **Astronomy bridge:** [[Doppler Effect]] uses shifts in a spectrum to reveal motion.
 
 ---

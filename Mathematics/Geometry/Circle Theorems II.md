@@ -1,5 +1,7 @@
 ---
 chinese: 圆定理（二）(yuán dìnglǐ èr)
+aliases:
+  - 圆定理（二）
 prerequisites:
   - "[[Circle Vocabulary (Vocab)]]"
   - "[[Circle Theorems I]]"
@@ -9,7 +11,6 @@ prerequisites:
   - "[[Congruence]]"
 leads_to:
   - "[[Geometrical Proof]]"
-  - "[[Similarity]]"
   - "[[Coordinate Geometry of the Circle]]"
 tags:
   - subject/mathematics

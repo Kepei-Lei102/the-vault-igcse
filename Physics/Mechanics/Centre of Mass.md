@@ -1,5 +1,7 @@
 ---
 chinese: 质心 (zhìxīn)
+aliases:
+  - 质心
 prerequisites:
   - "[[Forces and Equilibrium]]"
   - "[[Linear Momentum]]"
@@ -11,6 +13,7 @@ leads_to:
   - "[[Moment of Inertia]]"
   - "[[The Kinetic Chain]]"
   - "[[The Spine Under Load]]"
+  - "[[Exoplanets]]"
 tags:
   - subject/physics
   - subject/mathematics
@@ -37,7 +40,11 @@ tags:
 
 ## 中文锚点
 
-只要你练过任何一项运动，教练一定朝你喊过那三个字："重心放低！"防守时蹲低，起跑时前倾，过弯时压低身体——为什么"低"就是稳？**质心**就是答案的主角：它是整个身体"按质量加权的平均位置"——每块质量乘以它的位置，加起来，除以总质量。站直时，人的质心大约在肚脐附近；一蹲下，它跟着降。而"稳"的判据只有一条：**从质心竖直向下画的重力作用线，必须落在支撑面之内**——你脚下的那块"地盘"。质心越低，同样的推搡和倾斜里，作用线越不容易跑出地盘，所以蹲低的防守者更难被推倒；柔道和摔跤的整套学问，就是把对手的质心"请"出他的支撑面，同时守住自己的。走路其实是**可控的翻倒**：每一步都故意让质心越出支撑脚的地盘，再用新落地的脚接住它。跳高的背越式最妙：身体反弓着过杆，**质心可以从杆底下钻过去**——身体的每一部分都过了杆，质心却没有。是的，质心不必在身体内部：甜甜圈的质心就在洞里。这一切背后有一条定理撑腰：**质心的运动，就像一个质量为 $M$ 的质点、只受外力**——内力全被牛顿第三定律成对抵消。所以锤子翻着跟头飞，质心照样画出干净的抛物线；烟花在空中炸开，碎片四散，碎片们的质心仍沿原来的抛物线走完全程。找质心有四招，从便宜到贵：**对称性**（免费——均匀矩形的质心就在正中）、**标准结果**（三角形在中线上离顶点 $\tfrac23$ 处）、**组合体**（切成几块，列表取矩）、**挖去法**（挖掉的那块按"负面积"记，同一张表照用）。斜坡上还有一场比赛：作用线先跑出底面就**翻倒**（$\tan\theta = w/H$），摩擦先撑不住就**滑动**（$\tan\theta = \mu$）——又高又窄的先翻，又矮又宽的先滑，SUV 比跑车容易侧翻，道理全在这。
+打篮球防守、或者在柔道垫上跟人缠斗时，教练总会冲你喊那句「重心放低！」：**质心**是全身各处按质量加权算出来的平均位置，人能不能站稳只看一条几何判据——从质心竖直往下画的重力作用线，还落不落在两脚围成的**支撑面**里。蹲低身子把质心压下去，同样挨一记侧向推撞，身体得歪得更厉害，重力作用线才会被推出鞋底边缘，人自然稳如磐石；平时走路其实就是一步步故意让质心越出脚下那块支撑面、再迈另一只脚接住的「可控前倾」，而背越式跳高运动员反弓身体过杆时，身体从头到脚一节一节地越过了横杆，质心却聪明地从杆底下钻了过去。
+
+---
+
+## Key Vocabulary · 术语对照
 
 | English | 中文 | one-line meaning |
 |---|---|---|
@@ -51,6 +58,8 @@ tags:
 | topple | 翻倒 | rotate about a base edge when the weight-line escapes the base |
 | base of support | 支撑面 | the footprint the weight-line must stay inside |
 | suspend | 悬挂 | hang from a point — the centre of mass settles directly below |
+
+---
 
 ## The problem, before the tool
 
@@ -284,7 +293,7 @@ They are different physics with different equations: sliding is $\sum F$ with fr
 
 ### 4. "You need gravity to have a centre of mass"
 
-The centre of *mass* is defined by mass and position alone — a body in deep space, weightless, still has one, and the theorem $M\ddot{\mathbf{R}} = \mathbf{F}_{\text{ext}}$ is what makes spacecraft attitude control possible. The centre of *gravity* is the gravitational twin, and it needs a field to exist. In a uniform field they coincide, which is why the words get used interchangeably at A-Level; in a strongly varying field they separate, and the object that is *technically* orbiting is the centre of mass.
+The centre of *mass* is defined by mass and position alone — a body in deep space, weightless, still has one, and the theorem $M\frac{d^2\mathbf{R}}{dt^2} = \mathbf{F}_{\text{ext}}$ is what makes spacecraft attitude control possible. The centre of *gravity* is the gravitational twin, and it needs a field to exist. In a uniform field they coincide, which is why the words get used interchangeably at A-Level; in a strongly varying field they separate, and the object that is *technically* orbiting is the centre of mass.
 
 ### 5. "Adding a heavy base is the same as widening the base"
 
@@ -296,7 +305,7 @@ Both improve stability, but through different terms. Widening raises $w$; adding
 > Recall that [[Arc Length and Surfaces of Revolution]] computes what you get by rotating a curve or region about an axis. Pappus of Alexandria found, in the fourth century, that the answer is available from the centroid alone: rotating a plane region of area $A$ whose centroid is at distance $\bar{R}$ from the axis sweeps a solid of volume $V = 2\pi \bar{R} A$, and rotating a curve of length $L$ sweeps a surface of area $S = 2\pi\bar{R}L$. *The centroid travels a circle, and the shape is simply dragged along it.* The volume of a torus falls out in one line: a disc of radius $r$ with its centre $R$ from the axis gives $V = 2\pi R \cdot \pi r^2 = 2\pi^2 R r^2$. Read backwards, the theorems compute centroids from known volumes — which is one of the tidiest ways to derive the semicircle's $4r/3\pi$.
 
 > [!info] The centre-of-mass frame
-> Because $M\dot{\mathbf{R}}$ is the total momentum, an observer riding along with the centre of mass sees **zero total momentum** — always. Collisions analysed in that frame become symmetric and much easier: two objects approach, and whatever happens, their momenta stay equal and opposite. Particle physicists live in this frame; the "centre-of-mass energy" quoted for a collider ($13.6$ TeV at the LHC) is the energy available in it, and it is the number that decides which particles can be created. It is also the cleanest way to see why a perfectly inelastic collision cannot destroy *all* kinetic energy unless the total momentum is zero — [[Linear Momentum]]'s energy audit, viewed from the right seat.
+> Because $M\frac{d\mathbf{R}}{dt}$ is the total momentum, an observer riding along with the centre of mass sees **zero total momentum** — always. Collisions analysed in that frame become symmetric and much easier: two objects approach, and whatever happens, their momenta stay equal and opposite. Particle physicists live in this frame; the "centre-of-mass energy" quoted for a collider ($13.6$ TeV at the LHC) is the energy available in it, and it is the number that decides which particles can be created. It is also the cleanest way to see why a perfectly inelastic collision cannot destroy *all* kinetic energy unless the total momentum is zero — [[Linear Momentum]]'s energy audit, viewed from the right seat.
 
 > [!info] When the two centres really do separate
 > A satellite in orbit is stretched by gravity: the near side is pulled harder than the far side, so the centre of gravity sits very slightly *below* the centre of mass. The mismatch produces a genuine torque — the **gravity-gradient** — that tends to align a long satellite with its long axis pointing at the planet, and engineers use it as free, fuel-less attitude stabilisation. The same effect over geological time is why the Moon keeps one face toward Earth. At laboratory scale the separation is unmeasurable; at orbital scale it flies spacecraft.
@@ -310,7 +319,7 @@ The row's own words, and where each lands on this card: calculate the **moment o
 Question shape, from the recent papers used above: a "show that" for one piece's centre of mass (3 marks), then the composite table for the whole shape, then an inequality or a critical value from a toppling condition. The mark schemes award the moments equation itself — "all terms present, all terms dimensionally correct" — so **write the equation before simplifying anything**, and set out the pieces as a table; the published schemes do.
 
 > [!tip] Formula-sheet status — unusually generous
-> MF19 prints **all six** standard centres of mass (triangular lamina, solid hemisphere, hemispherical shell, circular arc, circular sector, solid cone/pyramid), and the syllabus adds that their proofs are not required. Nothing about composite bodies, toppling or sliding is given. So the memorisation budget for this topic is nearly zero and the practice budget is everything: you are being examined on *assembling* known pieces, not on recalling them. Full audit: [[MF19 Reference (9709)]].
+> MF19 prints **all six** standard centres of mass (triangular lamina, solid hemisphere, hemispherical shell, circular arc, circular sector, solid cone/pyramid), and the syllabus adds that their proofs are not required. Nothing about composite bodies, toppling or sliding is given. So the memorisation budget for this topic is nearly zero and the practice budget is everything: you are being examined on *assembling* known pieces, not on recalling them. Full audit: [[MF19 Reference (9231)]].
 
 ### Edexcel IAL — M2
 
@@ -333,11 +342,11 @@ Both courses open their dynamics unit with *Systems and Center of Mass*, and bot
 ## Connections
 
 - **Builds on:** [[Torque]] — the moments machinery this card reuses with mass in place of force, and the source of the $\sum m_i x_i$ form; [[Forces and Equilibrium]] — the two equilibrium conditions and the qualitative weight-line-inside-the-base test that §"Toppling or sliding" turns quantitative; [[Newton's Laws of Motion]] — N3 is what kills the internal forces in the theorem; [[Integration]] — the continuous case.
-- **Builds on (momentum side):** [[Linear Momentum]] — total momentum is $M\dot{\mathbf{R}}$, so the centre of mass is the point whose motion *is* the system's momentum; that card reserved this one.
-- **Pays off in:** [[Projectile Motion]] — the parabola belongs to the centre of mass, which is why a tumbling object still obeys it; [[SUVAT]] and every other card that ever said "model the object as a particle"; [[Linear Momentum]] — total momentum is $M\dot{\mathbf{R}}$, and the centre-of-mass frame is where collisions simplify.
+- **Builds on (momentum side):** [[Linear Momentum]] — total momentum is $M\frac{d\mathbf{R}}{dt}$, so the centre of mass is the point whose motion *is* the system's momentum.
+- **Pays off in:** [[Projectile Motion]] — the parabola belongs to the centre of mass, which is why a tumbling object still obeys it; [[SUVAT]] and every other card that ever said "model the object as a particle"; [[Linear Momentum]] — total momentum is $M\frac{d\mathbf{R}}{dt}$, and the centre-of-mass frame is where collisions simplify.
 - **Leads to:** [[Moment of Inertia]] — rotation is measured *about* the centre of mass, and the parallel-axis theorem is stated relative to it; [[Angular Momentum]] — the clean split of motion into centre-of-mass translation plus rotation about it.
 - **Kindred:** [[Gravitational Fields]] — the two-body barycentre and why a point mass was a legitimate model in the first place; [[Braking Systems]] — weight transfer and rollover, both governed by centre-of-mass height; [[Arc Length and Surfaces of Revolution]] — Pappus's theorems, where the centroid computes volumes.
-- **For 9231 students:** [[MF19 Reference (9709)]] — which of this card's results are printed on the exam sheet (all six standard bodies) versus which must be assembled.
+- **For 9231 students:** [[MF19 Reference (9231)]] — which of this card's results are printed on the exam sheet (all six standard bodies) versus which must be assembled.
 
 ## LaTeX Reference
 

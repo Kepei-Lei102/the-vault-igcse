@@ -3,10 +3,12 @@ chinese: 反射与折射 (fǎnshè yǔ zhéshè)
 aliases:
   - Snell's Law
   - Total Internal Reflection
+  - 反射与折射
 prerequisites:
   - "[[Progressive Waves]]"
 leads_to:
   - "[[Lenses and Image Formation]]"
+  - "[[Curved Mirrors]]"
 teach_together:
   - "[[Ibn al-Haytham and the Question of Seeing]]"
   - "[[Polarisation]]"
@@ -294,7 +296,7 @@ The inspected **Cambridge 9702** syllabus does not prescribe a dedicated geometr
 - **Builds on:** [[Progressive Waves]] — wavefronts, $v=f\lambda$ and the boundary frequency invariant.
 - **Teach together:** [[Polarisation]] — reflected intensity depends on the field's orientation, not just Snell's direction.
 - **Light as a wave:** [[Diffraction]] and [[Superposition and Interference]] — where a ray-only picture stops being enough.
-- **Technology:** [[Electromagnetic Spectrum]] — optical communication; **Networks** *(not yet released)* — the data carried by a physical link.
+- **Technology:** [[Electromagnetic Spectrum]] — optical communication; [[Networks]] — the data carried by a physical link.
 - **Mathematics:** [[Trigonometric Ratios]] — normals turn a physical direction question into sine ratios; [[Differentiation]] — stationary travel time.
 - **Energy:** [[Energy Levels and Line Spectra]] — frequencies emitted by sources versus colours separated by a prism.
 

@@ -1,5 +1,7 @@
 ---
 chinese: 积分夹逼 (jīfēn jiābī)
+aliases:
+  - 积分夹逼
 prerequisites:
   - "[[Integration]]"
   - "[[Summation of Series]]"
@@ -89,7 +91,7 @@ $$\sum_{r=1}^{n} \frac1r \;\geq\; \int_1^{n+1} \frac{dx}{x} = \ln(n+1), \qquad\t
 Two payoffs, one small and one famous. The exam one: numerical bounds on an unsummable sum ("show that the sum of the first million reciprocals lies between $13.8$ and $14.9$"). The famous one: since $\ln(n+1) \to \infty$, **the harmonic series diverges** — it grows without bound, but only like $\ln n$: glacially. The trap doesn't just bound the sum; it reveals the sum's whole personality.
 
 > [!info] Beyond syllabus — $\ln(n!)$ and why sorting costs $n \log n$
-> Trap $\ln(n!) = \sum_{r=1}^n \ln r$ (increasing $f$) between $\int_1^n \ln x\, dx$ and its shifted twin, and out falls $\ln(n!) \approx n\ln n - n$ — the heart of **Stirling's approximation**. Now the payoff: a comparison sort must distinguish all $n!$ possible orderings, and each comparison answers one yes/no question, so at least $\log_2(n!)$ comparisons are unavoidable — and by this trap $\log_2(n!) = \Theta(n\log n)$. The "comparison-sort floor" that **Big-O Notation** *(not yet released)* tables and **Sorting** *(not yet released)* lives under is *these rectangles, run on logarithms*. One picture, from FP2 to the reason your database index exists.
+> Trap $\ln(n!) = \sum_{r=1}^n \ln r$ (increasing $f$) between $\int_1^n \ln x\, dx$ and its shifted twin, and out falls $\ln(n!) \approx n\ln n - n$ — the heart of **Stirling's approximation**. Now the payoff: a comparison sort must distinguish all $n!$ possible orderings, and each comparison answers one yes/no question, so at least $\log_2(n!)$ comparisons are unavoidable — and by this trap $\log_2(n!) = \Theta(n\log n)$. The "comparison-sort floor" that [[Big-O Notation]] tables and [[Sorting]] lives under is *these rectangles, run on logarithms*. One picture, from FP2 to the reason your database index exists.
 
 ## The width-to-zero limit — sums that become integrals
 
@@ -138,7 +140,7 @@ Not on Cambridge 9709 or OxAQA 9660 (definite integrals arrive there fully forme
 
 - **Parent:** [[Integration]] — the width-to-zero limit *is* the definition of the definite integral; this topic is that definition kept alive as a working tool.
 - **Machinery:** [[Summation of Series]] — supplies $\sum r$, $\sum r^2$ for the squeeze direction; the trap repays it with bounds for the sums that have no closed form.
-- **Application:** **Big-O Notation** *(not yet released)* and **Sorting** *(not yet released)* — the $n\log n$ lower bound on comparison sorting is $\ln(n!)$ trapped by these rectangles.
+- **Application:** [[Big-O Notation]] and [[Sorting]] — the $n\log n$ lower bound on comparison sorting is $\ln(n!)$ trapped by these rectangles.
 - **Kinship:** [[Squeeze Theorem]] — the same trap-the-unknown-between-two-knowns instinct, here built out of rectangles; the $n \to \infty$ collapse of the two staircases *is* a squeeze-theorem finish.
 - **For 9231 students:** [[MF19 Reference (9231)]] — $\sum r$, $\sum r^2$, $\sum r^3$ are on the sheet; the picture is not.
 

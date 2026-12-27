@@ -1,5 +1,7 @@
 ---
 chinese: 空间平面 (kōngjiān píngmiàn)
+aliases:
+  - 空间平面
 prerequisites:
   - "[[3D Vectors and the Scalar Product]]"
   - "[[Vector Equations of Lines]]"

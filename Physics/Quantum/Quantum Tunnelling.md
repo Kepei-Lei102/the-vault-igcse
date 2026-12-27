@@ -3,6 +3,7 @@ chinese: 量子隧穿 (liàngzǐ suìchuān)
 aliases:
   - Quantum Tunneling
   - Barrier Penetration
+  - 量子隧穿
 prerequisites:
   - "[[Quantum States and the Schrödinger Equation]]"
   - "[[Second-Order Differential Equations]]"
@@ -241,7 +242,7 @@ This answers the apparent paradox: **the electron tunnels in under one barrier p
 
 Two distinguishable threshold ranges encode one bit. Four, eight and sixteen ranges encode two, three and four bits respectively—MLC, TLC and QLC in common NAND terminology. More ranges squeeze the margins between decisions, so charge drift and noise become harder to tolerate. [KIOXIA: multi-level cells](https://www.kioxia.com/en-jp/rd/technology/multi-level-cell.html)
 
-Program/erase stress creates defects in the dielectrics and interfaces. Those defects can alter thresholds and leakage paths; intentional storage traps are not the same thing as unwanted damage in the tunnel dielectric. Wear levelling spreads writes, while **Error Detection and Correction** *(not yet released)* helps recover data from imperfect readings. Retention depends on temperature, wear and device design, not one universal number of years. [KIOXIA's reliability handbook, §2-1-7](https://www.kioxia.com/content/dam/kioxia/en-jp/about/asset/reliability-handbook-e.pdf)
+Program/erase stress creates defects in the dielectrics and interfaces. Those defects can alter thresholds and leakage paths; intentional storage traps are not the same thing as unwanted damage in the tunnel dielectric. Wear levelling spreads writes, while [[Error Detection and Correction]] helps recover data from imperfect readings. Retention depends on temperature, wear and device design, not one universal number of years. [KIOXIA's reliability handbook, §2-1-7](https://www.kioxia.com/content/dam/kioxia/en-jp/about/asset/reliability-handbook-e.pdf)
 
 ## 7. A microscope made from the same sensitivity
 
@@ -328,7 +329,7 @@ AP Physics 2 Unit 15 examines related quantum, atomic and nuclear ideas, but doe
 
 ### Computer Science connection
 
-Cambridge **0478 §3.3** explicitly names control gates and floating gates in its solid-state storage guidance; **9618 §3.1** requires principal operations of solid-state flash memory. **IB CS 2027 A1.1.7** asks for secondary-storage devices and suitable uses. Those requirements are taught in **Secondary Storage** *(not yet released)*; the Schrödinger derivation is not required by them. AP CSA does not examine flash hardware.
+Cambridge **0478 §3.3** explicitly names control gates and floating gates in its solid-state storage guidance; **9618 §3.1** requires principal operations of solid-state flash memory. **IB CS 2027 A1.1.7** asks for secondary-storage devices and suitable uses. Those requirements are taught in [[Secondary Storage]]; the Schrödinger derivation is not required by them. AP CSA does not examine flash hardware.
 
 **Formula status:** none of the barrier formulas above is a prescribed school formula to memorise for the named courses. Both worked examples are original model problems, not past-paper questions.
 
@@ -337,7 +338,7 @@ Cambridge **0478 §3.3** explicitly names control gates and floating gates in it
 - **Foundation:** [[Quantum States and the Schrödinger Equation]] — amplitude, density and conserved probability.
 - **Mathematics:** [[Second-Order Differential Equations]] — oscillations and exponentials; [[Hyperbolic Functions]] — their compact notation.
 - **Energy:** [[Energy Levels and Line Spectra]] — energy scales; [[Electric Potential]] — how applied voltage changes electron potential energy; [[Capacitors]] — dielectric coupling.
-- **Working devices:** **Secondary Storage** *(not yet released)* — flash cells and controllers; **Error Detection and Correction** *(not yet released)* — recovering information from imperfect hardware; **The Modern CPU vs the Textbook Model** *(not yet released)* — physical limits beyond the logical model.
+- **Working devices:** [[Secondary Storage]] — flash cells and controllers; [[Error Detection and Correction]] — recovering information from imperfect hardware; **The Modern CPU vs the Textbook Model** *(not yet released)* — physical limits beyond the logical model.
 - **Nuclei and stars:** [[Nuclear Physics]], [[Stellar Evolution]] — escape and fusion through Coulomb barriers.
 - **Microscopy:** [NIST: manipulating atoms with an STM](https://www.nist.gov/programs-projects/atom-manipulation-scanning-tunneling-microscope) — the same distance-sensitive interaction used as a tool.
 

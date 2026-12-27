@@ -1,5 +1,7 @@
 ---
 chinese: 角动量 (jiǎo dòngliàng)
+aliases:
+  - 角动量
 prerequisites:
   - "[[Torque]]"
   - "[[Moment of Inertia]]"
@@ -71,11 +73,9 @@ The headline is the conservation law. With no external torque, $L = I\omega$ sta
 
 ### 中文锚点
 
-**角动量**（jiǎo dòngliàng）：转动版的动量。粒子 $\mathbf{L} = \mathbf{r}\times\mathbf{p}$；刚体绕定轴 $\mathbf{L} = I\boldsymbol{\omega}$。
+坐在能自由转动的办公转椅上，双手平举两本厚字典，先轻轻推自己一把让椅子转起来，然后猛地把字典收拢抱到胸前：明明没人碰你、没人再给你加力，转椅却立刻越转越快！只要外界不施加力矩——不管是帮你转还是拦你转——系统的**角动量** $L = I\omega$ 就守恒；把字典往胸前收、贴近转轴，质量分布离轴更近，转动惯量 $I$ 大幅缩小，角速度 $\omega$ 就只能成倍涨上去，把乘积补回来——花样滑冰选手收臂急转、跳水运动员空中抱膝翻腾、大质量恒星坍缩成高速自转的中子星（脉冲星），讲的全是同一条守恒律。
 
-转动版牛顿第二定律最本质的形式是 $\boldsymbol{\tau} = \dfrac{d\mathbf{L}}{dt}$。**无外力矩时，$L$ 守恒**（jiǎo dòngliàng shǒuhéng）。
-
-核心直觉：因为 $L = I\omega$，外力矩为零时 $I\omega$ 不变——所以**收缩质量分布（$I$ 减小）会让转速 $\omega$ 增大**。花样滑冰收手臂、跳水团身、恒星塌缩成脉冲星，都是同一句话。平动 $p = mv$ ↔ 转动 $L = I\omega$；$\mathbf{F} = d\mathbf{p}/dt$ ↔ $\boldsymbol{\tau} = d\mathbf{L}/dt$；动量守恒（无外力）↔ 角动量守恒（无外力矩）。
+---
 
 ## The analogy, completed
 
@@ -128,7 +128,7 @@ $$\boldsymbol{\tau}_{\text{ext}} = \mathbf{0} \;\Longrightarrow\; \mathbf{L} = \
 
 For a body that rearranges its own mass about a fixed axis, this reads $I_1\omega_1 = I_2\omega_2$. Because $L$ is fixed, **shrinking $I$ forces $\omega$ up** — the figure skater, the tucking diver, and the star that collapses into a millisecond-period pulsar are the same equation at three scales. It is *internal* rearrangement: the skater's muscles supply no external torque, so $L$ can't change, only its split between $I$ and $\omega$.
 
-![[angular-momentum-skater.png]]
+![[angular-momentum-skater.webp]]
 *Conservation in one picture. Arms out, the skater has a large moment of inertia $I_1$ and turns slowly at $\omega_1$. Pulling the arms in drops the moment of inertia to $I_2 < I_1$; with no external torque, $L = I\omega$ can't change, so the spin rate jumps to $\omega_2 = (I_1/I_2)\,\omega_1$. Same $L$, traded between $I$ and $\omega$.*
 
 ### 4. Angular impulse

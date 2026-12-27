@@ -1,5 +1,7 @@
 ---
 chinese: 联立方程 (liánlì fāngchéng)
+aliases:
+  - 联立方程
 prerequisites:
   - "[[Linear Equations (Vocab)]]"
   - "[[Equation of a Straight Line (Vocab)]]"

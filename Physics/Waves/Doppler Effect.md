@@ -1,5 +1,7 @@
 ---
 chinese: 多普勒效应 (duōpǔlè xiàoyìng)
+aliases:
+  - 多普勒效应
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Energy Levels and Line Spectra]]"
@@ -7,6 +9,7 @@ prerequisites:
 leads_to:
   - "[[Special Relativity]]"
   - "[[Hubble's Law and the Expanding Universe]]"
+  - "[[Exoplanets]]"
 teach_together:
   - "[[Ultrasound]]"
 tags:

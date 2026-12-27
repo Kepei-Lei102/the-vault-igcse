@@ -1,5 +1,7 @@
 ---
-chinese: "学习即验证 (xuéxí jí yànzhèng) — 会检查，比会做重要"
+chinese: 学习即验证 (xuéxí jí yànzhèng) — 会检查，比会做重要
+aliases:
+  - 学习即验证 (xuéxí jí yànzhèng) — 会检查，比会做重要
 prerequisites:
   - "[[Four Colour Theorem]]"
   - "[[The Feynman Technique]]"
@@ -40,9 +42,7 @@ This card makes three claims. **Checking is a different skill from producing, an
 
 ### 中文锚点
 
-**学习即验证 (xuéxí jí yànzhèng)** = 当机器随时能给出答案，人真正要学的不是**做出**答案，而是**判断答案对不对**。
-
-一个毕业十年的工程师早就不会分部积分了，可你把一份解答递给她，三十秒内她就能说出错在哪：**单位对不上**、**符号反了**、阻尼取零时**退化不成**已知的公式。她忘掉的是配方，留下的是要紧的东西。这张卡的三个主张：第一，**检查和做题是两种不同的本事，而且检查通常便宜得多**——这有定理撑腰：一个数独填起来要几万步，验一遍只要扫一眼；一个 23 位数分解要将近一秒，验证一对因数只要零点几微秒（这张卡真的实测过）。第二，检查有自己的**工具箱**，一架从便宜到贵的梯子：先看单位和量纲，再看符号和数量级，再让参数取 0 或无穷看公式是否退化为已知情形，再数约束、代回原题、换一条路、干脆模拟一遍——大多数错误在头三级就死了，代价只是瞥一眼。第三，验证最典型的失败是**点头的检查员**：机器给的答案看起来太像对的，于是检查变成了走过场。费曼说过，**第一条原则是不要骗自己，而最容易被你骗的人就是你自己**。所以要向机器要的不是结论，而是**可以核对的证据**——代入、单位、极限——然后自己核对。
+一位毕业十年的工程师，早就把难缠的积分怎么手算忘光了；可你把一份现成解答——不管是实习生写的还是人工智能生成的——递到她面前，她扫上三十秒就能指着一行说「错了：两边量纲对不上、正负号反了、把摩擦设成零居然还原不出自由落体」。找出一份答案往往要绕上万步，**核对答案**却便宜得多，手上有一整套从省力到费力的核查手段（先查单位和符号，再代入零和无穷看极端情形，最后代回原方程）。在机器一秒钟就能吐出漂亮长篇解答的今天，最危险的陷阱就是当一个只会盖章点头的橡皮图章式检查员——向任何答案索要可核对的证据，并亲手把那几招验一遍，才是别人拿不走的真本事。
 
 ---
 
@@ -56,13 +56,13 @@ Start with the fact that makes the whole card possible. Take any hard puzzle —
 
 *Three tasks, each timed both ways. Recovering two primes from their 23-digit product takes the best general algorithm most of a second; confirming a claimed pair takes a third of a microsecond, three million times less. Signing a message needs the 512-bit private exponent; verifying the signature needs the public exponent 65537 and is thirty times faster, and a signature one bit off is refused. Solving the sudoku takes 37 000 trial placements; checking the filled grid takes 27 comparisons of sorted rows, and a grid with two cells swapped is refused.*
 
-The second pair is the one the world runs on. A digital signature is an answer that *only* the key-holder can produce and *anyone* can check — the verifier needs no secret, no skill, no idea how the signature was made, and can still refuse a forgery with certainty. Every software update, every bank login and every certificate in the **Encryption** *(not yet released)* card rests on that split between producing and checking being a one-way door.
+The second pair is the one the world runs on. A digital signature is an answer that *only* the key-holder can produce and *anyone* can check — the verifier needs no secret, no skill, no idea how the signature was made, and can still refuse a forgery with certainty. Every software update, every bank login and every certificate in the [[Encryption]] card rests on that split between producing and checking being a one-way door.
 
 Mathematics discovered the same door from the inside. When Appel and Haken proved the Four Colour Theorem in 1976, the proof ran to hundreds of pages of case analysis and a thousand hours of computer time, and the mathematical world was uneasy: no human could *check* it. The resolution, in 2005, was not a shorter proof. It was a **smaller checker**: Gonthier rebuilt the proof inside Coq, whose trusted kernel is a few thousand lines that a careful reader can audit in a week, and the kernel confirmed every step. That principle — make the *checker* small and trusted, and let the *prover* be as large and clever as it likes — is the de Bruijn criterion, and it is the design of every proof assistant since ([[Hilbert vs Brouwer]] tells where the kernels' logic came from). Notice what it says about learning: the mathematician of 2005 did not need to be able to *produce* a four-colour proof. She needed to trust a checker she could read.
 
 The oldest verification technology is older than any of this, and it is in a ledger.
 
-![[learning-as-verification-pacioli-comic.png|720]]
+![[learning-as-verification-pacioli-comic.webp|720]]
 
 *Venice, 1494. Luca Pacioli's* Summa *printed the method Venetian merchants had used for a century: every transaction entered **twice**, as a debit in one account and a credit in another, so that the two columns must always sum to the same total. The trial balance does not know what the business did. It knows only that if the books disagree, somebody made a mistake — and it catches it without anyone re-doing a single transaction. Double-entry bookkeeping is the check digit of Part IV, five hundred years early.*
 
@@ -128,7 +128,7 @@ The lesson for the learner is to build the check in at the moment of producing. 
 
 Every verification system has one failure mode, and it is not a wrong check. It is a check that is *not run*, because the answer looked right. The pilots who watched the autopilot fly into the ground had instruments that would have told them; the field is called **automation complacency**, and its central finding is that the better the machine, the less the human looks. An answer from a fluent model has the same property: it arrives formatted, confident and plausible, and plausibility is precisely what a verifier must not accept as evidence.
 
-![[learning-as-verification-units-comic.png|720]]
+![[learning-as-verification-units-comic.webp|720]]
 
 *The machine did the work; she does the checking. The ruler against the screen is rung 1 — and the see-saw with a metre on one side and a stopwatch on the other is what she found.*
 
@@ -175,7 +175,7 @@ Feynman's rule for scientists, from the 1974 lecture on cargo-cult science, is t
 - **Children:**
    - [[Credit Is the Currency]] — a promise becomes currency when it is *verified* to have come true; the ledger of Part I is where credit was first kept.
 
-- **Cross-domain:** **Encryption** *(not yet released)* — the digital signature as producing-versus-checking made into infrastructure; [[Physical Quantities and Units]] — rung 1 and the Mars Climate Orbiter; [[Kirchhoff's Laws]] — the loop count as a rung-4 check; [[Resonance]] — rungs 3, 6 and 7 all run on one formula; [[Hilbert vs Brouwer]] — where the small trusted kernel got its logic; **Program Design** *(not yet released)* — testing as the software profession's ladder; [[Compression Is Intelligence]] — the sibling: that card says understanding is *prediction*, this one says the retained skill is *checking*, and a good predictor is the cheapest verifier there is.
+- **Cross-domain:** [[Encryption]] — the digital signature as producing-versus-checking made into infrastructure; [[Physical Quantities and Units]] — rung 1 and the Mars Climate Orbiter; [[Kirchhoff's Laws]] — the loop count as a rung-4 check; [[Resonance]] — rungs 3, 6 and 7 all run on one formula; [[Hilbert vs Brouwer]] — where the small trusted kernel got its logic; [[Program Design]] — testing as the software profession's ladder; [[Compression Is Intelligence]] — the sibling: that card says understanding is *prediction*, this one says the retained skill is *checking*, and a good predictor is the cheapest verifier there is.
 
 - **Misconception traps cleared:** verifying is redoing; if I can check it I could have done it; AI removes the need to understand; confident answers are probably right; a check that always passes is reassuring; verification is for exams.
 - **Leads to:** [[You Are a Reinforcement Learner]] — the task's own signal as the one reward that cannot lie, and what to do when an institution's signal is broken.

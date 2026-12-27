@@ -5,6 +5,7 @@ aliases:
   - Schrödinger Equation
   - Wavefunction
   - Particle in a Box
+  - 量子态与薛定谔方程
 prerequisites:
   - "[[Wave-Particle Duality]]"
   - "[[Stationary Waves]]"
@@ -340,7 +341,7 @@ This is a university-level companion; no new school-syllabus outcome is claimed.
 - **Boundary conditions:** [[Stationary Waves]] — modes; [[Second-Order Differential Equations]] — oscillatory and exponential solutions.
 - **Mathematical language:** [[Complex Numbers]], [[Integration]], [[Eigenvalues and Eigenvectors]], [[Fourier Series]], [[Fourier Transform]].
 - **Probability:** [[Probability Basics]], [[Continuous Random Variables]] — outcomes, density and interval probability.
-- **Applications:** [[Energy Levels and Line Spectra]] — atomic lines and semiconductor bands; **Secondary Storage** *(not yet released)* — flash-memory barriers.
+- **Applications:** [[Energy Levels and Line Spectra]] — atomic lines and semiconductor bands; [[Secondary Storage]] — flash-memory barriers.
 - **Next mechanisms:** [[Quantum Tunnelling]], [[Pauli Exclusion Principle]].
 - **Historical companion:** [[The Argument for i]] — complex numbers entering physical theory.
 - **Further study:** [MIT 8.04 lectures 3–7](https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/pages/lecture-notes/) — wavefunctions, operators and time evolution.

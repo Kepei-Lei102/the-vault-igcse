@@ -1,12 +1,14 @@
 ---
 chinese: 隐藏的数 (yǐncáng de shù) — e 的250年发现史
+aliases:
+  - 隐藏的数 (yǐncáng de shù) — e 的250年发现史
 prerequisites:
   - "[[Euler's Number]]"
   - "[[Logarithms]]"
   - "[[Exponential Function]]"
 leads_to:
-  - "[[Stories/The Argument for i]]"
-  - "[[Stories/The Bernoulli Family]]"
+  - "[[The Argument for i]]"
+  - "[[The Bernoulli Family]]"
 tags:
   - type/story
   - subject/mathematics
@@ -30,7 +32,7 @@ tags:
 >
 > *Five mathematicians, four countries, two-and-a-half centuries — and one constant that kept showing up unannounced, in problem after problem, before anyone realized they were all the same number.*
 
-![[the-hidden-number-banner.png|697]]
+![[the-hidden-number-banner.webp|697]]
 
 ## What this card is for
 
@@ -42,7 +44,7 @@ This card does the **story**. From John Napier's 1614 log tables to Charles Herm
 
 - **John Napier** (1550–1617) — Scottish laird and amateur mathematician at Merchiston Castle. Spent twenty years building the first table of logarithms (1614) so astronomers could replace painful multiplications with easy additions. The constant $e$ is hiding in his tables, unnamed.
 - **Henry Briggs** (1561–1630) — Oxford mathematics professor; took Napier's logarithms and converted them to base 10 for everyday calculation, creating the "common" log. Lifelong correspondent of Napier; the friendship is its own small story.
-- **Grégoire de Saint-Vincent** (1584–1667) — Belgian Jesuit. Spent forty years trying to square the circle; failed (because it's impossible — see [[Stories/The Calculus Priority Dispute|The Calculus Priority Dispute]] for why squaring-the-circle was finally settled). Failed beautifully, though: discovered the area-under-hyperbola property that *defines* the natural logarithm, without realising it.
+- **Grégoire de Saint-Vincent** (1584–1667) — Belgian Jesuit. Spent forty years trying to square the circle; failed (because it's impossible — finally settled by Lindemann's 1882 proof in Act VI). Failed beautifully, though: discovered the area-under-hyperbola property that *defines* the natural logarithm, without realising it.
 - **Christiaan Huygens** (1629–1695) — Dutch polymath; pendulum clocks, Saturn's rings, wave optics, and the formalisation of Saint-Vincent's hyperbolic logarithm. Did not give the constant a name.
 - **Nicolaus Mercator** (~1620–1687) — Danish-born, German-raised, lived in London. Gave us **the word "natural logarithm"** in his 1668 *Logarithmotechnia*. Wrote the first power series for $\ln(1 + x)$. The reason we call it "natural" lives at his desk.
 - **Jacob Bernoulli** (1655–1705) — Swiss; the eldest of the [[Stories/The Bernoulli Family|Bernoulli mathematical dynasty]]. In 1683, while working out continuously-compounded interest, he proved the limit $\lim_{n\to\infty}(1 + 1/n)^n$ exists and lies between 2 and 3. He didn't compute it precisely; he didn't connect it to Saint-Vincent's hyperbolic area; he died not knowing his number was the same number.
@@ -52,25 +54,13 @@ This card does the **story**. From John Napier's 1614 log tables to Charles Herm
 
 ## 中文锚点
 
-**核心论题**：为什么 $e$ 和 $\ln$ 都被叫做「自然」(natural)？
-
-答：因为没有人「选」它们。数学一次又一次从不同的方向独立发现这个数 —— 复利里出现、双曲线下面积里出现、链式法则里出现、级数里出现 —— 而每一次都是同一个数。**「自然」就意味着「不被选择」**。这与「常用对数」(base 10) 形成对比：**10 是因为人有十根手指 —— 那是「人类自然」；$e$ 是「数学自然」**。整张卡片讲的就是这个发现过程：250 年里，五个数学家，四个国家，从五条互不相干的小径上，各自走到同一个数面前。
-
-**故事梗概**：
-
-- 1614：苏格兰的 Napier 发表第一张对数表。$e$ 已经躲在表格的基底里，但没人意识到。
-- 1647：比利时的 Saint-Vincent 在「化圆为方」失败的过程中，发现 $y = 1/x$ 下的面积具有对数性质。$e$ 是这个面积等于 1 的那个 $a$ 值，没被命名。
-- 1668：丹麦-德国的 Mercator 在《对数学》一书中第一次写下 "logarithmus naturalis" —— **「自然对数」这个词正式诞生**。理由是：这个对数从积分 $\int dx/x$ 中自然冒出来，不需要选择基底。
-- 1683：瑞士的 Jacob Bernoulli 算复利时遇到 $\lim_n (1+1/n)^n$，发现它收敛于 2 和 3 之间。还是不知道这是什么数。
-- 1690：Leibniz 在给 Huygens 的信里把它叫 "$b$"。
-- 1727/1748：Euler 写下 "$e$"，证明它是无理数，写出 $e = \sum 1/k!$，给出 $e^{i\pi} + 1 = 0$。**所有线索在一个人的脑子里汇合。**
-- 1873：Hermite 证明 $e$ 是超越数 —— 比无理还要更"野"。
+人类日常习惯用十进制和以 $10$ 为底的对数，说穿了只是因为我们碰巧长了十根手指——那是解剖学上的偶然；可在十七到十八世纪前后的一百五十年里，四个国家的五位数学家各自埋头算着风马牛不相及的问题，却一头撞上了同一个连名字都没有、更没人主动挑选过的常数：苏格兰的纳皮尔想替天文学家把大数乘法这份苦差事免掉，比利时的圣文森特在求双曲线下的面积，墨卡托在算 $1/x$ 的积分并第一次写下「自然对数」这个词，瑞士的雅各布·伯努利在算天天利滚利的本息上限，最后由欧拉把这几条线索收拢到同一个字母 **$e \approx 2.71828$** 名下。为什么偏偏管它叫「自然」（natural）？因为「**自然**」在这里的意思就是**未经人为挑选**——只要你问的是连续不断的变化，不管是求面积、算复利还是做微积分，数学自己走着走着就会停在这个数面前。
 
 ---
 
 ## Act I — Napier's tables: a constant in disguise (1614–1618)
 
-![[the-hidden-number-astronomy.png|640]]
+![[the-hidden-number-astronomy.webp|640]]
 *A late-16th-century scholar by candlelight with an armillary sphere, a celestial globe, a star map, and a telescope on the wall — the working environment of the pre-Newtonian astronomer. This is the room Napier built his logarithms for.*
 
 In 1594 the Scottish laird **John Napier**, age 44, sat down at his castle library and decided to spend the next twenty years inventing logarithms. **The motivation was astronomy.**
@@ -162,7 +152,7 @@ In letters from around 1690, **Leibniz** — deep into his calculus work — use
 
 ## Act V — Euler unifies, names, and proves (1727–1748)
 
-**Leonhard Euler**, born in Basel in 1707, twenty years after Bernoulli's compound-interest result, became Bernoulli's student and then surpassed every mathematician of his generation. (Sometimes literally: there are several theorems Euler proved that the field hadn't even *attempted* before — he solved the Königsberg bridge problem and accidentally founded graph theory; he summed $\sum 1/n^2 = \pi^2/6$ and accidentally founded analytic number theory; etc.)
+**Leonhard Euler**, born in Basel in 1707 — twenty-four years after Jacob Bernoulli's compound-interest result — became the student of Jacob's younger brother **Johann Bernoulli** and then surpassed every mathematician of his generation. (Sometimes literally: there are several theorems Euler proved that the field hadn't even *attempted* before — he solved the Königsberg bridge problem and accidentally founded graph theory; he summed $\sum 1/n^2 = \pi^2/6$ and accidentally founded analytic number theory; etc.)
 
 In a 1727 unpublished manuscript on **the explosive forces of cannons** (because of course Euler was doing applied ballistics in his spare time), Euler first wrote the letter ***$e$*** for our constant. Why $e$? Three competing theories:
 
@@ -174,7 +164,7 @@ History never settled between (1) and (2). The point is: in 1727, a Swiss 20-yea
 
 Then, across two landmark works, Euler dragged every previous thread together:
 
-- **1737** — Euler proved $e$ is **irrational** using a continued-fraction expansion. First proof that $e$ cannot be written as $p/q$. (See [[Euler's Number]] for the cleaner 1748-style proof reproduced in modern notation.)
+- **1737** — Euler proved $e$ is **irrational** using a continued-fraction expansion. First proof that $e$ cannot be written as $p/q$. (See [[Euler's Number]] for Joseph Fourier's cleaner 1815 factorial-series proof.)
 - **1748** — *Introductio in Analysin Infinitorum*, Euler's masterwork. In this single book Euler:
   1. **Defined $e$ as the infinite series** $e = \sum_{k=0}^{\infty} 1/k!$
   2. **Proved Bernoulli's compound-interest limit equals this series.**
@@ -213,7 +203,7 @@ Each is a different question; each gives the same answer. *That convergence is w
 
 4. **Series.** Solve "what does $1 + 1 + 1/2! + 1/3! + 1/4! + \cdots$ converge to?" — the answer is $e$. Euler's series definition (1748).
 
-5. **Probability.** Solve the *secretary problem* — "interview $n$ candidates, hire the first one better than all you've seen so far; what's the optimal $n/k$ cutoff?" — the answer involves $1/e$. Solve the *derangement problem* — "what fraction of permutations of $n$ items have no fixed point?" — the answer approaches $1/e$. Solve "Poisson with mean 1, what's $P(X = 0)$?" — answer: $1/e$.
+5. **Probability.** Solve the *secretary problem* — "interview $n$ candidates in random order, reject the first $k$ as a baseline, then hire the first subsequent one better than all seen so far; what's the optimal $k/n$ cutoff?" — the answer approaches $1/e$. Solve the *derangement problem* — "what fraction of permutations of $n$ items have no fixed point?" — the answer approaches $1/e$. Solve "Poisson with mean 1, what's $P(X = 0)$?" — answer: $1/e$.
 
 Five different questions. Five mathematicians (or generations of mathematicians) walking five different paths from five different motivations. Same answer every time.
 
@@ -265,7 +255,7 @@ In every one of these fields, $e$ is not a *choice* — it's what you arrive at 
 - **[[Normal Distribution]]** — $e$ inside the bell-curve formula.
 - **[[Stories/The Calculus Priority Dispute]]** — companion Stories card on Newton vs Leibniz; the calculus that produced Mercator's natural log was the same calculus Newton and Leibniz invented.
 - **[[Stories/The Argument for i]]** *(sibling story)* — the parallel 400-year discovery of $i = \sqrt{-1}$. Both stories are about constants found rather than chosen. Their threads tie together at Euler's identity $e^{i\pi} + 1 = 0$ — the moment Hidden Number's protagonist ($e$) and Argument for $i$'s protagonist ($i$) turn out to be the same conversation.
-- **[[Stories/The Bernoulli Family]]** *(forthcoming)* — Jacob Bernoulli's compound-interest discovery is a chapter of the larger Bernoulli-family arc.
+- **[[Stories/The Bernoulli Family]]** — Jacob Bernoulli's compound-interest discovery is a chapter of the larger Bernoulli-family arc.
 
 ---
 
@@ -273,9 +263,7 @@ In every one of these fields, $e$ is not a *choice* — it's what you arrive at 
 
 - **Edwards, C. H.** — *The Historical Development of the Calculus* (Springer, 1979). The standard pedagogical history of calculus origins. Chapters 4–6 cover the natural-log discovery thread.
 - **Stillwell, John** — *Mathematics and Its History* (3rd ed, Springer, 2010). Chapter 9 on the discovery of $e$ and $\ln$. Approachable and sourced.
-- **Maor, Eli** — ***e: The Story of a Number*** (Princeton, 1994). A book-length popular treatment of exactly this card's topic. Highly readable. The single best lay reference on $e$.
+- **Maor, Eli** — ***e: The Story of a Number*** (Princeton, 1994). A book-length popular treatment of exactly this story's topic. Highly readable. The single best lay reference on $e$.
 - **Euler, Leonhard** — *Introductio in Analysin Infinitorum* (1748). The primary source. Chapter 7 introduces $e$ via series; Chapter 8 introduces logarithms. English translations (J. D. Blanton, 1988) are still in print.
 - **Mercator, Nicolaus** — *Logarithmotechnia* (London, 1668). The book that coined "logarithmus naturalis." Available via Google Books / archive.org for those who read 17th-century Latin.
 - **Hermite, Charles** — *Sur la fonction exponentielle* (1873). The transcendence proof. Reproduced in Burger & Tubbs, *Making Transcendence Transparent* (Springer, 2004), with modern annotations.
-
-> Memory rule: future Stories cards on $\pi$ (when written) or on the transcendence story will likely cross-cite this card and be cross-cited by it.

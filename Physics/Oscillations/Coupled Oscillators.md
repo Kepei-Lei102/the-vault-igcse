@@ -1,5 +1,7 @@
 ---
 chinese: 耦合振子 (ǒuhé zhènzǐ)
+aliases:
+  - 耦合振子
 prerequisites:
   - "[[Simple Harmonic Motion]]"
   - "[[Resonance]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 阶乘 (jiēchéng)
+aliases:
+  - 阶乘
 prerequisites: []
 leads_to:
   - "[[Permutations and Combinations]]"
@@ -230,7 +232,7 @@ Factorial notation is not in the Cambridge 0580 or OxAQA 9260 specification.
 - **Application:** [[Permutations and Combinations]] — ${}^nP_r$ and ${}^nC_r$ are both defined using factorials
 - **Application:** [[Binomial Theorem]] — $\binom{n}{r} = \dfrac{n!}{r!(n-r)!}$ is the binomial coefficient
 - **Foundation for:** [[Combined Probability]] — counting outcomes often requires factorials
-- **Computer science:** **Recursion** *(not yet released)* — factorial is the classic first example of a recursive function
+- **Computer science:** [[Recursion]] — factorial is the classic first example of a recursive function
 - **Growth:** Factorial growth ($n!$) outpaces exponential growth ($k^n$) — relevant in algorithm complexity
 - **For 9709 students:** [[MF19 Reference (9709)]] — which formulas on this card are on the MF19 exam sheet vs need memorising. (Other boards have their own sheets.)
 

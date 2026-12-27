@@ -1,5 +1,7 @@
 ---
 chinese: 全等 (quánděng)
+aliases:
+  - 全等
 prerequisites:
   - "[[Triangles (Vocab)]]"
   - "[[Angle Properties (Vocab)]]"
@@ -31,6 +33,7 @@ tags:
   - misconception/wrong-vertex-order
   - type/deep
 ---
+
 # Congruence 全等
 
 ## Definition
@@ -118,7 +121,7 @@ The word **"included"** is load-bearing: the angle must sit *between* the two si
 
 **Why SAS works.** Place vertex $V$ at the origin and draw one side of length $a$ along a baseline. The angle at $V$ is fixed at $\theta$, so the direction of the second side is determined. That second side has fixed length $b$, so its far endpoint is determined. The third side of the triangle is forced: it is the unique segment joining the two non-$V$ endpoints. With every choice pinned down, the triangle is unique.
 
-![[congruence-sas-construction.svg|600]]
+![[congruence-sas-construction.svg|700]]
 
 In the construction: side $a$ goes down first, then the protractor at $V$ pins the included angle $\theta$, then side $b$ is drawn out at that angle. Both endpoints are now nailed down — the third side $BC$ has nowhere to go but the unique segment joining them.
 

@@ -1,5 +1,7 @@
 ---
 chinese: 狭义相对论 (xiáyì xiāngduìlùn)
+aliases:
+  - 狭义相对论
 prerequisites:
   - "[[Pythagoras Theorem]]"
   - "[[Newton's Laws of Motion]]"

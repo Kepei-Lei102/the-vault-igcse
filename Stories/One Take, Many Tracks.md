@@ -1,5 +1,7 @@
 ---
 chinese: 一遍过与多轨录音 (yī biàn guò yǔ duō guǐ lùyīn)
+aliases:
+  - 一遍过与多轨录音
 prerequisites: []
 leads_to:
   - "[[Sound Encoding]]"
@@ -29,7 +31,7 @@ tags:
 
 > *Recording began as a way to freeze a performance and ended as a way to compose with time itself. In between: two war souvenirs mailed home in pieces, a crooner too impatient to sing everything twice, and a guitarist who told the surgeons to set his shattered arm — permanently — at picking angle.*
 
-![[one-take-many-tracks-sneeze-comic.png|560]]
+![[one-take-many-tracks-sneeze-comic.webp|560]]
 
 ## Cast of Characters
 
@@ -91,7 +93,7 @@ Then, on 26 January 1948, on an icy bridge in Oklahoma, his car went off the roa
 
 With the Ampex from Crosby — modified, naturally, with an extra head — he and Mary recorded anywhere they parked: hotel rooms, apartments, the car. **"How High the Moon"** (1951), with its dozen stacked guitar and vocal layers, sat at #1 for nine weeks. Radio hosts asked who the other girls in the group were. There were no other girls; there was Mary, in unison and harmony with herself — a sound with no possible live source, the first #1 hit that **could not be performed**, because it wasn't a performance. It was an *arrangement of performances*. The take had died; the session was born.
 
-![[one-take-many-tracks-other-girls-comic.png|560]]
+![[one-take-many-tracks-other-girls-comic.webp|560]]
 
 One problem remained: sound-on-sound was still destructive — the tower-of-copies problem wearing a new medium. The cure came from inside Ampex: **Sel-Sync** (Ross Snyder, 1955), the quietly brilliant idea of letting the record head double as a playback head for the tracks already laid down, so that new material lands on parallel tracks of the same tape in perfect sync — **and nothing already recorded is touched.** Les Paul immediately commissioned the first eight-track machine, paid about $10,000, took delivery in 1957, and nicknamed it **the Octopus**. This is the moment multitrack recording exists: time on tape now had *addresses*. Ruin track five and you re-record track five; tracks one through four and six through eight do not care. The vocalist can show up on Tuesday, the strings on Friday.
 
@@ -105,9 +107,11 @@ In California, **Brian Wilson** — who had quit touring after a mid-flight brea
 
 And here the story owes its honest edge: **random access to time has a shadow, and the shadow is that nothing ever has to be finished.** The same freedom that assembled "Good Vibrations" dismantled its successor — *SMiLE* collapsed in 1967 under infinite revisability and Wilson's failing health, and he only completed it thirty-seven years later, in 2004. When every take can be redone, "done" becomes a decision, and some minds cannot make it. Perfectionism is the occupational disease of the editable.
 
+**离线试玩 · Play offline**　[艾比路的两台录音机 · Two Reels at Abbey Road](../Explorables%20离线互动馆/声音工作坊/艾比路的两台录音机.html)。逐轨推起鼓、贝斯和吉他，再闭眼听一次，按下你听见换带的那一刻。
+
 ## Act VI — Random access, literally (1976–now)
 
-Tape had freed recording from the single take, but tape is a *ribbon*, and a ribbon has three prison walls. It is **linear**: reaching minute forty means winding through minutes one to thirty-nine. It is **destructive**: a splice is surgery on the master, and a punch-in overwrites forever. And it is **generational**: every bounce and every copy adds hiss, because an analogue copy is a *measurement* of a measurement, and measurements err. Digital audio demolishes all three walls at once, and the reason is the central fact of [[Sound Encoding]]: **a sample is a number.** Numbers copy exactly — the hundredth digital copy is bit-for-bit the first (**Information Theory** *(not yet released)*'s discrete symbols shrugging off analogue decay) — and numbers on a disk can be read in any order at all.
+Tape had freed recording from the single take, but tape is a *ribbon*, and a ribbon has three prison walls. It is **linear**: reaching minute forty means winding through minutes one to thirty-nine. It is **destructive**: a splice is surgery on the master, and a punch-in overwrites forever. And it is **generational**: every bounce and every copy adds hiss, because an analogue copy is a *measurement* of a measurement, and measurements err. Digital audio demolishes all three walls at once, and the reason is the central fact of [[Sound Encoding]]: **a sample is a number.** Numbers copy exactly — the hundredth digital copy is bit-for-bit the first ([[Information Theory]]'s discrete symbols shrugging off analogue decay) — and numbers on a disk can be read in any order at all.
 
 The pieces arrived in sequence. In the late 1970s, Thomas Stockham's **Soundstream** made the first commercial American digital recordings — and, more importantly, edited them *at a computer terminal*, no razor anywhere. In 1989 two engineers named Peter Gotcher and Evan Brooks — who had started out burning replacement sound-chip EPROMs for drum machines — shipped Digidesign's Sound Tools, and in 1991 its descendant **Pro Tools**. Editing became **non-destructive** in the fullest sense: the recorded audio on disk is never modified at all. An "edit" is an entry in a list — *play file A from 1:02.31 for 4.5 seconds, then cut to file B* — and the razor blade cuts **references, not sound**. Undo, which wax made impossible and tape made surgical, became free. In 1992 the **Alesis ADAT** put eight digital tracks on a $3,995 machine recording onto supermarket S-VHS cassettes, and multitrack recording left the temple: within a decade there were hundreds of thousands of home studios, and today a free phone app offers more tracks than Abbey Road had for *Pepper*. The #1 album of 2019 was recorded by a teenager and her brother in his childhood bedroom — Les Paul and Mary Ford's living room, seventy years on.
 
@@ -161,7 +165,7 @@ Read the whole card at once and the shape is clear. Each act bought a new freedo
 - **[[Layers]]** — the visual companion: combination printing, repeated performances, multiplane animation and editable image projects.
 
 - **[[Sound Encoding]]** — dual residency. That card carries the machinery: sampling, quantisation, Nyquist, and the 44,100-videotape hack that launched digital audio; the analogue-copies-decay vs digital-copies-are-exact asymmetry that powers Act VI is its samples-are-numbers thesis, acted out by history.
-- ****Information Theory** *(not yet released)*** — *why* the hundredth digital copy is identical to the first: discrete symbols reject small errors, which analogue ribbons cannot. Generation loss is what a channel does to you without Shannon's armour.
+- **[[Information Theory]]** — *why* the hundredth digital copy is identical to the first: discrete symbols reject small errors, which analogue ribbons cannot. Generation loss is what a channel does to you without Shannon's armour.
 - ****Parallel and External Sorting** *(not yet released)*** — in the same decades, computing learned to work *around* sequential media (the tape-based external sorts) while studios learned to make art around them. Same constraint, two cultures, and both escaped to random access together.
 - **[[Stories/The Loudness War]]** — the direct sequel, and the boundary dissolving from the other end. Its Act V defines mixing against mastering because the story needs the distinction to assign blame; Act VII here watches that same distinction stop describing how music is actually made.
 - **[[Stories/The War of the Currents]]** — the sibling arc: same Edison, same lesson that infrastructure fights are decided by physics and paid for in showmanship.

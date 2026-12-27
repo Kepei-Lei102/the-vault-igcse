@@ -1,5 +1,7 @@
 ---
 chinese: 判别式 (pànbiéshì)
+aliases:
+  - 判别式
 prerequisites:
   - "[[Quadratic Equations]]"
   - "[[Completing the Square]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 积分 (jīfēn)
+aliases:
+  - 积分
 prerequisites:
   - "[[Differentiation]]"
   - "[[Power Rule]]"
@@ -71,7 +73,7 @@ Integration wears two hats, and a huge part of understanding it is seeing why th
 
 **Face 2 — Sum up infinitesimals.** Cut the area under a curve $y = f(x)$ into thin vertical strips of width $dx$ and height $f(x)$. Each strip has area $f(x) \, dx$. Add them all up — that is the "$\int$" (from Latin *summa*, a sum) — to get the total area. This is the geometric face: *integration is a summation.*
 
-The astonishing fact is that these two faces are the **same operation**. That is the content of the [[#Fundamental Theorem of Calculus|Fundamental Theorem of Calculus]], coming up below.
+The astonishing fact is that these two faces are the **same operation**. That is the content of the **Fundamental Theorem of Calculus**, coming up below.
 
 > [!info] Where the symbol comes from
 > Leibniz, who invented the notation in the 1670s, wrote $\int$ as a stretched-out "S" for *summa* (sum). The $dx$ was his infinitesimal strip-width. Modern analysis has made all of this rigorous, but the notation is still Leibniz's, and it is still trying to tell you: *integration is adding up tiny things.*
@@ -427,8 +429,8 @@ Cambridge 0580 and OxfordAQA 9260 have no integration row at all; their calculus
 - **Extension:** [[Integration by Parts]] — the product rule in reverse.
 - **Application:** [[Kinematics Calculus]] — $s = \int v \, dt$, $v = \int a \, dt$.
 - **Application:** [[Differential Equations]] — first-order separable equations solved by integration.
-- **Physics bridge — reserved:** [[Work and Energy]] — $W = \int F \, dx$; kinetic energy theorem.
-- **Physics bridge — reserved:** [[Impulse and Momentum]] — $\Delta p = \int F \, dt$.
+- **Physics bridge:** [[Work, Energy and Power|Work and Energy]] — $W = \int F \, dx$; kinetic energy theorem.
+- **Physics bridge:** [[Linear Momentum|Impulse and Momentum]] — $\Delta p = \int F \, dt$.
 
 ---
 

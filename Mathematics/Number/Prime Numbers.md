@@ -1,5 +1,7 @@
 ---
 chinese: 质数 (zhìshù)
+aliases:
+  - 质数
 prerequisites:
   - "[[Number Sets (Vocab)]]"
   - "[[Prime Factorisation (Vocab)]]"
@@ -232,7 +234,7 @@ For example, $3\times5=15\equiv1\pmod7$, so multiplying by $5$ undoes multiplyin
 
 This ability to divide by any nonzero element is the structure of a **finite field**. It supports polynomial interpolation and error-correcting codes: a receiver uses enough surviving values to reconstruct missing information. [[Symmetric Functions of Roots]] develops the polynomial/error-correction connection. Many practical Reed–Solomon systems use fields with $2^8$ elements; these are **not** ordinary arithmetic modulo $256$. Prime fields are the simplest doorway, not a description of every implementation. [RFC 5510, finite-field arithmetic](https://www.rfc-editor.org/rfc/rfc5510)
 
-**RSA uses a different feature.** Its modulus is deliberately a product of two large primes. Knowing the factors lets the key generator calculate the structure needed for a private key; publishing their product does not publish those factors. **Encryption** *(not yet released)* works an RSA example. Multiplication, primality testing and factorisation are three different tasks: there are fast practical tests for primality even when finding the factors of a large composite is difficult. This is not a proof that factoring must be hard, nor that every encryption system uses prime-factorisation security. [NIST FIPS 186-5, RSA key generation](https://doi.org/10.6028/NIST.FIPS.186-5)
+**RSA uses a different feature.** Its modulus is deliberately a product of two large primes. Knowing the factors lets the key generator calculate the structure needed for a private key; publishing their product does not publish those factors. [[Encryption]] works an RSA example. Multiplication, primality testing and factorisation are three different tasks: there are fast practical tests for primality even when finding the factors of a large composite is difficult. This is not a proof that factoring must be hard, nor that every encryption system uses prime-factorisation security. [NIST FIPS 186-5, RSA key generation](https://doi.org/10.6028/NIST.FIPS.186-5)
 
 ## 7. Hands-on — let the proof tell the program when to stop
 
@@ -264,7 +266,7 @@ assert sieve(30) == [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
 
 `isqrt(n)` computes the integer square root exactly; the extra `+1` includes the boundary divisor. The sieve's starting point `p*p` comes straight from the argument above. Try bounds $0,1,2,49,100$ before trying a million.
 
-Run `python3 prime-numbers-lab.py` for the companion checks: compare independent primality methods, factor the $30031$ counterexample, inspect modular inverses and reproduce the perfect-square calculation. This classroom code is intended for learning, not cryptographic key generation. Trial division performs about $\sqrt n$ divisibility tests; expressed in the number of input bits, that is exponential growth. See **Big-O Notation** *(not yet released)* and **P vs NP** *(not yet released)*.
+Run `python3 prime-numbers-lab.py` for the companion checks: compare independent primality methods, factor the $30031$ counterexample, inspect modular inverses and reproduce the perfect-square calculation. This classroom code is intended for learning, not cryptographic key generation. Trial division performs about $\sqrt n$ divisibility tests; expressed in the number of input bits, that is exponential growth. See [[Big-O Notation]] and **P vs NP** *(not yet released)*.
 
 ## Common misconceptions
 
@@ -314,7 +316,7 @@ Run `python3 prime-numbers-lab.py` for the companion checks: compare independent
 - **Foundations:** [[Natural Numbers]] explains well-ordering; [[Logic]] separates implication, contradiction and counterexample.
 - **Arithmetic tools:** [[Factors and Multiples (Vocab)]], [[Powers and Roots (Vocab)]], [[Surds]]—prime exponents explain their tests and simplifications.
 - **Arithmetic modulo a prime at work:** **Privacy-Preserving Computation** *(not yet released)* — secret shares, Shamir's polynomials and zero-knowledge proofs all live in the integers modulo a prime, where every non-zero number has an inverse.
-- **Computing:** **Encryption** *(not yet released)*, **P vs NP** *(not yet released)*, **Big-O Notation** *(not yet released)*—primality, factorisation and efficient algorithms are distinct questions.
+- **Computing:** [[Encryption]], **P vs NP** *(not yet released)*, [[Big-O Notation]]—primality, factorisation and efficient algorithms are distinct questions.
 - **Polynomial bridge:** [[Symmetric Functions of Roots]]—finite-field structure supports exact reconstruction and error correction.
 - **Human story:** [[Erdős the Wandering Mathematician]]—the fascination of primes and the search for unexpected elementary proofs.
 

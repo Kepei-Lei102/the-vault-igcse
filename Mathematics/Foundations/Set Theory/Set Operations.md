@@ -1,5 +1,7 @@
 ---
 chinese: 集合运算 (jíhé yùnsuàn)
+aliases:
+  - 集合运算
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
@@ -150,7 +152,7 @@ Grouping doesn't matter — you can chain operations without worrying about brac
 $$A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$$
 $$A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$$
 
-Union distributes over intersection, and intersection distributes over union. This mirrors the Boolean algebra equivalents ($\text{OR}$ distributes over $\text{AND}$, and vice versa) — see **Boolean Algebra** *(not yet released)*.
+Union distributes over intersection, and intersection distributes over union. This mirrors the Boolean algebra equivalents ($\text{OR}$ distributes over $\text{AND}$, and vice versa) — see [[Boolean Algebra]].
 
 > [!tip] Verify with Venn diagrams
 > These are easier to believe than to memorise. Draw a three-set Venn diagram, shade both sides of the equation, and confirm they match. This is a good exercise for students.
@@ -161,7 +163,7 @@ $$(A \cup B)' = A' \cap B' \qquad (A \cap B)' = A' \cup B'$$
 
 "Not (A or B)" = "not A and not B." "Not (A and B)" = "not A or not B."
 
-These are essential for Venn diagram shading problems and connect directly to **Boolean Algebra** *(not yet released)*:
+These are essential for Venn diagram shading problems and connect directly to [[Boolean Algebra]]:
 
 | Set operation | Boolean logic | English |
 |---------------|---------------|---------|
@@ -228,9 +230,9 @@ Students remember "the complement distributes" but forget that $\cup$ and $\cap$
 - **Parent concepts:** [[Set]], [[Element]], [[Subset]], [[Universal Set]], [[Empty Set]]
 - **Counting:** [[Cardinality]] — inclusion-exclusion formula
 - **Visual:** [[Venn Diagram]] — every region corresponds to a set expression
-- **Logic:** **Boolean Algebra** *(not yet released)* — $\cup \leftrightarrow$ OR, $\cap \leftrightarrow$ AND, $' \leftrightarrow$ NOT
+- **Logic:** [[Boolean Algebra]] — $\cup \leftrightarrow$ OR, $\cap \leftrightarrow$ AND, $' \leftrightarrow$ NOT
 - **Probability:** [[Probability Basics]], [[Combined Probability]] — $P(A \cup B) = P(A) + P(B) - P(A \cap B)$
-- **CS bridge:** Python: `A | B` (union), `A & B` (intersection); [[Python Sets]]
+- **CS bridge:** Python: `A | B` (union), `A & B` (intersection); [[User-Defined Data Types|Python Sets]]
 
 ---
 

@@ -1,5 +1,7 @@
 ---
 chinese: 圆的术语 (yuán de shùyǔ)
+aliases:
+  - 圆的术语
 prerequisites:
   - "[[Angle Properties (Vocab)]]"
 leads_to:

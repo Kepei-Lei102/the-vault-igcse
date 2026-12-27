@@ -1,13 +1,13 @@
 ---
 chinese: 等差与等比数列 (děngchā yǔ děngbǐ shùliè)
+aliases:
+  - 等差与等比数列
 prerequisites:
   - "[[Laws of Indices]]"
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Simple and Compound Interest (Vocab)]]"
   - "[[Binomial Theorem]]"
   - "[[Sequences]]"
-  - "[[Stories/Gauss the Prodigy]]"
-  - "[[Gauss the Prodigy]]"
   - "[[Recurring Decimals (Vocab)]]"
 leads_to:
   - "[[Limit]]"
@@ -18,6 +18,7 @@ leads_to:
   - "[[Summation of Series]]"
   - "[[Probability Generating Functions]]"
   - "[[De Moivre at Work]]"
+  - "[[Generating Functions]]"
 tags:
   - subject/mathematics
   - domain/algebra
@@ -199,7 +200,7 @@ $$S_n(r - 1) = a(r^n - 1) \implies S_n = \dfrac{a(r^n - 1)}{r - 1}. \quad\blacks
 What happens when $n \to \infty$? Look at $r^n$:
 
 - If $\lvert r \rvert < 1$, then $r^n \to 0$. (Halve a number forever → it vanishes.)
-- If $\lvert r \rvert > 1$, then $r^n \to \infty$. (Double a number forever → it explodes.)
+- If $\lvert r \rvert > 1$, then $\lvert r^n \rvert \to \infty$. (Double a number forever → it explodes.)
 - If $r = 1$, the sum is $na \to \pm\infty$ (unless $a = 0$).
 - If $r = -1$, the sum **oscillates**: $a, 0, a, 0, \ldots$ — no limit exists.
 
@@ -309,7 +310,7 @@ Students write "converges when $r < 1$", which wrongly includes $r = -2$ (since 
 
 ### 4. Assuming infinite sums always exist
 
-After meeting $\tfrac{1}{2} + \tfrac{1}{4} + \tfrac{1}{8} + \cdots = 1$, some students believe every sum "goes to some number." Then they write $1 + 2 + 3 + \cdots = $ some finite value, or — worse — manipulate $1 - 1 + 1 - 1 + \cdots$ to equal $\tfrac{1}{2}$ (Grandi's series).
+After meeting $\tfrac{1}{2} + \tfrac{1}{4} + \tfrac{1}{8} + \cdots = 1$, some students believe every sum "goes to some number." Then they write $1 + 2 + 3 + \cdots =$ some finite value, or — worse — manipulate $1 - 1 + 1 - 1 + \cdots$ to equal $\tfrac{1}{2}$ (Grandi's series).
 
 **Fix.** Hammer the convergence condition. $S_\infty$ is only defined when $\lvert r \rvert < 1$. If the condition fails, **do not write** $S_\infty$. The fancy-looking manipulations in divergent series are a genuine research topic (called "summation methods") but completely off-syllabus — and dangerous to copy without the theory.
 
@@ -370,7 +371,7 @@ Paper 1 is compulsory for both AS and A Level, and §1.6 has four learning objec
 - **Use the condition for convergence of a geometric progression, and the formula for the sum to infinity.**
 
 > [!tip] Where $2b = a+c$ and $b^2 = ac$ come from — and why the means are named after them
-> Both conditions just say *the middle term is the middle*. In an AP the steps either side are equal, so $b - a = c - b$, which rearranges to $2b = a+c$, i.e. $b = \frac{a+c}{2}$ — the **arithmetic mean**. In a GP the ratios either side are equal, so $\frac{b}{a} = \frac{c}{b}$, giving $b^2 = ac$, i.e. $b = \sqrt{ac}$ — the **geometric mean**. The two familiar averages are named after these two progressions, not the other way round; and the classical inequality $\frac{a+c}{2} \geqslant \sqrt{ac}$ says an AP's middle term always sits at least as high as the matching GP's.
+> Both conditions just say *the middle term is the middle*. In an AP the steps either side are equal, so $b - a = c - b$, which rearranges to $2b = a+c$, i.e. $b = \frac{a+c}{2}$ — the **arithmetic mean**. In a GP the ratios either side are equal, so $\frac{b}{a} = \frac{c}{b}$, giving $b^2 = ac$ (so $b = \pm\sqrt{ac}$, and for $a, b, c > 0$, $b = \sqrt{ac}$ — the **geometric mean**). The two familiar averages are named after these two progressions, not the other way round; and for positive terms, the classical inequality $\frac{a+c}{2} \geqslant \sqrt{ac}$ says an AP's middle term always sits at least as high as the matching GP's.
 >
 > In the exam these are the fastest route into a *"the first, fourth and eighth terms of an AP form a GP"* question: write the three terms in $a$ and $d$, apply $b^2 = ac$, and one equation falls out instead of three.
 
@@ -396,7 +397,7 @@ IB Mathematics AA (SL and HL) treats AP/GP as Topic 1.2/1.3.
 
 ### Cambridge 0580
 
-Not covered at the progression level — 0580 handles sequences at the $n$th-term-formula level via [[Sequences]] (A24–A26), without the AP/GP vocabulary or infinite sums.
+Not covered at the series/sum-formula level — **0580** handles sequences at the $n$th-term-formula level via [[Sequences]] (C2.7 / E2.7), without the AP/GP sum formulas or infinite sums (similarly, **OxAQA 9260** A24–A26 stops at simple arithmetic progressions and linear/quadratic $n$th terms).
 
 ---
 
@@ -410,8 +411,8 @@ Not covered at the progression level — 0580 handles sequences at the $n$th-ter
 - **Leads to:** [[Sequences]] — the broader theory of number sequences (non-progression cases)
 - **Leads to:** [[Integration]] — definite integral = $\lim$ of a Riemann sum, conceptually the continuous version of the GP sum story
 - **Application:** [[Exponential Growth and Decay]] — continuous limit of a GP; the $k \to \infty$ compounding bridge
-- **Physics bridge — reserved:** [[Simple Harmonic Motion]] — damped oscillations have geometric-progression amplitudes; the amplitude ratio of successive peaks is the logarithmic decrement
-- **CS bridge — reserved:** **Recursion** *(not yet released)* — AP and GP are linear recurrences of order 1; generalising to higher order gives Fibonacci and the whole recurrence-solving toolkit
+- **Physics bridge:** [[Simple Harmonic Motion]] — damped oscillations have geometric-progression amplitudes; the amplitude ratio of successive peaks is the logarithmic decrement
+- **CS bridge:** [[Recursion]] — AP and GP are linear recurrences of order 1; generalising to higher order gives Fibonacci and the whole recurrence-solving toolkit
 
 ---
 

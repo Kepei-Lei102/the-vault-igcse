@@ -1,5 +1,7 @@
 ---
 chinese: 微分方程 (wēifēn fāngchéng)
+aliases:
+  - 微分方程
 prerequisites:
   - "[[Integration]]"
   - "[[Standard Integrals]]"

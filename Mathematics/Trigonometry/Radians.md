@@ -1,5 +1,7 @@
 ---
 chinese: 弧度 (hú dù)
+aliases:
+  - 弧度
 prerequisites:
   - "[[Circle Vocabulary (Vocab)]]"
   - "[[Circles Arcs and Sectors (Vocab)]]"
@@ -10,7 +12,7 @@ leads_to:
   - "[[Integration]]"
   - "[[Euler's Number]]"
   - "[[Complex Numbers]]"
-  - "[[Taylor Series]]"
+  - "[[Maclaurin Series]]"
   - "[[Simple Harmonic Motion]]"
   - "[[Differentiation Rules]]"
   - "[[Euler's Formula and De Moivre's Theorem]]"
@@ -269,14 +271,14 @@ $$\sin\theta \approx \theta, \qquad \tan\theta \approx \theta, \qquad \cos\theta
 
 ### Why the cosine approximation is quadratic
 
-The [[Taylor Series|Taylor expansions]] (beyond 0606, standard at A-Level/IB) are
+The [[Maclaurin Series|Taylor expansions]] (beyond 0606, standard at A-Level/IB) are
 
 $$\sin\theta = \theta - \tfrac{\theta^3}{6} + \tfrac{\theta^5}{120} - \cdots, \qquad \cos\theta = 1 - \tfrac{\theta^2}{2} + \tfrac{\theta^4}{24} - \cdots$$
 
 At small $\theta$, $\sin$ starts linearly (leading term $\theta$) while $\cos$ starts quadratically (leading $1 - \theta^2/2$). Keep the second-order term for $\cos$; the linear one is just $1$ and gives no information. Trigonometry is the first place students meet Taylor series in action — any power-series identity you've seen for $\sin$, $\cos$, or $e^x$ is a Taylor expansion in disguise.
 
 > [!tip] Physics bridge — simple pendulum and SHM
-> The small-angle approximation $\sin\theta \approx \theta$ is the reason a pendulum's period is *independent of amplitude* (for small swings). The equation of motion $\ddot\theta + (g/L)\sin\theta = 0$ is a nightmare non-linear ODE; swap $\sin\theta$ for $\theta$ and it becomes simple harmonic motion with period $T = 2\pi\sqrt{L/g}$. Every grandfather clock depends on this approximation — and on radians. See [[Simple Harmonic Motion]].
+> The small-angle approximation $\sin\theta \approx \theta$ is the reason a pendulum's period is *independent of amplitude* (for small swings). The equation of motion $\dfrac{d^2\theta}{dt^2} + (g/L)\sin\theta = 0$ is a nightmare non-linear ODE; swap $\sin\theta$ for $\theta$ and it becomes simple harmonic motion with period $T = 2\pi\sqrt{L/g}$. Every grandfather clock depends on this approximation — and on radians. See [[Simple Harmonic Motion]].
 
 ## Worked Examples
 
@@ -362,7 +364,7 @@ Student writes "$\sin 5° \approx 5$" and gets a wildly wrong answer (true value
 
 Some first-time radian users write "full circle = $\pi$" because $\pi \approx 3.14$ "feels like" the answer. A full circle is $2\pi$. Half a circle (a straight angle) is $\pi$.
 
-**Fix:** Anchor on the identity $\pi \text{ rad} = 180°$. A straight line is half a turn, so it has half the radians of a full turn. From there, $2\pi = $ full turn is automatic.
+**Fix:** Anchor on the identity $\pi \text{ rad} = 180°$. A straight line is half a turn, so it has half the radians of a full turn. From there, $2\pi =$ full turn is automatic.
 
 ## A Brief History — How Radians Came to Own Calculus
 
@@ -378,7 +380,7 @@ Hipparchus (~150 BCE) made the first systematic trigonometric table. Ptolemy ref
 
 ### ~500 CE — Aryabhata's half-chord becomes sine
 
-In India, Aryabhata realised that instead of the full chord, it was cleaner to tabulate the **half-chord** — the vertical drop from one end of the chord to the diameter through the other. This half-chord is literally sine. The Sanskrit name was *jyā* (bowstring), and its journey through Arabic *jaib* and Latin *sinus* gave us the English word — the etymology is in [[Trigonometric Functions]]. Arab and Persian mathematicians then extended Aryabhata's work; by roughly 1000 CE, all six trigonometric functions — sine, cosine, tangent, cotangent, secant, cosecant — had been named and tabulated. Yet through all of this, **the angle was still in degrees**. A trig table was a lookup: enter $30°$, read off a length. There was no abstract trigonometric function in the modern sense, and no reason to consider any other angle unit.
+In India, Aryabhata realised that instead of the full chord of a doubled arc, it was cleaner to tabulate its **half-chord** — the vertical drop from one end of an arc to the diameter through the other. This half-chord is literally sine. The Sanskrit name was *jyā* (bowstring), and its journey through Arabic *jaib* and Latin *sinus* gave us the English word — the etymology is in [[Trigonometric Functions]]. Arab and Persian mathematicians then extended Aryabhata's work; by roughly 1000 CE, all six trigonometric functions — sine, cosine, tangent, cotangent, secant, cosecant — had been named and tabulated. Yet through all of this, **the angle was still in degrees**. A trig table was a lookup: enter $30°$, read off a length. There was no abstract trigonometric function in the modern sense, and no reason to consider any other angle unit.
 
 ### 1670s — Newton's sleepwalking radian
 
@@ -446,7 +448,7 @@ The inspected **Cambridge 0580** and **OxfordAQA 9260** specifications use degre
 - **Leads to:** [[Integration]] — integrals of $\sin, \cos$ and their composites in the $(ax+b)$ form.
 - **Leads to:** [[Euler's Number]] — the complex-exponential identity $e^{i\theta} = \cos\theta + i\sin\theta$ only makes sense with $\theta$ in radians.
 - **Leads to:** [[Complex Numbers]] — modulus-argument form $r(\cos\theta + i\sin\theta)$ and polar form rely on radian $\theta$.
-- **Leads to:** [[Taylor Series]] — the small-angle approximations $\sin\theta \approx \theta$, $\cos\theta \approx 1 - \theta^2/2$ are truncated Taylor expansions; trig is the first place they bite.
+- **Leads to:** [[Maclaurin Series|Taylor Series]] — the small-angle approximations $\sin\theta \approx \theta$, $\cos\theta \approx 1 - \theta^2/2$ are truncated Taylor expansions; trig is the first place they bite.
 - **Physics bridge:** [[Simple Harmonic Motion]] — the small-angle approximation is the linearisation that turns the pendulum ODE into SHM with period $T = 2\pi\sqrt{L/g}$.
 
 ## LaTeX Reference

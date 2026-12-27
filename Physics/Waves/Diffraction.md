@@ -1,5 +1,7 @@
 ---
 chinese: 衍射 (yǎnshè)
+aliases:
+  - 衍射
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Stationary Waves]]"
@@ -7,7 +9,7 @@ prerequisites:
 leads_to:
   - "[[Electromagnetic Spectrum]]"
   - "[[Wave-Particle Duality]]"
-  - "[[Sound Waves]]"
+  - "[[Exoplanets]]"
 tags:
   - subject/physics
   - domain/waves
@@ -97,7 +99,7 @@ The pattern has a broad central maximum and a series of much weaker side maxima,
 Two consequences follow, both measured in the figure's second panel:
 
 - **The central maximum is twice as wide as the others**, spanning $-\lambda/a$ to $+\lambda/a$ in $\sin\theta$ while every other maximum spans $\lambda/a$.
-- **Narrow slit, wide spread.** The half-width of the central maximum is $\theta_1 = \sin^{-1}(\lambda/a)$: $6.9^\circ$ for $a = 5\lambda$, $17.4^\circ$ for $a = 2\lambda$ (with $\lambda = 600$ nm), $36.8^\circ$ for $a = \lambda$. Below $a = \lambda$ there is no minimum at all: the slit is a point source, and the script finds the intensity at $60^\circ$ still eleven per cent of the centre's. Change the wavelength instead and the same rule runs the other way: at $a = 2\,\mu$m, blue light ($450$ nm) spreads to $13^\circ$ and red ($700$ nm) to $20^\circ$. Longer wavelength, more spreading.
+- **Narrow slit, wide spread.** The half-width of the central maximum is $\theta_1 = \sin^{-1}(\lambda/a)$: $6.9^\circ$ for $a = 5\,\mu$m, $17.5^\circ$ for $a = 2\,\mu$m, $36.9^\circ$ for $a = 1\,\mu$m (with $\lambda = 600$ nm). Below $a = \lambda$ there is no minimum at all: the slit is a point source, and the script finds the intensity at $60^\circ$ still eleven per cent of the centre's. Change the wavelength instead and the same rule runs the other way: at $a = 2\,\mu$m, blue light ($450$ nm) spreads to $13^\circ$ and red ($700$ nm) to $20^\circ$. Longer wavelength, more spreading.
 
 The A-Level asks for the *qualitative* effect of gap width relative to wavelength and stops there; IB HL and AP Physics 2 ask for the formula, and for the intensity graph with its wide central peak and small side lobes.
 
@@ -243,7 +245,7 @@ C.3.2 (SL and HL): diffraction around bodies and through apertures, qualitativel
 ## Connections
 
 - **Builds on:** [[Progressive Waves]] — wavefronts, the ripple tank, and the qualitative diffraction it introduced; [[Stationary Waves]] — the superposition principle and its reason; [[Superposition and Interference]] — the superposition that every Huygens sum performs, and the double slit whose envelope Part III supplies.
-- **Extends into:** [[Electromagnetic Spectrum]] — gratings as the way wavelengths are measured across it; [[Wave-Particle Duality]] — electron diffraction as the evidence that matter waves, and X-ray diffraction as the ruler for atoms; [[Sound Waves]] — why bass diffracts and treble does not.
+- **Extends into:** [[Electromagnetic Spectrum]] — gratings as the way wavelengths are measured across it; [[Wave-Particle Duality]] — electron diffraction as the evidence that matter waves, and X-ray diffraction as the ruler for atoms; [[Sound|Sound Waves]] — why bass diffracts and treble does not.
 - **Bridges:** [[Trigonometric Equations]] — every order is a $\sin^{-1}$ with a domain check.
 
 ---

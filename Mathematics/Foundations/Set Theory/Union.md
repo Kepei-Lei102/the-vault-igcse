@@ -1,5 +1,7 @@
 ---
 chinese: 并集 (bìngjí)
+aliases:
+  - 并集
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
@@ -114,7 +116,7 @@ You must subtract the overlap — otherwise elements in both sets get counted tw
 
 - **Combined with:** [[Intersection]], [[Complement]] → see [[Set Operations]] for the full picture
 - **Visual:** [[Venn Diagram]] — union is everything inside at least one circle
-- **Logic:** $A \cup B \leftrightarrow A$ OR $B$ → **Boolean Algebra** *(not yet released)*
+- **Logic:** $A \cup B \leftrightarrow A$ OR $B$ → [[Boolean Algebra]]
 - **Probability:** $P(A \cup B) = P(A) + P(B) - P(A \cap B)$ → [[Combined Probability]]
 - **CS bridge:** `A | B` or `A.union(B)` in Python
 

@@ -1,5 +1,7 @@
 ---
 chinese: 弧长与旋转曲面面积 (húcháng yǔ xuánzhuǎn qūmiàn miànjī)
+aliases:
+  - 弧长与旋转曲面面积
 prerequisites:
   - "[[Integration]]"
   - "[[Pythagoras Theorem]]"
@@ -187,7 +189,7 @@ Not on Cambridge 9709 or OxAQA 9660 (volumes of revolution yes, lengths and surf
 
 - **Parent:** [[Integration]] — the summing machine; and [[Pythagoras Theorem]] — the length of one sliver, applied infinitely often.
 - **Costume suppliers:** [[Parametric Differentiation]] ($\dot x$, $\dot y$), [[Polar Coordinates]] (the $r, \theta$ frame and the sector-area sibling), [[Hyperbolic Functions]] — the catenary's perfect square and the surface question's sech-arithmetic.
-- **Sibling:** [[Areas and Volumes by Integration]] (and the disc/washer section of [[Integration]]) — bulk by slicing where this topic does boundary by walking; the first-order/second-order error asymmetry of Misconception 1 is the honest frontier between the two.
+- **Sibling:** [[Integration|Areas and Volumes by Integration]] (and the disc/washer section of [[Integration]]) — bulk by slicing where this topic does boundary by walking; the first-order/second-order error asymmetry of Misconception 1 is the honest frontier between the two.
 - **Tool:** [[Standard Integrals]] — the partial-fraction and completing-the-square finishes that the harder cases demand.
 - **For 9231 students:** [[MF19 Reference (9231)]] — none of the four formulas is on the sheet.
 

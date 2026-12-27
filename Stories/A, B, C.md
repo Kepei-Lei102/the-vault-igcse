@@ -1,5 +1,7 @@
 ---
 chinese: 语言的字母表 (yǔyán de zìmǔbiǎo) — C 语言名字之谜
+aliases:
+  - 语言的字母表 (yǔyán de zìmǔbiǎo) — C 语言名字之谜
 prerequisites:
   - "[[Compilers and Interpreters]]"
   - "[[Space Travel]]"
@@ -39,7 +41,9 @@ tags:
 
 ## 中文锚点
 
-C 语言为什么叫 C?这是每个初学者的第一问,而官方答案是:**命名者拒绝回答**。里奇(Dennis Ritchie)在他自己写的 C 语言史里说,他"沿用单字母的风格,把它叫做 C,并且不去说明这个名字究竟是沿字母表前进,还是沿 BCPL 的字母前进"——两种读法都成立,他故意留白了一辈子。家谱是真实的:**CPL**(1963,剑桥+伦敦,野心太大,编译器始终没有建成——设计会议的间隙,斯特雷奇和兰丁会四手联弹钢琴);**BCPL**(1967,理查兹在 MIT 把 CPL 砍到只剩"能编译的部分",整个语言只有一种数据类型:机器字);**B**(1969,汤普森在只有 8K 字内存的 PDP-7 上"把 BCPL 挤压进 8K 字节,再经过他自己大脑的过滤"——名字多半是 BCPL 的缩写,但另一种说法是来自他更早的语言 Bon,而 Bon 要么以他妻子 Bonnie 命名,要么以一个"仪式中喃喃念诵咒语的宗教"命名:一门可能以咒语命名的语言,出自给机器写咒语的人);**C**(1971–73,PDP-11 有了**字节**,无类型的"字"世界撑不住了,类型就此诞生——定名 C 之前,它曾短暂地叫作 **NB**,"new B" 的缩写)。没有 A——字母表是中途才加入这个故事的。后来 C++ 用 C 自己的自增运算符回答了继承之问,而汤普森的最后一门语言叫 **Go**:字母表游戏,由开局的人亲手结束。
+几乎每个初学编程的人都会问：C 语言为什么叫 C？偏偏它的设计者丹尼斯·里奇（Dennis Ritchie）一辈子都在笑着回避这个问题：C 究竟是顺着字母表往下排，还是顺着前辈语言 **BCPL** 的字母往下取。玩笑背后是一条「一路做减法」的真实家谱：1963 年剑桥与伦敦联合设计的 **CPL** 野心太大，连编译器都没能造出来；马丁·理查兹大刀阔斧砍掉花哨功能，砍出了 **BCPL**；肯·汤普森为了把它塞进一台淘来的、只有 8K 个字（word）内存的 PDP-7，又把 BCPL 狠狠挤干成了无类型的 **B** 语言；直到新机器 PDP-11 引入了「字节」，光靠机器字再也分不清字符和整数，里奇才给 B 补上类型系统，起名 **C**。后来 C++ 用自增运算符接上了这个梗，而汤普森后来参与设计的语言干脆就叫 **Go**——这场跨越半个世纪的字母游戏，由开局的人亲手收官。
+
+---
 
 ## The Story
 
@@ -57,7 +61,7 @@ What actually connects the four names is not the alphabet. It is that every lang
 
 In 1962 the University of Cambridge and the University of London set out to design a common successor to ALGOL 60, and the name tracked the politics: the **Cambridge Programming Language** became the **Combined Programming Language** when London joined, and was known unofficially as *Christopher's Programming Language*, after the man at the head of the table. Christopher Strachey ran the design committee — Peter Landin, David Hartley, David Park and David Barron from Cambridge; John Buxton, Eric Nixon and George Coulouris from London — and the meetings happened either in Cambridge or at Strachey's own house in Bedford Gardens, London. Martin Richards, then a junior research student, attended most of them, and recorded the detail that sets the tone of the whole era: during breaks in the arguments, Strachey and Landin would entertain the committee with piano duets.
 
-![[abc-piano-duet-comic.png|640]]
+![[abc-piano-duet-comic.webp|640]]
 
 CPL deserved the salon. It extended ALGOL 60 with integers, reals, complex numbers, bit patterns; it had `if`, `unless`, `while`, `until`, `repeat`; and Strachey kept proposing ideas faster than anyone could implement them. Among them was a distinction he cared about deeply: an expression on the *left* of an assignment names a **place**, an expression on the *right* names a **value**, and the two deserve different names — the **L-value** and the **R-value**. Remember those two words; they outlive everything else in this act.
 
@@ -77,7 +81,7 @@ And it travelled to one place that matters for this story. Ported to the GE main
 
 In 1969 Bell Labs walked out of the Multics project, and its programmers lost the big machine they had been building on. What Ken Thompson had instead was a cast-off DEC PDP-7 — in Ritchie's description, an environment "cramped and spartan even for the time": **8K words of memory, 18 bits each, and no software useful to him.** How that machine was found, the game that was running on it, and the month in which an operating system appeared on it are their own story — [[Space Travel]] — but one working detail belongs here, because it explains everything about what happened to the languages. At first there was no way to program the PDP-7 *on* the PDP-7: Thompson wrote code on a GE mainframe in another room, and a postprocessor punched it onto **paper tape**, which was then carried by hand to the smaller machine and fed in. Every program was a corridor walk. (One fossil of this era is still on your computer: the assembler's output file had a fixed name, `a.out` — *assembler output* — and compilers that contain no assembler still emit it, fifty years later.)
 
-![[abc-paper-tape-comic.png|640]]
+![[abc-paper-tape-comic.webp|640]]
 
 The corridor era ended when the PDP-7 could assemble its own programs, and then the language itch started. Doug McIlroy had brought up TMG — a language for writing compilers — *on* the tiny machine, and Ritchie records what that did to Thompson: "Challenged by McIlroy's feat in reproducing TMG, Thompson decided that Unix — possibly it had not even been named yet — needed a system programming language. After a rapidly scuttled attempt at Fortran, he created instead a language of his own, which he called B."
 
@@ -104,7 +108,7 @@ So in 1971 Ritchie added a character type to B and — the other half of the hin
 
 With a type system, new syntax, and a real compiler, the language had outgrown its name: "I felt that it deserved a new name; NB seemed insufficiently distinctive. I decided to follow the single-letter style and called it C, leaving open the question whether the name represented a progression through the alphabet or through the letters in BCPL."
 
-That is the whole naming, in the namer's own words, ambiguity included on purpose. The year that followed — 1972 — Ritchie calls the most creative period of the language's development. By early 1973 the essentials of modern C were complete, and that summer the Unix kernel itself was rewritten in C: an operating system in a high-level language, the step that would later let Unix walk off its birth machine and onto everything else — the ledger of what an OS owes its language is in **Operating Systems** *(not yet released)*.
+That is the whole naming, in the namer's own words, ambiguity included on purpose. The year that followed — 1972 — Ritchie calls the most creative period of the language's development. By early 1973 the essentials of modern C were complete, and that summer the Unix kernel itself was rewritten in C: an operating system in a high-level language, the step that would later let Unix walk off its birth machine and onto everything else — the ledger of what an OS owes its language is in [[Operating Systems]].
 
 ### Act V — the succession, answered three ways
 
@@ -140,8 +144,8 @@ And the names are the sediment. *lvalue* is Strachey's seminar still talking thr
 - **Compilers and Interpreters** *(not yet released)* — the pedagogy this story dramatises: B was *interpreted* (threaded code) and too slow to write an OS in; C was *compiled* to native PDP-11 instructions and rewrote the kernel within two years. The compiled/interpreted trade-off, with dates and a body count — plus self-hosting: the C compiler has been written in C since 1973, and the dark side of that bootstrap chain is Thompson's own "Trusting Trust".
 - [[The Arrow That Pointed the Other Way]] — the sibling story: one single character of B's squeeze (`:=` to `=`), unfolded into its own sixty-year war.
 - [[Text Encoding]] — the byte-addressed PDP-11 forced C's `char` into existence; the same Thompson later redesigned the world's text on a placemat.
-- **Operating Systems** *(not yet released)* — the 1973 kernel rewrite in C is where this lineage pays its rent.
-- **Assembly Language** *(not yet released)* — the language C was built to displace, and the source of the `a.out` fossil.
+- [[Operating Systems]] — the 1973 kernel rewrite in C is where this lineage pays its rent.
+- [[Assembly Language]] — the language C was built to displace, and the source of the `a.out` fossil.
 
 ## Receipts
 

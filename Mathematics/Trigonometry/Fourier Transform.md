@@ -1,5 +1,7 @@
 ---
 chinese: 傅里叶变换 (Fùlǐyè biànhuàn)
+aliases:
+  - 傅里叶变换
 prerequisites:
   - "[[Fourier Series]]"
   - "[[Euler's Formula and De Moivre's Theorem]]"
@@ -211,7 +213,7 @@ One run of the companion lab on an arm64 Mac, Python 3.11/NumPy 2.4.1; medians o
 | 512 | 262,144 | 2,304 | 4.791 | 1.882 | 0.0060 |
 | 1,024 | 1,048,576 | 5,120 | 17.436 | 3.716 | 0.0089 |
 
-A direct term and a butterfly are different units of work. Their counts expose growth; the measured times include allocation, exponentials and interpreter overhead. For tiny vectors the recursive Python implementation loses. Its advantage emerges with size. **Big-O Notation** *(not yet released)* describes the growth, not the stopwatch result at every input.
+A direct term and a butterfly are different units of work. Their counts expose growth; the measured times include allocation, exponentials and interpreter overhead. For tiny vectors the recursive Python implementation loses. Its advantage emerges with size. [[Big-O Notation]] describes the growth, not the stopwatch result at every input.
 
 ## 6. A window changes the question
 
@@ -329,7 +331,7 @@ A projection supplies a radial slice of the object's 2-D transform. Multiple ang
 
 **Audio fingerprints.** The published Shazam method selects spectrogram peaks and hashes pairs using their frequencies and time separation. Matching many pairs at one time offset identifies a recording. The transform supplies stable features; indexing and verification do the recognition. It is not “one FFT knows the song”, nor is this account a claim about every detail of the current service. [Wang's original paper](https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf)
 
-**Compression.** Baseline JPEG uses the related discrete cosine transform (DCT); MP3 and AAC use filter-bank/modified-DCT machinery. Transform coordinates make selective quantisation useful, but a reversible coordinate change alone saves no information. Discarding or coarsening coefficients and coding the result produces the compression. See **Compression** *(not yet released)* and [Brandenburg, MP3 and AAC Explained](https://www.iis.fraunhofer.de/content/dam/iis/de/doc/ame/conference/AES-17-Conference_mp3-and-AAC-explained_AES17.pdf).
+**Compression.** Baseline JPEG uses the related discrete cosine transform (DCT); MP3 and AAC use filter-bank/modified-DCT machinery. Transform coordinates make selective quantisation useful, but a reversible coordinate change alone saves no information. Discarding or coarsening coefficients and coding the result produces the compression. See [[Compression]] and [Brandenburg, MP3 and AAC Explained](https://www.iis.fraunhofer.de/content/dam/iis/de/doc/ame/conference/AES-17-Conference_mp3-and-AAC-explained_AES17.pdf).
 
 **Time-stretch and pitch correction.** A phase vocoder analyses overlapping frames, estimates phase progression and synthesises with a changed time spacing. It must adjust phase coherently; stretching a spectrogram picture is insufficient. Resampling then supplies a route to a changed pitch at restored duration. Transients and phase relationships make high-quality processing harder than this outline. These are applications of the STFT and resynthesis, not consequences of the time-scaling rule alone. [Julius O. Smith, phase vocoder](https://ccrma.stanford.edu/~jos/sasp/Phase_Vocoder.html)
 
@@ -365,8 +367,8 @@ Run `python3 fourier-transform-lab.py --audio --bench` beside its source. NumPy 
 - **Prerequisite:** [[Fourier Series]] — harmonic projection and the periodic starting point.
 - **Algebra underneath:** [[Euler's Formula and De Moivre's Theorem]], [[De Moivre at Work]] — complex oscillations and finite sums of roots of unity.
 - **Calculus:** [[Integration]] — the continuous transform and substitution proofs.
-- **Computing:** **Big-O Notation** *(not yet released)*, **Recursion** *(not yet released)* — why divide-and-conquer changes the work.
-- **Signals:** [[Sound Encoding]], **Compression** *(not yet released)*, [[Sound]] — samples, coding and timbre.
+- **Computing:** [[Big-O Notation]], [[Recursion]] — why divide-and-conquer changes the work.
+- **Signals:** [[Sound Encoding]], [[Compression]], [[Sound]] — samples, coding and timbre.
 - **Imaging:** [[X-rays and CT]] — measurements from which an image is reconstructed.
 - **Application:** **Digital Audio Workstation** *(not yet released)* — processing recorded sound with buffers, filters and effects.
 

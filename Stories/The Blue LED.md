@@ -1,9 +1,11 @@
 ---
 chinese: 蓝光二极管 (lánguāng èrjíguǎn)
+aliases:
+  - 蓝光二极管
 prerequisites:
   - "[[Input and Output Devices]]"
 leads_to:
-  - "[[Semiconductors]]"
+  - "[[The Transistor as a Switch — How Analog Becomes Digital]]"
 tags:
   - type/story
   - subject/physics
@@ -20,7 +22,7 @@ tags:
 
 > *For thirty years, humanity could make light-emitting diodes in red and in green — but not in blue. Without blue there is no white, and without white an LED is a glowing indicator, not a lamp. The whole industry knew which crystal would crack the problem, and bet accordingly. The man who actually cracked it worked for a phosphor company nobody had heard of, on an island most Japanese couldn't place on a map, using a reactor he re-welded himself every morning — on the one material everyone agreed was hopeless.*
 
-![[blue-led-comic.png|640]]
+![[blue-led-comic.webp|640]]
 
 ## Cast of Characters
 
@@ -79,7 +81,7 @@ Then came the discovery that turned a recipe into science. Nagoya's p-type trick
 
 He still needed the light itself to be bright, which meant sandwiching a layer of **indium** gallium nitride — a notoriously fussy alloy — between the doped layers as the quantum well where electrons fall. He got InGaN to behave when nobody else could. In **November 1993**, Nichia announced a blue LED of **one candela** — a hundred times brighter than anything before it, bright enough to see across a sunlit room. A phosphor company from Tokushima, population: agriculture, had just lapped the global electronics industry.
 
-The endgame was pure poetry. White light arrived in 1996 as **a blue Nichia chip shining through a yellow phosphor** — and phosphors were the one thing Nichia had been world-class at all along. The company's oldest product turned its newest one into the light bulb's replacement. And in 1995–96 the same crystals were persuaded to lase: a **405-nanometre violet laser diode** — the exact finer pen that **Secondary Storage** *(not yet released)*'s wavelength ladder ends on. Every Blu-ray player writes with the beam this act produced.
+The endgame was pure poetry. White light arrived in 1996 as **a blue Nichia chip shining through a yellow phosphor** — and phosphors were the one thing Nichia had been world-class at all along. The company's oldest product turned its newest one into the light bulb's replacement. And in 1995–96 the same crystals were persuaded to lase: a **405-nanometre violet laser diode** — the exact finer pen that [[Secondary Storage]]'s wavelength ladder ends on. Every Blu-ray player writes with the beam this act produced.
 
 One honest wrinkle the textbooks still enjoy: by every rule of semiconductor physics, InGaN's defect-riddled crystals should barely emit at all — a billion dislocations should murder the light. They don't, and *precisely why* GaN forgives what kills other materials was argued about for decades. The blue LED shipped before it was fully understood. Engineering sometimes runs ahead of the science that explains it.
 
@@ -114,14 +116,14 @@ And the driver underneath it all, by the laureate's own account, was never seren
 
 - **Article 35 and after:** the 2004 judgment terrified Japanese HR departments into writing real inventor-compensation schedules, and the patent law itself was amended — the two envelopes arguably did more for Japanese inventors than any prize.
 - **Blue as the bottleneck colour:** "waiting for the blue LED" became engineering shorthand for a system stuck on its last, hardest component — the other two primaries were worthless as a trio until the third arrived (a pure complements story: red and green had almost no lamp-value without blue).
-- **The screens in your pocket:** every white-backlit LCD — which **Input and Output Devices** *(not yet released)* taught you is really an "LED screen" — and every true LED/OLED-era display descends from this act; so do Blu-ray's 405 nm pens, LED streetlights, and the solar lantern replacing kerosene across the off-grid world.
+- **The screens in your pocket:** every white-backlit LCD — which [[Input and Output Devices]] taught you is really an "LED screen" — and every true LED/OLED-era display descends from this act; so do Blu-ray's 405 nm pens, LED streetlights, and the solar lantern replacing kerosene across the off-grid world.
 - **Hunt the cause, not the result.** The crowd bet on ZnSe because it *already glowed prettiest* — chasing the best current result. The winners hunted causes: *why* won't GaN dope? (hydrogen handcuffs) — *why* won't it grow? (gas flow) — and causes, once found, compound into procedures while results just sit there. It is [[Forward Reading and Problem Discovery]]'s thesis in laboratory form, and the inversion of how momentum-chasing works in any market: the field's consensus was, in effect, a price chart of laboratory results, and it pointed everyone at the dead end.
 
 ## Where this surfaces in the vault
 
-- **Input and Output Devices** *(not yet released)* — the "LED screen" misconception (LED-backlit LCD vs OLED): the backlight that makes the modern screen possible is this story's white light.
-- **Secondary Storage** *(not yet released)* — the CD→DVD→Blu-ray wavelength ladder (780→650→**405 nm**): the ladder's final rung is Nakamura's violet laser.
-- [[Semiconductors]] — the band gap, doping, and the p-n junction, told properly.
+- [[Input and Output Devices]] — the "LED screen" misconception (LED-backlit LCD vs OLED): the backlight that makes the modern screen possible is this story's white light.
+- [[Secondary Storage]] — the CD→DVD→Blu-ray wavelength ladder (780→650→**405 nm**): the ladder's final rung is Nakamura's violet laser.
+- [[The Transistor as a Switch — How Analog Becomes Digital|Semiconductors]] — the band gap, doping, and the p-n junction, told properly.
 - [[Stories/The War of the Currents]] — the electricity shelf's other bet-the-company story; Ogawa's yes belongs on the same shelf as Westinghouse's.
 
 ## Receipts

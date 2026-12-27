@@ -1,5 +1,7 @@
 ---
 chinese: 二阶微分方程 (èr jiē wēifēn fāngchéng)
+aliases:
+  - 二阶微分方程
 prerequisites:
   - "[[Differential Equations]]"
   - "[[Quadratic Equations]]"
@@ -184,7 +186,7 @@ Line the three concrete examples up and they stop being three separate recipes. 
 
 And all three settings are *products*, not failure modes — engineers pay for each one on purpose:
 
-![[second-order-de-damping-comic.png|700]]
+![[second-order-de-damping-comic.webp|700]]
 
 A soft-close drawer is overdamped by design (it must *never* slam, however hard it's shoved); a car's suspension is tuned near critical (a pothole absorbed in one motion, no bounce — [[Damped Oscillations]] tells the physics side, and the boundary value is derived under Beyond Syllabus); and a bell is underdamped *on purpose* — the ring is the product being sold.
 
@@ -379,7 +381,7 @@ The student tries $\kappa e^{2x}$ against a CF containing $e^{2x}$, gets $0 = 8e
 - **Parent:** [[Differential Equations]] — first-order machinery, the constant-counting rule, and the modelling grammar all extend from there; its beyond-syllabus preview of second-order equations is delivered in full here.
 - **Proof ingredients:** [[Quadratic Equations]] — the auxiliary equation *is* one, discriminant and all; [[Complex Numbers]] + [[Euler's Formula and De Moivre's Theorem]] — Case 3 runs on $e^{i\theta} = \cos\theta + i\sin\theta$; [[Exponential Function]] — the eigenfunction of the derivative, the engine of the whole method.
 - **Physics application:** [[Simple Harmonic Motion]] — $\frac{d^2x}{dt^2} = -\omega^2 x$ is Case 3 with $p = 0$: pure oscillation, no envelope. The SHM treatment (two solution routes, energy, phase) is the physical life of the equation's cleanest special case; its §"Damping — when energy leaks out" and §"Driven oscillations and resonance" carry the physics of the full equation.
-- **Physics bridges — reserved:** [[Damped Oscillations]], [[Resonance]] — 9702 §17's oscillation cards; the three-case dial and the forced-response peak are their mathematical skeletons.
+- **Physics bridges:** [[Damped Oscillations]], [[Resonance]] — 9702 §17's oscillation cards; the three-case dial and the forced-response peak are their mathematical skeletons.
 - **Quantum bridge:** [[Quantum Tunnelling]] — the beyond-syllabus cameo grown up: barrier penetration as Case 1 (real exponential decay) living where Case 3 (oscillation) can't.
 - **Electrical costume:** [[Capacitors]] — the RC circuit is the first-order cousin; adding an inductor makes the series RLC circuit, which obeys exactly $L\frac{d^2Q}{dt^2} + R\frac{dQ}{dt} + \frac{Q}{C} = V(t)$ — inductance as mass, resistance as friction, $1/C$ as stiffness. One equation, mechanical and electrical costumes.
 - **Story:** [[Stories/The Pendulum Story]] — Galileo's chandelier to the caesium clock, with Tacoma Narrows as the dark twin of isochronism (and the honest flutter-vs-resonance correction).

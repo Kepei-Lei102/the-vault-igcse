@@ -1,5 +1,7 @@
 ---
 chinese: 链式法则 (liànshì fǎzé)
+aliases:
+  - 链式法则
 prerequisites:
   - "[[Differentiation]]"
   - "[[Power Rule]]"

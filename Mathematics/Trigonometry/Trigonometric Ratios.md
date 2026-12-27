@@ -1,5 +1,7 @@
 ---
 chinese: 三角比 (sānjiǎobǐ) / 三角函数 (sānjiǎo hánshù)
+aliases:
+  - 三角比 (sānjiǎobǐ)
 prerequisites:
   - "[[Pythagoras Theorem]]"
   - "[[Similarity]]"
@@ -10,7 +12,6 @@ leads_to:
   - "[[Trigonometric Functions]]"
   - "[[Sine and Cosine Rules]]"
   - "[[3D Trigonometry]]"
-  - "[[Circle Theorems I]]"
   - "[[Radians]]"
   - "[[Complex Numbers]]"
   - "[[Vectors in Physics]]"
@@ -70,7 +71,7 @@ Chinese classrooms often use the pattern: **"正弦对斜，余弦邻斜，正�
 
 ### 中文锚点
 
-三角比 = 在直角三角形中，一个锐角 $\theta$ 所对应的边长之比。这个比值**只取决于角度 $\theta$**，与三角形的大小无关 — 这是整个三角学的根基。
+顺着一条笔直的坡道往上走，不管走到三分之一处停下，还是一口气走到坡顶，拿「升高的高度」除以「脚下走过的斜坡长」，算出来的比值分毫不差——因为半路上截出的小三角形，和整条坡道构成的大三角形相似，两者共用一个倾角 $\theta$。**三角比**其实就是给这个**只由倾角 $\theta$ 决定、跟三角形放大缩小无关**的边长比值起个名字（正弦、余弦、正切），让我们站在平地上量出一段距离和一个仰角，就能算出爬不上去的塔高。
 
 ---
 
@@ -270,7 +271,7 @@ Every board on file examines or assumes this card; there is no "not examined" li
 
 ### The Unit Circle — Trig for Any Angle
 
-The right-triangle definitions work only for $0° < \theta < 90°$. Beyond that, nothing is "opposite" anything. To extend trig to all angles, mathematicians moved the setup onto a **unit circle**: place a point at angle $\theta$ measured from the positive $x$-axis on the circle of radius $1$ centred at the origin. Then **define** $\cos\theta = $ the point's $x$-coordinate and $\sin\theta = $ its $y$-coordinate. This gives $\sin$ and $\cos$ values for negative angles, for $\theta > 360°$, for every real number.
+The right-triangle definitions work only for $0° < \theta < 90°$. Beyond that, nothing is "opposite" anything. To extend trig to all angles, mathematicians moved the setup onto a **unit circle**: place a point at angle $\theta$ measured from the positive $x$-axis on the circle of radius $1$ centred at the origin. Then **define** $\cos\theta =$ the point's $x$-coordinate and $\sin\theta =$ its $y$-coordinate. This gives $\sin$ and $\cos$ values for negative angles, for $\theta > 360°$, for every real number.
 
 The right-triangle picture is a **special case** of the unit-circle picture when the angle lies in the first quadrant. This is the bridge from 0580/9260 trig to 0606/AP/IB trig.
 

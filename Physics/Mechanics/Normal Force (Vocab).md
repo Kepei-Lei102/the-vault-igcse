@@ -1,5 +1,8 @@
 ---
 chinese: 法向力 / 支持力 (fǎxiàng lì / zhīchí lì)
+aliases:
+  - 法向力
+  - 支持力
 prerequisites:
   - "[[Force (Vocab)]]"
   - "[[Vectors]]"

@@ -1,5 +1,8 @@
 ---
 chinese: 换元方程 (huàn yuán fāngchéng) / 代换法
+aliases:
+  - 换元方程 (huàn yuán fāngchéng)
+  - 代换法
 prerequisites:
   - "[[Quadratic Equations]]"
   - "[[Indices in Algebra (Vocab)]]"

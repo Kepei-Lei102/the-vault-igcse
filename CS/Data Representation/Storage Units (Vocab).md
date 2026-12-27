@@ -1,5 +1,7 @@
 ---
 chinese: 存储单位 (cúnchǔ dānwèi)
+aliases:
+  - 存储单位
 prerequisites:
   - "[[Number Bases]]"
 leads_to:
@@ -53,7 +55,7 @@ Above the byte, **two ladders** — same prefixes-sound, different step size:
 > [!info] The case of the missing gigabytes
 > A drive advertised as **1 TB** contains $10^{12}$ advertised bytes. Express that same quantity in binary units and you get $10^{12}/2^{30}\approx931.3$ **GiB**. Some software labels this binary number “GB”; other software uses decimal units. **The display convention depends on the system and tool**, not a universal rule that all operating systems count in binary. The unit conversion itself removes no bytes. Formatting, partitions and installed software affect available space separately. [Apple's explanation of capacity units](https://support.apple.com/en-gb/102119)
 >
-> An SSD may also reserve physical capacity for controller work such as garbage collection and wear management: **over-provisioning**. Its amount depends on the drive and configuration; a “512 GB” label alone does not prove exactly 512 GiB of raw flash or a universal 7% reserve. Unit conversion and reserved capacity are distinct explanations. **Secondary Storage** *(not yet released)* develops the controller's job. [Samsung's over-provisioning explanation](https://semiconductor.samsung.com/resources/others/Samsung_SSD_845DC_04_Over-provisioning.pdf)
+> An SSD may also reserve physical capacity for controller work such as garbage collection and wear management: **over-provisioning**. Its amount depends on the drive and configuration; a “512 GB” label alone does not prove exactly 512 GiB of raw flash or a universal 7% reserve. Unit conversion and reserved capacity are distinct explanations. [[Secondary Storage]] develops the controller's job. [Samsung's over-provisioning explanation](https://semiconductor.samsung.com/resources/others/Samsung_SSD_845DC_04_Over-provisioning.pdf)
 
 ## File-size arithmetic
 
@@ -65,7 +67,7 @@ $$\textbf{image} = \text{width} \times \text{height} \times \text{colour depth} 
 
 **Worked — a 3-minute CD-quality song.** $44{,}100$ samples/s $\times\ 16$ bits ($2$ B) $\times\ 2$ channels $\times\ 180$ s $= 31{,}752{,}000$ B $\approx \mathbf{30.3}$ **MiB**. (Why 44,100 of all numbers: [[Sound Encoding]].)
 
-These formulas count uncompressed pixel or sample data, excluding headers and metadata. Compressed files may be much smaller; actual size depends on the format and content. **Compression** *(not yet released)* explains the trade.
+These formulas count uncompressed pixel or sample data, excluding headers and metadata. Compressed files may be much smaller; actual size depends on the format and content. [[Compression]] explains the trade.
 
 ## Exam Notes
 
@@ -82,5 +84,5 @@ These formulas count uncompressed pixel or sample data, excluding headers and me
 - **Prerequisite:** [[Number Bases]] — $2^{10}$, $2^{20}$, $2^{30}$ are just place value climbing in chunks of ten binary digits; one nibble = one hex digit.
 - **Mathematics:** [[Logarithms]] — the whole kibi/kilo confusion exists because $\log_{10} 2 \approx 0.301$, so ten doublings land *almost* on three decades: $2^{10} = 1024 \approx 10^3$. A near-miss in logarithms became an industry's ambiguity.
 - **Used by:** [[Sound Encoding]] and [[Image Encoding]] — the file-size formulas are those cards' parameters multiplied out; [[Text Encoding]] — one byte per ASCII character is the smallest sizing rule of all.
-- **Sequel:** **Compression** *(not yet released)* — the reason real files undercut every calculation on this page.
-- **The gap put to work:** **Secondary Storage** *(not yet released)* — reserved capacity helps the controller with wear management and block maintenance; distinguish it from merely expressing the same byte count in different units.
+- **Sequel:** [[Compression]] — the reason real files undercut every calculation on this page.
+- **The gap put to work:** [[Secondary Storage]] — reserved capacity helps the controller with wear management and block maintenance; distinguish it from merely expressing the same byte count in different units.

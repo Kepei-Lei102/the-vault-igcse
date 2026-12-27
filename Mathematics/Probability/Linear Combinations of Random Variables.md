@@ -1,5 +1,7 @@
 ---
 chinese: 随机变量的线性组合 (suíjī biànliàng de xiànxìng zǔhé)
+aliases:
+  - 随机变量的线性组合
 prerequisites:
   - "[[Discrete Random Variables]]"
   - "[[Normal Distribution]]"
@@ -7,7 +9,6 @@ prerequisites:
 leads_to:
   - "[[Continuous Random Variables]]"
   - "[[Sampling and Estimation]]"
-  - "[[Stories/Inventing Variance]]"
   - "[[Inventing Variance]]"
   - "[[Probability Generating Functions]]"
 tags:
@@ -30,9 +31,15 @@ tags:
 
 > *Here is the strangest plus sign in the course. Take two random quantities and **subtract** them — the length of a bolt minus the depth of its hole, battery A's life minus battery B's. The average behaves politely: it subtracts. The uncertainty does not. **It adds.** Two shaky hands do not steady each other; a wobbly bolt in a wobbly hole is doubly uncertain to fit. This card is about the two currencies of randomness — the mean and the variance — and the exchange rules they obey when variables combine: means add like lengths along a line, but independent noises add like **perpendicular arrows**. Once you see the right triangle hiding in that sentence, the whole topic is four rules and one famous trap.*
 
-![[lincomb-shaky-hands-comic.png|640]]
+![[lincomb-shaky-hands-comic.webp|640]]
 
 ## 中文锚点
+
+木工锯出来的木块，每一块都有毫米级的随机误差：如果拿**同一块**木块直接放大到五倍，原本偏厚的那一点误差也会跟着硬生生放大 $5$ 倍（方差放大 $25$ 倍）；可如果是拿**五块独立锯出来**的木块叠在一起，这块偏厚一点、那块偏薄一点会互相抵消一部分，它们的方差只是相加（$5\sigma^2$），总标准差只增大到原来的 $\sqrt{5}$ 倍。正是因为独立随机起伏按「平方和开根号」合成而不是直接相加，多次独立测量取平均才能把随机噪声压下去。
+
+---
+
+## Key Vocabulary · 术语对照
 
 | English | 中文 | one-line meaning |
 |---|---|---|
@@ -45,6 +52,8 @@ tags:
 | independent | 独立 | one variable's outcome tells you nothing about the other's |
 | identically distributed | 同分布 | drawn from the same distribution — clones in law, not in outcome |
 | in quadrature | 平方相加（勾股式） | combining by squares: $\sqrt{\sigma_1^2 + \sigma_2^2}$ — Pythagoras for noise |
+
+---
 
 ## The two currencies
 
@@ -195,7 +204,7 @@ Two-thirds of head-to-heads go to A. The whole question turned on one move — v
 ### IB / AP
 
 - **IB AA (HL)** examines the single-variable transform $E(aX+b)$, $\text{Var}(aX+b)$; combinations of *several* variables sit beyond AA (they appear on the AI HL side). The derivations here cover the AA statement with room to spare.
-- **AP Statistics** tests exactly these combining rules (means and variances of sums and differences of independent variables), in calculator-flavoured dress; AP Calculus does not.
+- **AP Statistics:** the 2026–27 Course and Exam Description (CED) **removed** combining random variables (former Topic 4.9; examined through May 2026 only). Single-variable linear transformations ($aX+b$) remain background context; **AP Calculus** does not examine random variables.
 
 ## Beyond the syllabus
 

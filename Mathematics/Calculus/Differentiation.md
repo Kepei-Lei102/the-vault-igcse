@@ -1,5 +1,8 @@
 ---
 chinese: 微分 / 求导 (wēifēn / qiúdǎo)
+aliases:
+  - 微分
+  - 求导
 prerequisites:
   - "[[Limit]]"
   - "[[Function]]"
@@ -33,7 +36,6 @@ tags:
   - misconception/dy-dx-is-a-fraction
   - curriculum/Cambridge-9709
   - curriculum/OxAQA-9660
-
 ---
 
 # Differentiation 微分 / 求导

@@ -1,5 +1,7 @@
 ---
 chinese: 麦克斯韦方程组 (Màikèsīwéi fāngchéngzǔ)
+aliases:
+  - 麦克斯韦方程组
 prerequisites:
   - "[[Vector Calculus]]"
   - "[[Electric Field]]"
@@ -7,8 +9,6 @@ prerequisites:
   - "[[Lorentz Force]]"
   - "[[Capacitors]]"
   - "[[Cross Product]]"
-  - "[[The Bookbinder's Apprentice]]"
-  - "[[The War of the Currents]]"
 leads_to:
   - "[[Electromagnetic Spectrum]]"
   - "[[Special Relativity]]"

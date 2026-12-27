@@ -1,5 +1,7 @@
 ---
 chinese: 棣莫弗定理实战 (Dìmòfú dìnglǐ shízhàn)
+aliases:
+  - 棣莫弗定理实战
 prerequisites:
   - "[[Euler's Formula and De Moivre's Theorem]]"
   - "[[Complex Numbers]]"

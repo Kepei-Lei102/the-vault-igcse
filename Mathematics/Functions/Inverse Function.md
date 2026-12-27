@@ -1,5 +1,7 @@
 ---
 chinese: 反函数 (fǎn hánshù)
+aliases:
+  - 反函数
 prerequisites:
   - "[[Function]]"
   - "[[Composite Function]]"
@@ -61,7 +63,7 @@ If $f$ turns 5 into 13 (say, by doubling and adding 3), then $f^{-1}$ turns 13 b
 
 ### 中文锚点
 
-把摄氏度换成华氏度：先乘 1.8，再加 32。要换回来，就把步骤倒过来撤销：先减 32，再除以 1.8——就像脱的时候要先脱鞋、再脱袜子。反函数就是这样：它把输出带回到原来的输入。但不是每个函数都能撤销。如果售货机上两个按钮都出可乐，光看这瓶可乐，你没法知道按的是哪个按钮。只有当任何两个不同的输入都不会得到同一个输出时，反函数才存在；所以有时候必须先把定义域缩小，函数才能倒过来。
+把摄氏度换成华氏度：先乘 1.8，再加 32。要换回来，就倒着把刚才的步骤撤回去：先减 32，再除以 1.8——就像脱的时候得先脱鞋、再脱袜子。反函数也是这个道理：它把输出送回原来的输入。但不是每个函数都能撤销。如果主键盘上排的 `5` 键和小键盘的 `5` 键打出来的都是同一个 `5`，光看屏幕上的 `5`，你没法知道刚才按的是哪一个键。只有当任何两个不同的输入都不会得到同一个输出时，反函数才存在；所以有时候必须先把定义域缩小，函数才能倒过来。
 
 #### 术语对照
 
@@ -327,7 +329,7 @@ Therefore $f(f(x)) = x$, so $f$ is self-inverse: $f^{-1} = f$. ✓
 - **[[Differentiation]]** — the derivative of an inverse function: $\left(f^{-1}\right)'(x) = \dfrac{1}{f'(f^{-1}(x))}$ (IB/AP)
 
 ### Related cards
-- **[[Inverse Matrix]]** — the matrix analogue: $AA^{-1} = I$. The parallel is exact — a matrix inverse "undoes" a transformation, just as a function inverse undoes a function.
+- **[[Determinants and Inverses|Inverse Matrix]]** — the matrix analogue: $AA^{-1} = I$. The parallel is exact — a matrix inverse "undoes" a transformation, just as a function inverse undoes a function.
 - **[[Matrix Transformations]]** — if $f$ is a linear transformation, $f^{-1}$ corresponds to the inverse matrix.
 
 ---

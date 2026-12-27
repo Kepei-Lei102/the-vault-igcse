@@ -1,5 +1,7 @@
 ---
 chinese: 平行线中的角 (píngxíng xiàn zhōng de jiǎo)
+aliases:
+  - 平行线中的角
 prerequisites:
   - "[[Angle Properties (Vocab)]]"
 leads_to:

@@ -1,5 +1,7 @@
 ---
 chinese: 积分递推公式 (jīfēn dìtuī gōngshì)
+aliases:
+  - 积分递推公式
 prerequisites:
   - "[[Integration by Parts]]"
   - "[[Integration]]"
@@ -162,7 +164,7 @@ Not on Cambridge 9709 (integration by parts appears in P3, but never iterated in
 ## Connections
 
 - **Parent:** [[Integration by Parts]] — the engine; a reduction formula is IBP caught in a loop and written as a machine.
-- **Kinship:** [[Proof by Induction]] and **Stacks and Queues** *(not yet released)*' recursive spirit — relate the size-$n$ problem to size-$n-2$, solve the base: the recursive decomposition, here wearing integral clothing.
+- **Kinship:** [[Proof by Induction]] and [[Stacks and Queues]]' recursive spirit — relate the size-$n$ problem to size-$n-2$, solve the base: the recursive decomposition, here wearing integral clothing.
 - **Application:** [[Probability Generating Functions]] and the normal distribution's moments — statistics walks these ladders; the Gamma-function recurrence prices the factorial.
 - **Supplier:** [[Hyperbolic Functions]] — $\sinh \to \cosh \to \sinh$ is what makes two-pass parts return the original shape in Real case 2.
 - **For 9231 students:** [[MF19 Reference (9231)]] — no reduction formulae on the sheet; the parts formula is.

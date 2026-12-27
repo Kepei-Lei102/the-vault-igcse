@@ -1,5 +1,7 @@
 ---
 chinese: 圆的解析几何 (yuán de jiěxī jǐhé)
+aliases:
+  - 圆的解析几何
 prerequisites:
   - "[[Cartesian Coordinates (Vocab)]]"
   - "[[Pythagoras Theorem]]"

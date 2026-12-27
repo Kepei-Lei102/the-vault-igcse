@@ -1,5 +1,7 @@
 ---
 chinese: 二项级数 (èrxiàng jíshù)
+aliases:
+  - 二项级数
 prerequisites:
   - "[[Binomial Theorem]]"
   - "[[Partial Fractions]]"
@@ -12,6 +14,7 @@ leads_to:
   - "[[Differential Equations]]"
   - "[[Maclaurin Series]]"
   - "[[Probability Generating Functions]]"
+  - "[[Generating Functions]]"
 tags:
   - subject/mathematics
   - domain/algebra

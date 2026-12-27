@@ -1,11 +1,12 @@
 ---
 chinese: 泊松分布 (bósōng fēnbù)
+aliases:
+  - 泊松分布
 prerequisites:
   - "[[Discrete Random Variables]]"
   - "[[Exponential Function]]"
   - "[[Normal Distribution]]"
   - "[[Euler's Number]]"
-  - "[[Why Probability and Statistics]]"
 leads_to:
   - "[[Continuous Random Variables]]"
   - "[[Hypothesis Tests]]"
@@ -23,7 +24,6 @@ tags:
   - misconception/poisson-vs-binomial
   - misconception/mean-equals-variance-proves-poisson
   - misconception/rare-means-small-lambda
-
 ---
 
 # Poisson Distribution 泊松分布
@@ -31,6 +31,12 @@ tags:
 > *How many typos on this page? Calls to a helpline in the next minute? Goals in Saturday's match? Clicks of a Geiger counter in a second? These questions share a shape: **counting arrivals in a window** — no fixed number of trials, no cap, just events dropping onto a timeline. One distribution answers all of them, and it needs only a single number to do it: the average rate. It is the mathematics of "things that just happen," and — sharper than that — it is the **null model of pure chance**: the honest baseline that tells you whether a cluster needs a cause at all.*
 
 ## 中文锚点
+
+听一分钟里有多少颗雨点敲在铁皮屋顶上，或者数深夜便利店十分钟内进门几位顾客：这和抛十次硬币不一样，根本没有一个固定的「尝试次数」可数，只知道顾客在任意一秒都可能一个接一个、彼此独立地推门进来，平均每十分钟来 $\lambda$ 个人。只要事件是逐个、独立、按稳定平均速率随机到来的，一段固定时间或空间窗口里「一共发生了几次」就服从**泊松分布**——整条分布的胖瘦高低，全由平均次数 $\lambda$ 这一个数拍板。
+
+---
+
+## Key Vocabulary · 术语对照
 
 | English | 中文 | one-line meaning |
 |---|---|---|
@@ -42,6 +48,8 @@ tags:
 | approximation | 近似 | swapping one distribution for a close, easier one |
 | continuity correction | 连续性修正 | the $\pm 0.5$ adjustment when a discrete count borrows a continuous curve |
 | law of rare events | 稀有事件定律 | many tiny chances, added up, always produce this same shape |
+
+---
 
 ## Meet it in the wild first
 

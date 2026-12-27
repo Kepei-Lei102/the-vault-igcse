@@ -1,5 +1,7 @@
 ---
 chinese: 解耦与再耦合 (jiě'ǒu yǔ zài'ǒuhé)
+aliases:
+  - 解耦与再耦合
 prerequisites:
   - "[[Forward Reading and Problem Discovery]]"
   - "[[Secondary Storage]]"
@@ -43,7 +45,11 @@ So this card has two theses, and the second is the one that makes the first wort
 
 ### 中文锚点
 
-先想两个你每天都碰到的东西。**网课卡了**，画面转圈——那个圈就是缓冲区在装满：你的播放器提前存了几秒视频，网络抖一下，是这几秒被吃掉，而不是画面冻住。播放器和网络本来是**绑在一起**的——网络慢一拍，画面就慢一拍；缓冲区把这根绳子剪断了，两边各走各的节奏。这叫**解耦**。再想**手动挡汽车的离合器**：踩下去，发动机和车轮断开，你才能换挡；松开，两边重新咬合，车才走。**踩离合是解耦，松离合是再耦合**——而车只有在耦合状态下才是一辆车。这就是这张卡的第一个论点：**耦合不是错，是一条轴。** 有些耦合纯粹是成本（CPU 等打印机、画面等网络），工程上有一整套标准工具去剪断它：缓冲区、队列、缓存、接口、同步器、集装箱；有些耦合恰恰是产品本身（数据库事务把几次写入绑死，要么全成功要么全失败；恒温器把输出接回输入；赛车的传动系统硬到车手能"摸"到路面）。好工程师不是"什么都解耦"，而是能**说出这条轴叫什么、这个耦合服务于哪一边**，然后两个动作都会做。第二个论点更有意思：**再耦合是创造。** 大疆的无人机，里面的摄像头、陀螺仪、电池、无线模块，全是**为手机造的**——手机大战把这些零件打到几美元一个，大疆把它们从手机里拆出来，重新装成一架飞机；1985 年的《超级马里奥兄弟》，天上的云和地上的灌木是**同一张图换了颜色**，因为卡带里只塞得下 256 个图块；火箭分级是字面意义上的"飞到一半解耦"；Unix 的管道是把大任务拆成一个个只管一件事的小程序、再接起来。而且几乎每一次，拆开都不是自愿的——**是预算、内存、机器逼出来的。没钱的人只能去别人的零件箱里找，于是找到了别人没想到的组合。**
+先想身边两样每天都在用的东西：看视频时的**缓冲区**，相当于在网络抖动和画面的流畅播放之间加一个蓄水池，把原本绑死的两边隔开，这叫**解耦**；手动挡汽车的**离合器**，踩下去让发动机和车轮断开才能换挡，松开让两边重新咬合车才走得动，这叫**再耦合**。成熟的工程眼光从不是一味喊「全都解耦」，而是先看清眼前的耦合到底是拖后腿的摩擦——该用队列、缓存或接口切断——还是产品赖以成立的骨架（像数据库事务必须同生共死、恒温器必须把输出接回输入）；更进一步，许多最漂亮的创造恰恰来自**跨界再耦合**——就像大疆从智能手机行业里拆出被价格战打成白菜价的陀螺仪、电池和摄像头，重新组合成一架消费级无人机。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | 一句话 |
 |---|---|---|
@@ -79,15 +85,15 @@ Engineering has a small, old, well-tested kit for breaking couplings, and nearly
 
 | Decoupler | Axis it cuts | Where you have already met it |
 |---|---|---|
-| **Buffer** | timing | the print buffer and the video player's loading bar in **Secondary Storage** *(not yet released)* |
+| **Buffer** | timing | the print buffer and the video player's loading bar in [[Secondary Storage]] |
 | **Queue** | timing (and ordering) | the FIFO between a fast writer and a slow reader in **Clock Domains and Metastability** *(not yet released)*; the command queue of [[Dual-Core Craft]] |
-| **Cache** | timing | every level of **RAM and the Memory Hierarchy** *(not yet released)* — the CPU stops waiting for DRAM |
-| **Interrupt** | timing | **Interrupt Handling** *(not yet released)*: the CPU stops *polling* the device and lets the device ring a bell |
-| **Interface / API** | knowledge | **Program Design** *(not yet released)*'s modules, **Object-Oriented Programming** *(not yet released)*'s encapsulation: callers know *what*, never *how* |
+| **Cache** | timing | every level of [[RAM and the Memory Hierarchy]] — the CPU stops waiting for DRAM |
+| **Interrupt** | timing | [[Interrupt Handling]]: the CPU stops *polling* the device and lets the device ring a bell |
+| **Interface / API** | knowledge | [[Program Design]]'s modules, **Object-Oriented Programming** *(not yet released)*'s encapsulation: callers know *what*, never *how* |
 | **Synchronizer** | timing, at the physical limit | two flip-flops that let one clock domain talk to another in **Clock Domains and Metastability** *(not yet released)* |
 | **Spool** | timing | the print spooler: the word is 1950s IBM — *Simultaneous Peripheral Operations On-Line* — a disk standing between every program and the one slow printer |
-| **Kernel / process** | failure | **Operating Systems** *(not yet released)*: one crashing program no longer takes the others with it |
-| **Error-correcting code** | failure (of the channel) | **Error Detection and Correction** *(not yet released)*: the message no longer depends on every bit surviving |
+| **Kernel / process** | failure | [[Operating Systems]]: one crashing program no longer takes the others with it |
+| **Error-correcting code** | failure (of the channel) | [[Error Detection and Correction]]: the message no longer depends on every bit surviving |
 | **Container** | place | the shipping container — Part II |
 
 The **buffer** is the canonical one, because it is the one you can put numbers on.
@@ -118,7 +124,7 @@ The script that generated the figure is beside this card, and it is short enough
 Now the other side of the axis, because without it the first half is a slogan.
 
 - **Atomicity.** A bank transfer is two writes: subtract from one account, add to another. A **database transaction** *(not yet released)* exists to couple them so tightly that the world can never observe one without the other — either both happen or neither does. The whole apparatus of logs and locks that makes this true is *deliberate coupling*, and a system that "decoupled" the two writes for throughput would be a system that loses money.
-- **Feedback.** **Sensors and Control Systems** *(not yet released)* is a card about wiring an output *back* into an input on purpose. The thermostat, the cruise control, the body's temperature regulation, reinforcement learning — every one of them is a coupling someone built, and loosening it (a longer delay, a laggier sensor) makes the loop worse or unstable. Here the coupling is not tolerated; it is the mechanism.
+- **Feedback.** [[Sensors and Control Systems]] is a card about wiring an output *back* into an input on purpose. The thermostat, the cruise control, the body's temperature regulation, reinforcement learning — every one of them is a coupling someone built, and loosening it (a longer delay, a laggier sensor) makes the loop worse or unstable. Here the coupling is not tolerated; it is the mechanism.
 - **Lockstep.** [[Dual-Core Craft]] is the story of a game that coupled every player's machine to one deterministic timeline — bit for bit, forever — because that coupling let a 28.8 k modem carry a thousand-unit battle. It was the right call in 1998 and the chain that bolted the game to one core in 2010. Same coupling, both verdicts, and the card is honest about it.
 - **The drivetrain.** A road car isolates the driver from the engine with soft mounts, a torque converter, a padded pedal. A racing car does the opposite: rigid mounts, a direct throttle, stiff suspension — because the driver *is* the control system, and every decoupling between hands and road is latency in the loop. [[From the Grid to the Garage]] is a hundred years of engineers deciding which of those couplings to keep for the road.
 - **Matched impedance.** In physics the choice is explicit. To transfer *maximum power* from a source to a load, the load resistance must *equal* the source's internal resistance — the two are coupled by design, and the price is that half the power is lost in the source. To transfer a *signal* faithfully you do the reverse: make the load's input resistance huge, so it draws almost nothing and the source does not notice it. The same transformer of [[Electromagnetic Induction]] can be wound to do either. Neither is "correct"; the question is what you are transferring.
@@ -247,15 +253,15 @@ When you need something you cannot build:
 
 - **Parents:**
    - [[Forward Reading and Problem Discovery]] — the hunter traces what a problem demands; this card's recoupler reads sideways from what already exists. Both are causal reading, in different directions.
-   - **Secondary Storage** *(not yet released)* — the buffer, in its original home: the print buffer, the streaming buffer and the write buffer, each introduced as a local fix and here revealed as one tool.
-   - **Sensors and Control Systems** *(not yet released)* — feedback as the canonical *deliberate* coupling: output wired to input because the coupling is the mechanism.
+   - [[Secondary Storage]] — the buffer, in its original home: the print buffer, the streaming buffer and the write buffer, each introduced as a local fix and here revealed as one tool.
+   - [[Sensors and Control Systems]] — feedback as the canonical *deliberate* coupling: output wired to input because the coupling is the mechanism.
    - [[Space Travel]] — the constraint (8K words, no budget, no mandate) that shaped Unix into small programs, and so into the philosophy that needed pipes.
 
 - **Children:**
-   - **Program Design** *(not yet released)* — modular decomposition is the knowledge-axis decoupling applied to code; the interface is the tool.
+   - [[Program Design]] — modular decomposition is the knowledge-axis decoupling applied to code; the interface is the tool.
    - [[The True IO Bound]] — the sibling thesis: the slow step is almost never compute but moving data, which is why the timing axis dominates the decoupler kit.
 
-- **Worked instances in the vault:** **Clock Domains and Metastability** *(not yet released)* (the synchronizer and the async FIFO — decoupling at the physical limit, with a non-zero failure probability accepted as the price); **RAM and the Memory Hierarchy** *(not yet released)* (every cache level a timing decoupler); **Interrupt Handling** *(not yet released)* (the doorbell as the alternative to polling); **Operating Systems** *(not yet released)* (the process boundary as failure-axis decoupling; the kernel-design callout as the microkernel/monolithic version of the same choice); [[Dual-Core Craft]] (lockstep — the coupling kept, and its two verdicts); **Object-Oriented Programming** *(not yet released)* (encapsulation as knowledge-axis decoupling; ECS as the object itself decoupled into components); **Error Detection and Correction** *(not yet released)* (the message decoupled from the channel's failures); [[From the Grid to the Garage]] (the drivetrain coupling kept for racing and softened for the road; the laptop cell recoupled into a car); [[Linear Motion under a Variable Force]] (the rocket equation that forces staging); [[Electromagnetic Induction]] (the transformer wound for matched power or for isolation); [[Two Family Trees]] (Mach's microkernel *recoupled* to a BSD kernel inside XNU — a graft, in the story's own image). **Relational Databases** *(not yet released)* (normalisation as decoupling on the knowledge axis, one normal form per cut; the join as recoupling at read time; the NoSQL document as recoupling at write time — the same axis, the opposite decision).
+- **Worked instances in the vault:** **Clock Domains and Metastability** *(not yet released)* (the synchronizer and the async FIFO — decoupling at the physical limit, with a non-zero failure probability accepted as the price); [[RAM and the Memory Hierarchy]] (every cache level a timing decoupler); [[Interrupt Handling]] (the doorbell as the alternative to polling); [[Operating Systems]] (the process boundary as failure-axis decoupling; the kernel-design callout as the microkernel/monolithic version of the same choice); [[Dual-Core Craft]] (lockstep — the coupling kept, and its two verdicts); **Object-Oriented Programming** *(not yet released)* (encapsulation as knowledge-axis decoupling; ECS as the object itself decoupled into components); [[Error Detection and Correction]] (the message decoupled from the channel's failures); [[From the Grid to the Garage]] (the drivetrain coupling kept for racing and softened for the road; the laptop cell recoupled into a car); [[Linear Motion under a Variable Force]] (the rocket equation that forces staging); [[Electromagnetic Induction]] (the transformer wound for matched power or for isolation); [[Two Family Trees]] (Mach's microkernel *recoupled* to a BSD kernel inside XNU — a graft, in the story's own image). **Relational Databases** *(not yet released)* (normalisation as decoupling on the knowledge axis, one normal form per cut; the join as recoupling at read time; the NoSQL document as recoupling at write time — the same axis, the opposite decision).
 
 - **Sibling Meta cards:** [[Fun Is the Brachistochrone]] (the detour that is the fastest path — the parts bin is a detour of the same kind); [[Inertia and Bootstrapping]] (the cost of starting, which the buffer's knee curve resembles); [[Credit Is the Currency]] (an interface is a promise — what a module says it will do, kept regardless of how).
 

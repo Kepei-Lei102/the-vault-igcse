@@ -1,5 +1,7 @@
 ---
 chinese: 线性化 (xiànxìnghuà)
+aliases:
+  - 线性化
 prerequisites:
   - "[[Logarithms]]"
   - "[[Equation of a Straight Line (Vocab)]]"

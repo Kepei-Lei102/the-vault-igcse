@@ -1,5 +1,7 @@
 ---
 chinese: 希腊字母 (xīlà zìmǔ)
+aliases:
+  - 希腊字母
 prerequisites: []
 leads_to:
   - "[[Averages and Spread]]"

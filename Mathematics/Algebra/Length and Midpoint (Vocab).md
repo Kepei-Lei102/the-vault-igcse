@@ -1,5 +1,7 @@
 ---
 chinese: 距离与中点 (jùlí yǔ zhōngdiǎn)
+aliases:
+  - 距离与中点
 prerequisites:
   - "[[Cartesian Coordinates (Vocab)]]"
   - "[[Pythagoras Theorem]]"
@@ -23,7 +25,6 @@ tags:
   - curriculum/Cambridge-9709
   - curriculum/OxAQA-9660
   - curriculum/Edexcel-IAL
-
 ---
 
 # Length and Midpoint 距离与中点

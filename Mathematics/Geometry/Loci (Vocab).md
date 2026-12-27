@@ -1,5 +1,7 @@
 ---
 chinese: 轨迹 (guǐjì)
+aliases:
+  - 轨迹
 prerequisites:
   - "[[Geometrical Constructions (Vocab)]]"
   - "[[Cartesian Coordinates (Vocab)]]"

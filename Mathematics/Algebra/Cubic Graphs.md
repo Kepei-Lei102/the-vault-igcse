@@ -1,11 +1,15 @@
 ---
 chinese: 三次函数图像 (sāncì hánshù túxiàng) / 三次不等式
+aliases:
+  - 三次函数图像 (sāncì hánshù túxiàng)
+  - 三次不等式
 prerequisites:
   - "[[Sketching Curves (Vocab)]]"
   - "[[Remainder and Factor Theorems]]"
   - "[[Quadratic Inequalities]]"
   - "[[Modulus Function]]"
   - "[[Graphs of Functions]]"
+  - "[[Polynomial Division]]"
 leads_to:
   - "[[Differentiation]]"
   - "[[Complex Numbers]]"
@@ -306,7 +310,7 @@ The cubic is everywhere reality has a *transition* between regimes — quadratic
 - **Application:** *economics* — S-shaped cost functions, supply-and-demand models with diminishing returns
 - **Beyond syllabus:** *Cardano's formula* + *complex numbers* (the historical birth) + *Galois theory* (why no quintic formula exists) + *resolvent cubic* of a quartic
 - **Forward:** [[Stationary Points]] — cubic always has exactly one inflection point; up to two turning points
-- **Forward:** [[Calculus of Cubics]] — cubics have particularly elegant integration and differentiation properties
+- **Forward:** [[Stationary Points|Calculus of Cubics]] — cubics have particularly elegant integration and differentiation properties
 
 ---
 

@@ -196,9 +196,9 @@ For a solenoid, map positions along its axis, near both ends and around the outs
 
 **A relay** needs controllable attraction. Current in a coil magnetises a soft core; the core attracts an iron armature, closing a separate circuit. When the coil current stops, a spring returns the armature and opens the contact. The control and load circuits are electrically separate. A permanent-magnet core would make reliable release harder. An example is a low-power control circuit switching a higher-power lamp or motor.
 
-**A moving-coil loudspeaker** needs both kinds of magnetism. A permanent magnet supplies a steady field in a narrow gap. Audio current in a voice coil experiences a force in that field; reverse the current and the force reverses. The attached cone moves back and forth, driving pressure variations in air. The signal varies the **force**, not the permanent magnet's polarity. **Input and Output Devices** *(not yet released)* follows the digital-audio-to-cone chain.
+**A moving-coil loudspeaker** needs both kinds of magnetism. A permanent magnet supplies a steady field in a narrow gap. Audio current in a voice coil experiences a force in that field; reverse the current and the force reverses. The attached cone moves back and forth, driving pressure variations in air. The signal varies the **force**, not the permanent magnet's polarity. [[Input and Output Devices]] follows the digital-audio-to-cone chain.
 
-**A hard disk** needs magnetic states that persist without power but can still be changed by a sufficiently strong local writing field. **Secondary Storage** *(not yet released)* explains the recording mechanism. Making a magnetic bit smaller saves space but reduces the energy barrier protecting its state from thermal disturbance: retention and writeability compete.
+**A hard disk** needs magnetic states that persist without power but can still be changed by a sufficiently strong local writing field. [[Secondary Storage]] explains the recording mechanism. Making a magnetic bit smaller saves space but reduces the energy barrier protecting its state from thermal disturbance: retention and writeability compete.
 
 ## Worked examples — name the deciding feature
 
@@ -294,8 +294,8 @@ AP Physics 1 and AP Physics C: Mechanics do not include magnetism in their curre
 - **Forces and fields:** [[Lorentz Force]] — moving charges, current-carrying wires, motors and field patterns; [[Torque]] — why opposite forces can turn without translating.
 - **Changing flux:** [[Electromagnetic Induction]] — induced emf is a different phenomenon from induced magnetisation.
 - **Field structure:** [[Maxwell's Equations]] — magnetic flux has no isolated sources or sinks.
-- **Information in matter:** **Secondary Storage** *(not yet released)* — nonvolatile states written by magnetic fields.
-- **Devices:** **Sensors and Control Systems** *(not yet released)*, **Input and Output Devices** *(not yet released)* — relays, magnetic sensors and speakers.
+- **Information in matter:** [[Secondary Storage]] — nonvolatile states written by magnetic fields.
+- **Devices:** [[Sensors and Control Systems]], [[Input and Output Devices]] — relays, magnetic sensors and speakers.
 - **History:** [[The Bookbinder's Apprentice]] — experimental questions that connected electricity and magnetism.
 
 ### Further reading

@@ -1,15 +1,16 @@
 ---
 chinese: 夹逼定理 (jiā bī dìnglǐ)
+aliases:
+  - 夹逼定理
 prerequisites:
   - "[[Limit]]"
   - "[[Trigonometric Functions]]"
   - "[[Radians]]"
-  - "[[Inequalities (Vocab)]]"
-  - "[[L'Hôpital's Rule]]"
+  - "[[Linear Inequalities (Vocab)]]"
 leads_to:
   - "[[Differentiation Rules]]"
-  - "[[Sequences and Series]]"
-  - "[[Multivariable Limits]]"
+  - "[[Summation of Series]]"
+  - "[[Partial Derivatives and the Gradient]]"
 tags:
   - subject/mathematics
   - domain/calculus
@@ -343,14 +344,14 @@ Each generalisation has the same shape: **a thing trapped between two things con
    - [[Limit]] — the foundational definition of convergence; squeeze is one of the main tools for proving limits exist.
    - [[Trigonometric Functions]] — the canonical application is the $\sin h/h$ limit.
    - [[Radians]] — the geometric setup for the unit-circle proof of $\sin h/h \to 1$, including the radians-vs-degrees subtlety.
-   - [[Inequalities (Vocab)]] — the chain $g \leq f \leq h$ is the entire structure; comfort with inequality manipulation is essential.
+   - [[Linear Inequalities (Vocab)|Inequalities (Vocab)]] — the chain $g \leq f \leq h$ is the entire structure; comfort with inequality manipulation is essential.
 
 - **Children / forward applications:**
    - [[Differentiation Rules]] — $(\sin x)' = \cos x$ derivation depends on the $\sin h/h$ limit, which depends on this theorem.
    - [[L'Hôpital's Rule]] — the complementary tool for $0/0$ and $\infty/\infty$ limits. Squeeze handles bounded-oscillation cases L'Hôpital can't.
-   - [[Sequences and Series]] — the sequence form is used in proving Bolzano-Weierstrass and the convergence of $(1+1/n)^n$ to $e$.
+   - [[Summation of Series|Sequences and Series]] — the sequence form is used in proving Bolzano-Weierstrass and the convergence of $(1+1/n)^n$ to $e$.
    - [[The Hidden Number]] / [[Euler's Number]] — squeeze on a sequence is one of the standard routes to defining $e$.
-   - [[Multivariable Limits]] — polar-coordinate squeeze is the workhorse of vector-calculus limit calculations.
+   - [[Partial Derivatives and the Gradient|Multivariable Limits]] — polar-coordinate squeeze is the workhorse of vector-calculus limit calculations.
 
 - **Cross-domain bridges:**
    - **Probability theory** — the Dominated Convergence Theorem is the squeeze applied to sequences of integrable functions; foundational for the law of large numbers.

@@ -1,5 +1,7 @@
 ---
 chinese: 相关变化率 (xiāngguān biànhuàlǜ)
+aliases:
+  - 相关变化率
 prerequisites:
   - "[[Differentiation]]"
   - "[[Chain Rule]]"

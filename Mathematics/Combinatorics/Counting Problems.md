@@ -1,10 +1,13 @@
 ---
 chinese: 计数问题 (jìshù wèntí)
+aliases:
+  - 计数问题
 prerequisites:
   - "[[Permutations and Combinations]]"
   - "[[Factorial Notation]]"
 leads_to:
   - "[[Binomial Theorem]]"
+  - "[[Generating Functions]]"
 tags:
   - subject/mathematics
   - domain/combinatorics
@@ -17,7 +20,6 @@ tags:
   - type/technique
   - misconception/overcounting
   - type/deep
-
 ---
 
 # Counting Problems

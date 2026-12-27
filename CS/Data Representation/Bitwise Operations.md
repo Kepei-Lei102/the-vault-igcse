@@ -1,5 +1,7 @@
 ---
 chinese: 位运算 (wèi yùnsuàn)
+aliases:
+  - 位运算
 prerequisites:
   - "[[Logic Gates]]"
   - "[[Number Bases]]"
@@ -111,7 +113,7 @@ A **left shift** `x << k` moves every bit $k$ places toward the high end, fillin
   0001 0100  (20) >> 2  =  0000 0101  (5)      ÷4
 ```
 
-This is why compilers quietly turn `x * 8` into `x << 3`: a shift is one of the cheapest things a CPU can do, far faster than a general multiply. (Bits pushed off the end are simply lost — a left shift is also a way to **overflow** *(not yet released)*.)
+This is why compilers quietly turn `x * 8` into `x << 3`: a shift is one of the cheapest things a CPU can do, far faster than a general multiply. (Bits pushed off the end are simply lost — a left shift is also a way to [[Overflow and Underflow|overflow]].)
 
 ## Logical vs arithmetic shifts — the sign-bit trap
 
@@ -166,7 +168,7 @@ Only a **logical** shift of an **unsigned** value cleanly halves. On signed nega
 
 ### 3. "Shifting is just a fast multiply, with no downside"
 
-A left shift drops the bits that fall off the top — that's silent **overflow** *(not yet released)*. `x << 1` is `x × 2` *only if* the top bit was 0.
+A left shift drops the bits that fall off the top — that's silent [[Overflow and Underflow|overflow]]. `x << 1` is `x × 2` *only if* the top bit was 0.
 
 **Fix.** Shifting is fast ×/÷ by powers of two **within range**; off the end, bits are lost.
 
@@ -180,13 +182,13 @@ XOR is one of the most useful operators in computing: it toggles bits, compares 
 
 ### Cambridge 0478 (IGCSE CS)
 
-**§1.1.5, Paper 1** — perform single or multiple **logical left/right shifts on a positive 8-bit integer**. Track the bit positions and discard bits shifted out. A left shift multiplies by a power of two only if no significant bits are lost; a right shift discards the remainder. Explain the effect on the value as well as writing the result. Arithmetic and cyclic shifts and general masking are enrichment at 0478. See **Overflow and Underflow** *(not yet released)* for lost high bits.
+**§1.1.5, Paper 1** — perform single or multiple **logical left/right shifts on a positive 8-bit integer**. Track the bit positions and discard bits shifted out. A left shift multiplies by a power of two only if no significant bits are lost; a right shift discards the remainder. Explain the effect on the value as well as writing the result. Arithmetic and cyclic shifts and general masking are enrichment at 0478. See [[Overflow and Underflow]] for lost high bits.
 
 ### Cambridge 9618 (A-Level CS)
 
 **§4.3 Bit manipulation, AS Paper 1:** Shifts come in **three** families — **logical, arithmetic and cyclic**, left and right — so all three are fair game, not just the logical pair. The second objective is masking, and it is framed as *using bit manipulation to monitor or control a device*: **test and set a bit**. The four recipes above are that answer — `AND` to test, `OR` to set, `AND` with the inverted mask to clear, `XOR` to toggle — and a device-control question is asking for exactly these with a mask you design.
 
-The same operations return in the **§4.2 instruction set**, acting on the accumulator: `AND`, `OR` and `XOR`, each taking either an immediate operand (`#n`, `Bn`, `&n`) or an `<address>`, plus `LSL #n` and `LSR #n` for the shifts — see **Assembly Language** *(not yet released)*. Note that the Cambridge set provides the **logical** shifts only; arithmetic and cyclic shifts are examined as understanding, not as instructions you are given.
+The same operations return in the **§4.2 instruction set**, acting on the accumulator: `AND`, `OR` and `XOR`, each taking either an immediate operand (`#n`, `Bn`, `&n`) or an `<address>`, plus `LSL #n` and `LSR #n` for the shifts — see [[Assembly Language]]. Note that the Cambridge set provides the **logical** shifts only; arithmetic and cyclic shifts are examined as understanding, not as instructions you are given.
 
 Logical operators **AND / OR / NOT** also appear as gates in §3.2 ([[Logic Gates]]) and as operators in programming (§11).
 
@@ -201,8 +203,8 @@ Logical operators **AND / OR / NOT** also appear as gates in §3.2 ([[Logic Gate
 ## Connections
 
 - **Prerequisite:** [[Logic Gates]] — bitwise AND/OR/XOR/NOT *are* those gates, run in parallel across a word; this card is "what the gates do to a whole byte at once." [[Number Bases]] — the binary the bits live in. [[Two's Complement]] — the sign bit that makes arithmetic shift necessary (sign extension).
-- **Sibling:** **Overflow and Underflow** *(not yet released)* — a left shift is a third way to overflow (bits lost off the top).
-- **Application:** masking underlies flags, **parity/checksums** *(not yet released)*, colour packing, and permissions; XOR underlies swaps, ciphers, and error detection.
+- **Sibling:** [[Overflow and Underflow]] — a left shift is a third way to overflow (bits lost off the top).
+- **Application:** masking underlies flags, [[Information Theory|parity/checksums]], colour packing, and permissions; XOR underlies swaps, ciphers, and error detection.
 
 ---
 
@@ -214,7 +216,7 @@ XOR's self-inverse property ($a \oplus a = 0$, $a \oplus 0 = a$) powers a surpri
 
 ### AND and XOR are multiplication and addition mod 2
 
-Over the field $\mathrm{GF}(2)$ (the integers mod 2), **XOR is addition** and **AND is multiplication**. This isn't a metaphor — it's why XOR-and-shift machinery builds CRCs, Reed–Solomon and Hamming error-correcting codes, and linear-feedback shift registers: they're doing *polynomial arithmetic over $\mathrm{GF}(2)$* with gates. The bridge from "toggle a bit" to "correct a corrupted transmission" runs straight through this identity, and lands in **Information Theory** *(not yet released)*.
+Over the field $\mathrm{GF}(2)$ (the integers mod 2), **XOR is addition** and **AND is multiplication**. This isn't a metaphor — it's why XOR-and-shift machinery builds CRCs, Reed–Solomon and Hamming error-correcting codes, and linear-feedback shift registers: they're doing *polynomial arithmetic over $\mathrm{GF}(2)$* with gates. The bridge from "toggle a bit" to "correct a corrupted transmission" runs straight through this identity, and lands in [[Information Theory]].
 
 ### Bit-twiddling hacks
 

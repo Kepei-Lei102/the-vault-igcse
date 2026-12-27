@@ -1,5 +1,7 @@
 ---
 chinese: 集合描述法 (jíhé miáoshù fǎ)
+aliases:
+  - 集合描述法
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"

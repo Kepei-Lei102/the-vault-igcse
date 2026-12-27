@@ -1,5 +1,7 @@
 ---
 chinese: 面积与周长 (miànjī yǔ zhōucháng)
+aliases:
+  - 面积与周长
 prerequisites:
   - "[[Geometrical Terms (Vocab)]]"
   - "[[Quadrilaterals (Vocab)]]"
